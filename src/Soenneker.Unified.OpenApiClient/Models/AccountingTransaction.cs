@@ -49,6 +49,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("project_id") is { } nullNodeProjectId && nullNodeProjectId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ProjectId = null;
             if (parseNode.GetChildNode("raw") is null) { _explicitNullValueRaw = default!; _explicitNullProperties?.Remove("raw"); }
             else if (parseNode.GetChildNode("raw") is { } nullNodeRaw && nullNodeRaw.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Raw = null;
+            if (parseNode.GetChildNode("reconcile_status") is null) { _explicitNullValueReconcileStatus = default!; _explicitNullProperties?.Remove("reconcile_status"); }
+            else if (parseNode.GetChildNode("reconcile_status") is { } nullNodeReconcileStatus && nullNodeReconcileStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReconcileStatus = null;
             if (parseNode.GetChildNode("reference") is null) { _explicitNullValueReference = default!; _explicitNullProperties?.Remove("reference"); }
             else if (parseNode.GetChildNode("reference") is { } nullNodeReference && nullNodeReference.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Reference = null;
             if (parseNode.GetChildNode("split_account_id") is null) { _explicitNullValueSplitAccountId = default!; _explicitNullProperties?.Remove("split_account_id"); }
@@ -217,6 +219,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionRawProperty Raw { get => _explicitNullValueRaw; set { _explicitNullValueRaw = value; AdditionalData?.Remove("raw"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("raw"); else _explicitNullProperties?.Remove("raw"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionRawProperty _explicitNullValueRaw = default!;
 #endif
+        /// <summary>Bank reconciliation state of the transaction</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionReconcileStatus? ReconcileStatus { get => _explicitNullValueReconcileStatus; set { _explicitNullValueReconcileStatus = value; AdditionalData?.Remove("reconcile_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reconcile_status"); else _explicitNullProperties?.Remove("reconcile_status"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionReconcileStatus? _explicitNullValueReconcileStatus = default!;
         /// <summary>The reference property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -288,7 +293,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(25)
+            return new Dictionary<string, Action<IParseNode>>(26)
             {
                 { "account_id", n => { AccountId = n.GetStringValue(); } },
                 { "category_ids", n => { CategoryIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -306,6 +311,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "payment_terms", n => { PaymentTerms = n.GetStringValue(); } },
                 { "project_id", n => { ProjectId = n.GetStringValue(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionRawProperty.CreateFromDiscriminatorValue); } },
+                { "reconcile_status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionReconcileStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueReconcileStatus = default; _explicitNullProperties?.Remove("reconcile_status"); AdditionalData["reconcile_status"] = unknown; } else { ReconcileStatus = parsed; AdditionalData.Remove("reconcile_status"); } } },
                 { "reference", n => { Reference = n.GetStringValue(); } },
                 { "split_account_id", n => { SplitAccountId = n.GetStringValue(); } },
                 { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
@@ -340,6 +346,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("payment_terms", PaymentTerms);
             writer.WriteStringValue("project_id", ProjectId);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionRawProperty>("raw", Raw);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionReconcileStatus>("reconcile_status", ReconcileStatus);
             writer.WriteStringValue("reference", Reference);
             writer.WriteStringValue("split_account_id", SplitAccountId);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingTransactionStatus>("status", Status);
