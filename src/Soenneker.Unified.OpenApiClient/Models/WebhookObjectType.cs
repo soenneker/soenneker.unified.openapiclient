@@ -955,6 +955,38 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         PropertyConversation,
         #pragma warning restore CS1591
+        [EnumMember(Value = "property_building")]
+        #pragma warning disable CS1591
+        PropertyBuilding,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_unit")]
+        #pragma warning disable CS1591
+        PropertyUnit,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_resident")]
+        #pragma warning disable CS1591
+        PropertyResident,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_lease")]
+        #pragma warning disable CS1591
+        PropertyLease,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_charge")]
+        #pragma warning disable CS1591
+        PropertyCharge,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_payment")]
+        #pragma warning disable CS1591
+        PropertyPayment,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_workorder")]
+        #pragma warning disable CS1591
+        PropertyWorkorder,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_prospect")]
+        #pragma warning disable CS1591
+        PropertyProspect,
+        #pragma warning restore CS1591
         [EnumMember(Value = "plm_part")]
         #pragma warning disable CS1591
         PlmPart,

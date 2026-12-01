@@ -1764,6 +1764,70 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         PropertyConversationWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "property_building_read")]
+        #pragma warning disable CS1591
+        PropertyBuildingRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_building_write")]
+        #pragma warning disable CS1591
+        PropertyBuildingWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_unit_read")]
+        #pragma warning disable CS1591
+        PropertyUnitRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_unit_write")]
+        #pragma warning disable CS1591
+        PropertyUnitWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_resident_read")]
+        #pragma warning disable CS1591
+        PropertyResidentRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_resident_write")]
+        #pragma warning disable CS1591
+        PropertyResidentWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_lease_read")]
+        #pragma warning disable CS1591
+        PropertyLeaseRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_lease_write")]
+        #pragma warning disable CS1591
+        PropertyLeaseWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_charge_read")]
+        #pragma warning disable CS1591
+        PropertyChargeRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_charge_write")]
+        #pragma warning disable CS1591
+        PropertyChargeWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_payment_read")]
+        #pragma warning disable CS1591
+        PropertyPaymentRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_payment_write")]
+        #pragma warning disable CS1591
+        PropertyPaymentWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_workorder_read")]
+        #pragma warning disable CS1591
+        PropertyWorkorderRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_workorder_write")]
+        #pragma warning disable CS1591
+        PropertyWorkorderWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_prospect_read")]
+        #pragma warning disable CS1591
+        PropertyProspectRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "property_prospect_write")]
+        #pragma warning disable CS1591
+        PropertyProspectWrite,
+        #pragma warning restore CS1591
         [EnumMember(Value = "plm_part_read")]
         #pragma warning disable CS1591
         PlmPartRead,

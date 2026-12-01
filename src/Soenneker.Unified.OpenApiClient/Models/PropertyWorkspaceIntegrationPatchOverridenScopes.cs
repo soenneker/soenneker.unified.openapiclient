@@ -797,6 +797,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("printing_template_write") is { } nullNodePrintingTemplateWrite && nullNodePrintingTemplateWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PrintingTemplateWrite = null;
             if (parseNode.GetChildNode("property_availability_read") is null) { _explicitNullValuePropertyAvailabilityRead = default!; _explicitNullProperties?.Remove("property_availability_read"); }
             else if (parseNode.GetChildNode("property_availability_read") is { } nullNodePropertyAvailabilityRead && nullNodePropertyAvailabilityRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyAvailabilityRead = null;
+            if (parseNode.GetChildNode("property_building_read") is null) { _explicitNullValuePropertyBuildingRead = default!; _explicitNullProperties?.Remove("property_building_read"); }
+            else if (parseNode.GetChildNode("property_building_read") is { } nullNodePropertyBuildingRead && nullNodePropertyBuildingRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyBuildingRead = null;
+            if (parseNode.GetChildNode("property_building_write") is null) { _explicitNullValuePropertyBuildingWrite = default!; _explicitNullProperties?.Remove("property_building_write"); }
+            else if (parseNode.GetChildNode("property_building_write") is { } nullNodePropertyBuildingWrite && nullNodePropertyBuildingWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyBuildingWrite = null;
+            if (parseNode.GetChildNode("property_charge_read") is null) { _explicitNullValuePropertyChargeRead = default!; _explicitNullProperties?.Remove("property_charge_read"); }
+            else if (parseNode.GetChildNode("property_charge_read") is { } nullNodePropertyChargeRead && nullNodePropertyChargeRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyChargeRead = null;
+            if (parseNode.GetChildNode("property_charge_write") is null) { _explicitNullValuePropertyChargeWrite = default!; _explicitNullProperties?.Remove("property_charge_write"); }
+            else if (parseNode.GetChildNode("property_charge_write") is { } nullNodePropertyChargeWrite && nullNodePropertyChargeWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyChargeWrite = null;
             if (parseNode.GetChildNode("property_conversation_read") is null) { _explicitNullValuePropertyConversationRead = default!; _explicitNullProperties?.Remove("property_conversation_read"); }
             else if (parseNode.GetChildNode("property_conversation_read") is { } nullNodePropertyConversationRead && nullNodePropertyConversationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyConversationRead = null;
             if (parseNode.GetChildNode("property_conversation_write") is null) { _explicitNullValuePropertyConversationWrite = default!; _explicitNullProperties?.Remove("property_conversation_write"); }
@@ -805,10 +813,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("property_guest_read") is { } nullNodePropertyGuestRead && nullNodePropertyGuestRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyGuestRead = null;
             if (parseNode.GetChildNode("property_guest_write") is null) { _explicitNullValuePropertyGuestWrite = default!; _explicitNullProperties?.Remove("property_guest_write"); }
             else if (parseNode.GetChildNode("property_guest_write") is { } nullNodePropertyGuestWrite && nullNodePropertyGuestWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyGuestWrite = null;
+            if (parseNode.GetChildNode("property_lease_read") is null) { _explicitNullValuePropertyLeaseRead = default!; _explicitNullProperties?.Remove("property_lease_read"); }
+            else if (parseNode.GetChildNode("property_lease_read") is { } nullNodePropertyLeaseRead && nullNodePropertyLeaseRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyLeaseRead = null;
+            if (parseNode.GetChildNode("property_lease_write") is null) { _explicitNullValuePropertyLeaseWrite = default!; _explicitNullProperties?.Remove("property_lease_write"); }
+            else if (parseNode.GetChildNode("property_lease_write") is { } nullNodePropertyLeaseWrite && nullNodePropertyLeaseWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyLeaseWrite = null;
             if (parseNode.GetChildNode("property_listing_read") is null) { _explicitNullValuePropertyListingRead = default!; _explicitNullProperties?.Remove("property_listing_read"); }
             else if (parseNode.GetChildNode("property_listing_read") is { } nullNodePropertyListingRead && nullNodePropertyListingRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyListingRead = null;
             if (parseNode.GetChildNode("property_listing_write") is null) { _explicitNullValuePropertyListingWrite = default!; _explicitNullProperties?.Remove("property_listing_write"); }
             else if (parseNode.GetChildNode("property_listing_write") is { } nullNodePropertyListingWrite && nullNodePropertyListingWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyListingWrite = null;
+            if (parseNode.GetChildNode("property_payment_read") is null) { _explicitNullValuePropertyPaymentRead = default!; _explicitNullProperties?.Remove("property_payment_read"); }
+            else if (parseNode.GetChildNode("property_payment_read") is { } nullNodePropertyPaymentRead && nullNodePropertyPaymentRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyPaymentRead = null;
+            if (parseNode.GetChildNode("property_payment_write") is null) { _explicitNullValuePropertyPaymentWrite = default!; _explicitNullProperties?.Remove("property_payment_write"); }
+            else if (parseNode.GetChildNode("property_payment_write") is { } nullNodePropertyPaymentWrite && nullNodePropertyPaymentWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyPaymentWrite = null;
+            if (parseNode.GetChildNode("property_prospect_read") is null) { _explicitNullValuePropertyProspectRead = default!; _explicitNullProperties?.Remove("property_prospect_read"); }
+            else if (parseNode.GetChildNode("property_prospect_read") is { } nullNodePropertyProspectRead && nullNodePropertyProspectRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyProspectRead = null;
+            if (parseNode.GetChildNode("property_prospect_write") is null) { _explicitNullValuePropertyProspectWrite = default!; _explicitNullProperties?.Remove("property_prospect_write"); }
+            else if (parseNode.GetChildNode("property_prospect_write") is { } nullNodePropertyProspectWrite && nullNodePropertyProspectWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyProspectWrite = null;
             if (parseNode.GetChildNode("property_quote_read") is null) { _explicitNullValuePropertyQuoteRead = default!; _explicitNullProperties?.Remove("property_quote_read"); }
             else if (parseNode.GetChildNode("property_quote_read") is { } nullNodePropertyQuoteRead && nullNodePropertyQuoteRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyQuoteRead = null;
             if (parseNode.GetChildNode("property_quote_write") is null) { _explicitNullValuePropertyQuoteWrite = default!; _explicitNullProperties?.Remove("property_quote_write"); }
@@ -817,12 +837,24 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("property_reservation_read") is { } nullNodePropertyReservationRead && nullNodePropertyReservationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyReservationRead = null;
             if (parseNode.GetChildNode("property_reservation_write") is null) { _explicitNullValuePropertyReservationWrite = default!; _explicitNullProperties?.Remove("property_reservation_write"); }
             else if (parseNode.GetChildNode("property_reservation_write") is { } nullNodePropertyReservationWrite && nullNodePropertyReservationWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyReservationWrite = null;
+            if (parseNode.GetChildNode("property_resident_read") is null) { _explicitNullValuePropertyResidentRead = default!; _explicitNullProperties?.Remove("property_resident_read"); }
+            else if (parseNode.GetChildNode("property_resident_read") is { } nullNodePropertyResidentRead && nullNodePropertyResidentRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyResidentRead = null;
+            if (parseNode.GetChildNode("property_resident_write") is null) { _explicitNullValuePropertyResidentWrite = default!; _explicitNullProperties?.Remove("property_resident_write"); }
+            else if (parseNode.GetChildNode("property_resident_write") is { } nullNodePropertyResidentWrite && nullNodePropertyResidentWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyResidentWrite = null;
             if (parseNode.GetChildNode("property_review_read") is null) { _explicitNullValuePropertyReviewRead = default!; _explicitNullProperties?.Remove("property_review_read"); }
             else if (parseNode.GetChildNode("property_review_read") is { } nullNodePropertyReviewRead && nullNodePropertyReviewRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyReviewRead = null;
             if (parseNode.GetChildNode("property_review_write") is null) { _explicitNullValuePropertyReviewWrite = default!; _explicitNullProperties?.Remove("property_review_write"); }
             else if (parseNode.GetChildNode("property_review_write") is { } nullNodePropertyReviewWrite && nullNodePropertyReviewWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyReviewWrite = null;
+            if (parseNode.GetChildNode("property_unit_read") is null) { _explicitNullValuePropertyUnitRead = default!; _explicitNullProperties?.Remove("property_unit_read"); }
+            else if (parseNode.GetChildNode("property_unit_read") is { } nullNodePropertyUnitRead && nullNodePropertyUnitRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyUnitRead = null;
             if (parseNode.GetChildNode("property_unittype_read") is null) { _explicitNullValuePropertyUnittypeRead = default!; _explicitNullProperties?.Remove("property_unittype_read"); }
             else if (parseNode.GetChildNode("property_unittype_read") is { } nullNodePropertyUnittypeRead && nullNodePropertyUnittypeRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyUnittypeRead = null;
+            if (parseNode.GetChildNode("property_unit_write") is null) { _explicitNullValuePropertyUnitWrite = default!; _explicitNullProperties?.Remove("property_unit_write"); }
+            else if (parseNode.GetChildNode("property_unit_write") is { } nullNodePropertyUnitWrite && nullNodePropertyUnitWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyUnitWrite = null;
+            if (parseNode.GetChildNode("property_workorder_read") is null) { _explicitNullValuePropertyWorkorderRead = default!; _explicitNullProperties?.Remove("property_workorder_read"); }
+            else if (parseNode.GetChildNode("property_workorder_read") is { } nullNodePropertyWorkorderRead && nullNodePropertyWorkorderRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyWorkorderRead = null;
+            if (parseNode.GetChildNode("property_workorder_write") is null) { _explicitNullValuePropertyWorkorderWrite = default!; _explicitNullProperties?.Remove("property_workorder_write"); }
+            else if (parseNode.GetChildNode("property_workorder_write") is { } nullNodePropertyWorkorderWrite && nullNodePropertyWorkorderWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyWorkorderWrite = null;
             if (parseNode.GetChildNode("qms_action_read") is null) { _explicitNullValueQmsActionRead = default!; _explicitNullProperties?.Remove("qms_action_read"); }
             else if (parseNode.GetChildNode("qms_action_read") is { } nullNodeQmsActionRead && nullNodeQmsActionRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) QmsActionRead = null;
             if (parseNode.GetChildNode("qms_action_write") is null) { _explicitNullValueQmsActionWrite = default!; _explicitNullProperties?.Remove("qms_action_write"); }
@@ -4883,6 +4915,46 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string PropertyAvailabilityRead { get => _explicitNullValuePropertyAvailabilityRead; set { _explicitNullValuePropertyAvailabilityRead = value; AdditionalData?.Remove("property_availability_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_availability_read"); else _explicitNullProperties?.Remove("property_availability_read"); } }
         private string _explicitNullValuePropertyAvailabilityRead = default!;
 #endif
+        /// <summary>The property_building_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyBuildingRead { get => _explicitNullValuePropertyBuildingRead; set { _explicitNullValuePropertyBuildingRead = value; AdditionalData?.Remove("property_building_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_building_read"); else _explicitNullProperties?.Remove("property_building_read"); } }
+        private string? _explicitNullValuePropertyBuildingRead = default!;
+#nullable restore
+#else
+        public string PropertyBuildingRead { get => _explicitNullValuePropertyBuildingRead; set { _explicitNullValuePropertyBuildingRead = value; AdditionalData?.Remove("property_building_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_building_read"); else _explicitNullProperties?.Remove("property_building_read"); } }
+        private string _explicitNullValuePropertyBuildingRead = default!;
+#endif
+        /// <summary>The property_building_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyBuildingWrite { get => _explicitNullValuePropertyBuildingWrite; set { _explicitNullValuePropertyBuildingWrite = value; AdditionalData?.Remove("property_building_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_building_write"); else _explicitNullProperties?.Remove("property_building_write"); } }
+        private string? _explicitNullValuePropertyBuildingWrite = default!;
+#nullable restore
+#else
+        public string PropertyBuildingWrite { get => _explicitNullValuePropertyBuildingWrite; set { _explicitNullValuePropertyBuildingWrite = value; AdditionalData?.Remove("property_building_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_building_write"); else _explicitNullProperties?.Remove("property_building_write"); } }
+        private string _explicitNullValuePropertyBuildingWrite = default!;
+#endif
+        /// <summary>The property_charge_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyChargeRead { get => _explicitNullValuePropertyChargeRead; set { _explicitNullValuePropertyChargeRead = value; AdditionalData?.Remove("property_charge_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_charge_read"); else _explicitNullProperties?.Remove("property_charge_read"); } }
+        private string? _explicitNullValuePropertyChargeRead = default!;
+#nullable restore
+#else
+        public string PropertyChargeRead { get => _explicitNullValuePropertyChargeRead; set { _explicitNullValuePropertyChargeRead = value; AdditionalData?.Remove("property_charge_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_charge_read"); else _explicitNullProperties?.Remove("property_charge_read"); } }
+        private string _explicitNullValuePropertyChargeRead = default!;
+#endif
+        /// <summary>The property_charge_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyChargeWrite { get => _explicitNullValuePropertyChargeWrite; set { _explicitNullValuePropertyChargeWrite = value; AdditionalData?.Remove("property_charge_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_charge_write"); else _explicitNullProperties?.Remove("property_charge_write"); } }
+        private string? _explicitNullValuePropertyChargeWrite = default!;
+#nullable restore
+#else
+        public string PropertyChargeWrite { get => _explicitNullValuePropertyChargeWrite; set { _explicitNullValuePropertyChargeWrite = value; AdditionalData?.Remove("property_charge_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_charge_write"); else _explicitNullProperties?.Remove("property_charge_write"); } }
+        private string _explicitNullValuePropertyChargeWrite = default!;
+#endif
         /// <summary>The property_conversation_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -4923,6 +4995,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string PropertyGuestWrite { get => _explicitNullValuePropertyGuestWrite; set { _explicitNullValuePropertyGuestWrite = value; AdditionalData?.Remove("property_guest_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_guest_write"); else _explicitNullProperties?.Remove("property_guest_write"); } }
         private string _explicitNullValuePropertyGuestWrite = default!;
 #endif
+        /// <summary>The property_lease_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyLeaseRead { get => _explicitNullValuePropertyLeaseRead; set { _explicitNullValuePropertyLeaseRead = value; AdditionalData?.Remove("property_lease_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_lease_read"); else _explicitNullProperties?.Remove("property_lease_read"); } }
+        private string? _explicitNullValuePropertyLeaseRead = default!;
+#nullable restore
+#else
+        public string PropertyLeaseRead { get => _explicitNullValuePropertyLeaseRead; set { _explicitNullValuePropertyLeaseRead = value; AdditionalData?.Remove("property_lease_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_lease_read"); else _explicitNullProperties?.Remove("property_lease_read"); } }
+        private string _explicitNullValuePropertyLeaseRead = default!;
+#endif
+        /// <summary>The property_lease_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyLeaseWrite { get => _explicitNullValuePropertyLeaseWrite; set { _explicitNullValuePropertyLeaseWrite = value; AdditionalData?.Remove("property_lease_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_lease_write"); else _explicitNullProperties?.Remove("property_lease_write"); } }
+        private string? _explicitNullValuePropertyLeaseWrite = default!;
+#nullable restore
+#else
+        public string PropertyLeaseWrite { get => _explicitNullValuePropertyLeaseWrite; set { _explicitNullValuePropertyLeaseWrite = value; AdditionalData?.Remove("property_lease_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_lease_write"); else _explicitNullProperties?.Remove("property_lease_write"); } }
+        private string _explicitNullValuePropertyLeaseWrite = default!;
+#endif
         /// <summary>The property_listing_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -4942,6 +5034,46 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string PropertyListingWrite { get => _explicitNullValuePropertyListingWrite; set { _explicitNullValuePropertyListingWrite = value; AdditionalData?.Remove("property_listing_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_listing_write"); else _explicitNullProperties?.Remove("property_listing_write"); } }
         private string _explicitNullValuePropertyListingWrite = default!;
+#endif
+        /// <summary>The property_payment_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyPaymentRead { get => _explicitNullValuePropertyPaymentRead; set { _explicitNullValuePropertyPaymentRead = value; AdditionalData?.Remove("property_payment_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_payment_read"); else _explicitNullProperties?.Remove("property_payment_read"); } }
+        private string? _explicitNullValuePropertyPaymentRead = default!;
+#nullable restore
+#else
+        public string PropertyPaymentRead { get => _explicitNullValuePropertyPaymentRead; set { _explicitNullValuePropertyPaymentRead = value; AdditionalData?.Remove("property_payment_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_payment_read"); else _explicitNullProperties?.Remove("property_payment_read"); } }
+        private string _explicitNullValuePropertyPaymentRead = default!;
+#endif
+        /// <summary>The property_payment_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyPaymentWrite { get => _explicitNullValuePropertyPaymentWrite; set { _explicitNullValuePropertyPaymentWrite = value; AdditionalData?.Remove("property_payment_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_payment_write"); else _explicitNullProperties?.Remove("property_payment_write"); } }
+        private string? _explicitNullValuePropertyPaymentWrite = default!;
+#nullable restore
+#else
+        public string PropertyPaymentWrite { get => _explicitNullValuePropertyPaymentWrite; set { _explicitNullValuePropertyPaymentWrite = value; AdditionalData?.Remove("property_payment_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_payment_write"); else _explicitNullProperties?.Remove("property_payment_write"); } }
+        private string _explicitNullValuePropertyPaymentWrite = default!;
+#endif
+        /// <summary>The property_prospect_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyProspectRead { get => _explicitNullValuePropertyProspectRead; set { _explicitNullValuePropertyProspectRead = value; AdditionalData?.Remove("property_prospect_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_prospect_read"); else _explicitNullProperties?.Remove("property_prospect_read"); } }
+        private string? _explicitNullValuePropertyProspectRead = default!;
+#nullable restore
+#else
+        public string PropertyProspectRead { get => _explicitNullValuePropertyProspectRead; set { _explicitNullValuePropertyProspectRead = value; AdditionalData?.Remove("property_prospect_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_prospect_read"); else _explicitNullProperties?.Remove("property_prospect_read"); } }
+        private string _explicitNullValuePropertyProspectRead = default!;
+#endif
+        /// <summary>The property_prospect_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyProspectWrite { get => _explicitNullValuePropertyProspectWrite; set { _explicitNullValuePropertyProspectWrite = value; AdditionalData?.Remove("property_prospect_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_prospect_write"); else _explicitNullProperties?.Remove("property_prospect_write"); } }
+        private string? _explicitNullValuePropertyProspectWrite = default!;
+#nullable restore
+#else
+        public string PropertyProspectWrite { get => _explicitNullValuePropertyProspectWrite; set { _explicitNullValuePropertyProspectWrite = value; AdditionalData?.Remove("property_prospect_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_prospect_write"); else _explicitNullProperties?.Remove("property_prospect_write"); } }
+        private string _explicitNullValuePropertyProspectWrite = default!;
 #endif
         /// <summary>The property_quote_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -4983,6 +5115,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string PropertyReservationWrite { get => _explicitNullValuePropertyReservationWrite; set { _explicitNullValuePropertyReservationWrite = value; AdditionalData?.Remove("property_reservation_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_reservation_write"); else _explicitNullProperties?.Remove("property_reservation_write"); } }
         private string _explicitNullValuePropertyReservationWrite = default!;
 #endif
+        /// <summary>The property_resident_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyResidentRead { get => _explicitNullValuePropertyResidentRead; set { _explicitNullValuePropertyResidentRead = value; AdditionalData?.Remove("property_resident_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_resident_read"); else _explicitNullProperties?.Remove("property_resident_read"); } }
+        private string? _explicitNullValuePropertyResidentRead = default!;
+#nullable restore
+#else
+        public string PropertyResidentRead { get => _explicitNullValuePropertyResidentRead; set { _explicitNullValuePropertyResidentRead = value; AdditionalData?.Remove("property_resident_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_resident_read"); else _explicitNullProperties?.Remove("property_resident_read"); } }
+        private string _explicitNullValuePropertyResidentRead = default!;
+#endif
+        /// <summary>The property_resident_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyResidentWrite { get => _explicitNullValuePropertyResidentWrite; set { _explicitNullValuePropertyResidentWrite = value; AdditionalData?.Remove("property_resident_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_resident_write"); else _explicitNullProperties?.Remove("property_resident_write"); } }
+        private string? _explicitNullValuePropertyResidentWrite = default!;
+#nullable restore
+#else
+        public string PropertyResidentWrite { get => _explicitNullValuePropertyResidentWrite; set { _explicitNullValuePropertyResidentWrite = value; AdditionalData?.Remove("property_resident_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_resident_write"); else _explicitNullProperties?.Remove("property_resident_write"); } }
+        private string _explicitNullValuePropertyResidentWrite = default!;
+#endif
         /// <summary>The property_review_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -5003,6 +5155,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string PropertyReviewWrite { get => _explicitNullValuePropertyReviewWrite; set { _explicitNullValuePropertyReviewWrite = value; AdditionalData?.Remove("property_review_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_review_write"); else _explicitNullProperties?.Remove("property_review_write"); } }
         private string _explicitNullValuePropertyReviewWrite = default!;
 #endif
+        /// <summary>The property_unit_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyUnitRead { get => _explicitNullValuePropertyUnitRead; set { _explicitNullValuePropertyUnitRead = value; AdditionalData?.Remove("property_unit_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_unit_read"); else _explicitNullProperties?.Remove("property_unit_read"); } }
+        private string? _explicitNullValuePropertyUnitRead = default!;
+#nullable restore
+#else
+        public string PropertyUnitRead { get => _explicitNullValuePropertyUnitRead; set { _explicitNullValuePropertyUnitRead = value; AdditionalData?.Remove("property_unit_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_unit_read"); else _explicitNullProperties?.Remove("property_unit_read"); } }
+        private string _explicitNullValuePropertyUnitRead = default!;
+#endif
         /// <summary>The property_unittype_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -5012,6 +5174,36 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string PropertyUnittypeRead { get => _explicitNullValuePropertyUnittypeRead; set { _explicitNullValuePropertyUnittypeRead = value; AdditionalData?.Remove("property_unittype_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_unittype_read"); else _explicitNullProperties?.Remove("property_unittype_read"); } }
         private string _explicitNullValuePropertyUnittypeRead = default!;
+#endif
+        /// <summary>The property_unit_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyUnitWrite { get => _explicitNullValuePropertyUnitWrite; set { _explicitNullValuePropertyUnitWrite = value; AdditionalData?.Remove("property_unit_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_unit_write"); else _explicitNullProperties?.Remove("property_unit_write"); } }
+        private string? _explicitNullValuePropertyUnitWrite = default!;
+#nullable restore
+#else
+        public string PropertyUnitWrite { get => _explicitNullValuePropertyUnitWrite; set { _explicitNullValuePropertyUnitWrite = value; AdditionalData?.Remove("property_unit_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_unit_write"); else _explicitNullProperties?.Remove("property_unit_write"); } }
+        private string _explicitNullValuePropertyUnitWrite = default!;
+#endif
+        /// <summary>The property_workorder_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyWorkorderRead { get => _explicitNullValuePropertyWorkorderRead; set { _explicitNullValuePropertyWorkorderRead = value; AdditionalData?.Remove("property_workorder_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_workorder_read"); else _explicitNullProperties?.Remove("property_workorder_read"); } }
+        private string? _explicitNullValuePropertyWorkorderRead = default!;
+#nullable restore
+#else
+        public string PropertyWorkorderRead { get => _explicitNullValuePropertyWorkorderRead; set { _explicitNullValuePropertyWorkorderRead = value; AdditionalData?.Remove("property_workorder_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_workorder_read"); else _explicitNullProperties?.Remove("property_workorder_read"); } }
+        private string _explicitNullValuePropertyWorkorderRead = default!;
+#endif
+        /// <summary>The property_workorder_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyWorkorderWrite { get => _explicitNullValuePropertyWorkorderWrite; set { _explicitNullValuePropertyWorkorderWrite = value; AdditionalData?.Remove("property_workorder_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_workorder_write"); else _explicitNullProperties?.Remove("property_workorder_write"); } }
+        private string? _explicitNullValuePropertyWorkorderWrite = default!;
+#nullable restore
+#else
+        public string PropertyWorkorderWrite { get => _explicitNullValuePropertyWorkorderWrite; set { _explicitNullValuePropertyWorkorderWrite = value; AdditionalData?.Remove("property_workorder_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_workorder_write"); else _explicitNullProperties?.Remove("property_workorder_write"); } }
+        private string _explicitNullValuePropertyWorkorderWrite = default!;
 #endif
         /// <summary>The qms_action_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -5816,7 +6008,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(481)
+            return new Dictionary<string, Action<IParseNode>>(497)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6208,19 +6400,35 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "printing_template_read", n => { PrintingTemplateRead = n.GetStringValue(); } },
                 { "printing_template_write", n => { PrintingTemplateWrite = n.GetStringValue(); } },
                 { "property_availability_read", n => { PropertyAvailabilityRead = n.GetStringValue(); } },
+                { "property_building_read", n => { PropertyBuildingRead = n.GetStringValue(); } },
+                { "property_building_write", n => { PropertyBuildingWrite = n.GetStringValue(); } },
+                { "property_charge_read", n => { PropertyChargeRead = n.GetStringValue(); } },
+                { "property_charge_write", n => { PropertyChargeWrite = n.GetStringValue(); } },
                 { "property_conversation_read", n => { PropertyConversationRead = n.GetStringValue(); } },
                 { "property_conversation_write", n => { PropertyConversationWrite = n.GetStringValue(); } },
                 { "property_guest_read", n => { PropertyGuestRead = n.GetStringValue(); } },
                 { "property_guest_write", n => { PropertyGuestWrite = n.GetStringValue(); } },
+                { "property_lease_read", n => { PropertyLeaseRead = n.GetStringValue(); } },
+                { "property_lease_write", n => { PropertyLeaseWrite = n.GetStringValue(); } },
                 { "property_listing_read", n => { PropertyListingRead = n.GetStringValue(); } },
                 { "property_listing_write", n => { PropertyListingWrite = n.GetStringValue(); } },
+                { "property_payment_read", n => { PropertyPaymentRead = n.GetStringValue(); } },
+                { "property_payment_write", n => { PropertyPaymentWrite = n.GetStringValue(); } },
+                { "property_prospect_read", n => { PropertyProspectRead = n.GetStringValue(); } },
+                { "property_prospect_write", n => { PropertyProspectWrite = n.GetStringValue(); } },
                 { "property_quote_read", n => { PropertyQuoteRead = n.GetStringValue(); } },
                 { "property_quote_write", n => { PropertyQuoteWrite = n.GetStringValue(); } },
                 { "property_reservation_read", n => { PropertyReservationRead = n.GetStringValue(); } },
                 { "property_reservation_write", n => { PropertyReservationWrite = n.GetStringValue(); } },
+                { "property_resident_read", n => { PropertyResidentRead = n.GetStringValue(); } },
+                { "property_resident_write", n => { PropertyResidentWrite = n.GetStringValue(); } },
                 { "property_review_read", n => { PropertyReviewRead = n.GetStringValue(); } },
                 { "property_review_write", n => { PropertyReviewWrite = n.GetStringValue(); } },
+                { "property_unit_read", n => { PropertyUnitRead = n.GetStringValue(); } },
+                { "property_unit_write", n => { PropertyUnitWrite = n.GetStringValue(); } },
                 { "property_unittype_read", n => { PropertyUnittypeRead = n.GetStringValue(); } },
+                { "property_workorder_read", n => { PropertyWorkorderRead = n.GetStringValue(); } },
+                { "property_workorder_write", n => { PropertyWorkorderWrite = n.GetStringValue(); } },
                 { "qms_action_read", n => { QmsActionRead = n.GetStringValue(); } },
                 { "qms_action_write", n => { QmsActionWrite = n.GetStringValue(); } },
                 { "qms_audit_read", n => { QmsAuditRead = n.GetStringValue(); } },
@@ -6698,19 +6906,35 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("printing_template_read", PrintingTemplateRead);
             writer.WriteStringValue("printing_template_write", PrintingTemplateWrite);
             writer.WriteStringValue("property_availability_read", PropertyAvailabilityRead);
+            writer.WriteStringValue("property_building_read", PropertyBuildingRead);
+            writer.WriteStringValue("property_building_write", PropertyBuildingWrite);
+            writer.WriteStringValue("property_charge_read", PropertyChargeRead);
+            writer.WriteStringValue("property_charge_write", PropertyChargeWrite);
             writer.WriteStringValue("property_conversation_read", PropertyConversationRead);
             writer.WriteStringValue("property_conversation_write", PropertyConversationWrite);
             writer.WriteStringValue("property_guest_read", PropertyGuestRead);
             writer.WriteStringValue("property_guest_write", PropertyGuestWrite);
+            writer.WriteStringValue("property_lease_read", PropertyLeaseRead);
+            writer.WriteStringValue("property_lease_write", PropertyLeaseWrite);
             writer.WriteStringValue("property_listing_read", PropertyListingRead);
             writer.WriteStringValue("property_listing_write", PropertyListingWrite);
+            writer.WriteStringValue("property_payment_read", PropertyPaymentRead);
+            writer.WriteStringValue("property_payment_write", PropertyPaymentWrite);
+            writer.WriteStringValue("property_prospect_read", PropertyProspectRead);
+            writer.WriteStringValue("property_prospect_write", PropertyProspectWrite);
             writer.WriteStringValue("property_quote_read", PropertyQuoteRead);
             writer.WriteStringValue("property_quote_write", PropertyQuoteWrite);
             writer.WriteStringValue("property_reservation_read", PropertyReservationRead);
             writer.WriteStringValue("property_reservation_write", PropertyReservationWrite);
+            writer.WriteStringValue("property_resident_read", PropertyResidentRead);
+            writer.WriteStringValue("property_resident_write", PropertyResidentWrite);
             writer.WriteStringValue("property_review_read", PropertyReviewRead);
             writer.WriteStringValue("property_review_write", PropertyReviewWrite);
+            writer.WriteStringValue("property_unit_read", PropertyUnitRead);
             writer.WriteStringValue("property_unittype_read", PropertyUnittypeRead);
+            writer.WriteStringValue("property_unit_write", PropertyUnitWrite);
+            writer.WriteStringValue("property_workorder_read", PropertyWorkorderRead);
+            writer.WriteStringValue("property_workorder_write", PropertyWorkorderWrite);
             writer.WriteStringValue("qms_action_read", QmsActionRead);
             writer.WriteStringValue("qms_action_write", QmsActionWrite);
             writer.WriteStringValue("qms_audit_read", QmsAuditRead);

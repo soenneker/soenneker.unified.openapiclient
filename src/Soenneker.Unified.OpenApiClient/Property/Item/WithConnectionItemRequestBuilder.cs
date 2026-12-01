@@ -3,13 +3,21 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Property.Item.Availability;
+using Soenneker.Unified.OpenApiClient.Property.Item.Building;
+using Soenneker.Unified.OpenApiClient.Property.Item.Charge;
 using Soenneker.Unified.OpenApiClient.Property.Item.Conversation;
 using Soenneker.Unified.OpenApiClient.Property.Item.Guest;
+using Soenneker.Unified.OpenApiClient.Property.Item.Lease;
 using Soenneker.Unified.OpenApiClient.Property.Item.Listing;
+using Soenneker.Unified.OpenApiClient.Property.Item.Payment;
+using Soenneker.Unified.OpenApiClient.Property.Item.Prospect;
 using Soenneker.Unified.OpenApiClient.Property.Item.Quote;
 using Soenneker.Unified.OpenApiClient.Property.Item.Reservation;
+using Soenneker.Unified.OpenApiClient.Property.Item.Resident;
 using Soenneker.Unified.OpenApiClient.Property.Item.Review;
+using Soenneker.Unified.OpenApiClient.Property.Item.Unit;
 using Soenneker.Unified.OpenApiClient.Property.Item.Unittype;
+using Soenneker.Unified.OpenApiClient.Property.Item.Workorder;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -27,6 +35,16 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Availability.AvailabilityRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The building property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Building.BuildingRequestBuilder Building
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Building.BuildingRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The charge property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Charge.ChargeRequestBuilder Charge
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Charge.ChargeRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The conversation property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Conversation.ConversationRequestBuilder Conversation
         {
@@ -37,10 +55,25 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Guest.GuestRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The lease property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Lease.LeaseRequestBuilder Lease
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Lease.LeaseRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The listing property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Listing.ListingRequestBuilder Listing
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Listing.ListingRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The payment property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Payment.PaymentRequestBuilder Payment
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Payment.PaymentRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The prospect property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.ProspectRequestBuilder Prospect
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.ProspectRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The quote property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Quote.QuoteRequestBuilder Quote
@@ -52,15 +85,30 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Reservation.ReservationRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The resident property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Resident.ResidentRequestBuilder Resident
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Resident.ResidentRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The review property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Review.ReviewRequestBuilder Review
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Review.ReviewRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The unit property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Unit.UnitRequestBuilder Unit
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Unit.UnitRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The unittype property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Unittype.UnittypeRequestBuilder Unittype
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Unittype.UnittypeRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The workorder property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Workorder.WorkorderRequestBuilder Workorder
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Workorder.WorkorderRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Property.Item.WithConnectionItemRequestBuilder"/> and sets the default values.
