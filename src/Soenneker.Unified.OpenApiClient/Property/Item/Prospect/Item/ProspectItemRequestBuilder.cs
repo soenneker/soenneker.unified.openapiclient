@@ -22,7 +22,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ProspectItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/prospect/{id}{?fields*,raw*}", pathParameters)
+        public ProspectItemRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/prospect/{id}{?fields*,notify*,raw*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public ProspectItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/prospect/{id}{?fields*,raw*}", rawUrl)
+        public ProspectItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/prospect/{id}{?fields*,notify*,raw*}", rawUrl)
         {
         }
         /// <summary>
@@ -41,11 +41,11 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public async Task<Stream?> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream?> DeleteAsync(Action<RequestConfiguration<global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder.ProspectItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #nullable restore
 #else
-        public async Task<Stream> DeleteAsync(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
+        public async Task<Stream> DeleteAsync(Action<RequestConfiguration<global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder.ProspectItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default, CancellationToken cancellationToken = default)
         {
 #endif
             var requestInfo = ToDeleteRequestInformation(requestConfiguration);
@@ -116,11 +116,11 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder.ProspectItemRequestBuilderDeleteQueryParameters>>? requestConfiguration = default)
         {
 #nullable restore
 #else
-        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<DefaultQueryParameters>> requestConfiguration = default)
+        public RequestInformation ToDeleteRequestInformation(Action<RequestConfiguration<global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder.ProspectItemRequestBuilderDeleteQueryParameters>> requestConfiguration = default)
         {
 #endif
             var requestInfo = new RequestInformation(Method.DELETE, UrlTemplate, PathParameters);
@@ -198,6 +198,16 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder WithUrl(string rawUrl)
         {
             return new global::Soenneker.Unified.OpenApiClient.Property.Item.Prospect.Item.ProspectItemRequestBuilder(rawUrl, RequestAdapter);
+        }
+        /// <summary>
+        /// Deletes the PropertyProspect identified by `id`.
+        /// </summary>
+        [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+        public partial class ProspectItemRequestBuilderDeleteQueryParameters 
+        {
+            /// <summary>Whether to notify the people or systems attached to this resource (e.g. a calendar event&apos;s attendees) about its deletion. Only applies where the integration supports it; ignored otherwise. When omitted, the integration&apos;s default applies.</summary>
+            [QueryParameter("notify")]
+            public bool? Notify { get; set; }
         }
         /// <summary>
         /// Retrieves a single PropertyProspect by its `id`. Obtain `id` values from the corresponding list endpoint. Use `fields` to return only the fields you need.
