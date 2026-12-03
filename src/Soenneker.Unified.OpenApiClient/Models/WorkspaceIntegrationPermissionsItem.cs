@@ -1828,6 +1828,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         PropertyProspectWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "property_rateplan_read")]
+        #pragma warning disable CS1591
+        PropertyRateplanRead,
+        #pragma warning restore CS1591
         [EnumMember(Value = "plm_part_read")]
         #pragma warning disable CS1591
         PlmPartRead,

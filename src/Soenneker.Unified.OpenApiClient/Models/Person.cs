@@ -17,23 +17,38 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("created_at") is null) { _explicitNullValueCreatedAt = default!; _explicitNullProperties?.Remove("created_at"); }
-            else if (parseNode.GetChildNode("created_at") is { } nullNodeCreatedAt && nullNodeCreatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedAt = null;
+            if (parseNode.GetChildNode("hashes") is null) { _explicitNullValueHashes = default!; _explicitNullProperties?.Remove("hashes"); }
+            else if (parseNode.GetChildNode("hashes") is { } nullNodeHashes && nullNodeHashes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Hashes = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("key_version") is null) { _explicitNullValueKeyVersion = default!; _explicitNullProperties?.Remove("key_version"); }
+            else if (parseNode.GetChildNode("key_version") is { } nullNodeKeyVersion && nullNodeKeyVersion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KeyVersion = null;
+            if (parseNode.GetChildNode("last_seen_at") is null) { _explicitNullValueLastSeenAt = default!; _explicitNullProperties?.Remove("last_seen_at"); }
+            else if (parseNode.GetChildNode("last_seen_at") is { } nullNodeLastSeenAt && nullNodeLastSeenAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastSeenAt = null;
+            if (parseNode.GetChildNode("merging_hashes") is null) { _explicitNullValueMergingHashes = default!; _explicitNullProperties?.Remove("merging_hashes"); }
+            else if (parseNode.GetChildNode("merging_hashes") is { } nullNodeMergingHashes && nullNodeMergingHashes.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MergingHashes = null;
             if (parseNode.GetChildNode("new_id") is null) { _explicitNullValueNewId = default!; _explicitNullProperties?.Remove("new_id"); }
             else if (parseNode.GetChildNode("new_id") is { } nullNodeNewId && nullNodeNewId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) NewId = null;
             if (parseNode.GetChildNode("previous_ids") is null) { _explicitNullValuePreviousIds = default!; _explicitNullProperties?.Remove("previous_ids"); }
             else if (parseNode.GetChildNode("previous_ids") is { } nullNodePreviousIds && nullNodePreviousIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PreviousIds = null;
-            if (parseNode.GetChildNode("updated_at") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updated_at"); }
-            else if (parseNode.GetChildNode("updated_at") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
+            if (parseNode.GetChildNode("sources") is null) { _explicitNullValueSources = default!; _explicitNullProperties?.Remove("sources"); }
+            else if (parseNode.GetChildNode("sources") is { } nullNodeSources && nullNodeSources.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Sources = null;
+            if (parseNode.GetChildNode("workspace_id") is null) { _explicitNullValueWorkspaceId = default!; _explicitNullProperties?.Remove("workspace_id"); }
+            else if (parseNode.GetChildNode("workspace_id") is { } nullNodeWorkspaceId && nullNodeWorkspaceId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WorkspaceId = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
-        public DateTimeOffset? CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("created_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("created_at"); else _explicitNullProperties?.Remove("created_at"); } }
-        private DateTimeOffset? _explicitNullValueCreatedAt = default!;
+        /// <summary>The hashes property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Hashes { get => _explicitNullValueHashes; set { _explicitNullValueHashes = value; AdditionalData?.Remove("hashes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hashes"); else _explicitNullProperties?.Remove("hashes"); } }
+        private List<string>? _explicitNullValueHashes = default!;
+#nullable restore
+#else
+        public List<string> Hashes { get => _explicitNullValueHashes; set { _explicitNullValueHashes = value; AdditionalData?.Remove("hashes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hashes"); else _explicitNullProperties?.Remove("hashes"); } }
+        private List<string> _explicitNullValueHashes = default!;
+#endif
         /// <summary>The id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -44,7 +59,23 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
-        /// <summary>The new_id property</summary>
+        /// <summary>internal: version of the key this person was last written with; each hash also carries its own `v&lt;version&gt;:` prefix, for an emergency key rotation</summary>
+        public double? KeyVersion { get => _explicitNullValueKeyVersion; set { _explicitNullValueKeyVersion = value; AdditionalData?.Remove("key_version"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("key_version"); else _explicitNullProperties?.Remove("key_version"); } }
+        private double? _explicitNullValueKeyVersion = default!;
+        /// <summary>internal: last time a record with these emails was seen in the workspace&apos;s data; drives the retention TTL (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? LastSeenAt { get => _explicitNullValueLastSeenAt; set { _explicitNullValueLastSeenAt = value; AdditionalData?.Remove("last_seen_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_seen_at"); else _explicitNullProperties?.Remove("last_seen_at"); } }
+        private DateTimeOffset? _explicitNullValueLastSeenAt = default!;
+        /// <summary>internal: a merged-away person&apos;s hashes, parked here until the surviving person holds them (crash-safe merge)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? MergingHashes { get => _explicitNullValueMergingHashes; set { _explicitNullValueMergingHashes = value; AdditionalData?.Remove("merging_hashes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("merging_hashes"); else _explicitNullProperties?.Remove("merging_hashes"); } }
+        private List<string>? _explicitNullValueMergingHashes = default!;
+#nullable restore
+#else
+        public List<string> MergingHashes { get => _explicitNullValueMergingHashes; set { _explicitNullValueMergingHashes = value; AdditionalData?.Remove("merging_hashes"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("merging_hashes"); else _explicitNullProperties?.Remove("merging_hashes"); } }
+        private List<string> _explicitNullValueMergingHashes = default!;
+#endif
+        /// <summary>set when this person was merged into another; clients should follow new_id to the surviving record</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? NewId { get => _explicitNullValueNewId; set { _explicitNullValueNewId = value; AdditionalData?.Remove("new_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("new_id"); else _explicitNullProperties?.Remove("new_id"); } }
@@ -54,7 +85,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string NewId { get => _explicitNullValueNewId; set { _explicitNullValueNewId = value; AdditionalData?.Remove("new_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("new_id"); else _explicitNullProperties?.Remove("new_id"); } }
         private string _explicitNullValueNewId = default!;
 #endif
-        /// <summary>The previous_ids property</summary>
+        /// <summary>ids of persons that were merged into this one; a stored id matching any of these refers to this person</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? PreviousIds { get => _explicitNullValuePreviousIds; set { _explicitNullValuePreviousIds = value; AdditionalData?.Remove("previous_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previous_ids"); else _explicitNullProperties?.Remove("previous_ids"); } }
@@ -64,9 +95,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public List<string> PreviousIds { get => _explicitNullValuePreviousIds; set { _explicitNullValuePreviousIds = value; AdditionalData?.Remove("previous_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("previous_ids"); else _explicitNullProperties?.Remove("previous_ids"); } }
         private List<string> _explicitNullValuePreviousIds = default!;
 #endif
-        /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
-        public DateTimeOffset? UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updated_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updated_at"); else _explicitNullProperties?.Remove("updated_at"); } }
-        private DateTimeOffset? _explicitNullValueUpdatedAt = default!;
+        /// <summary>internal: each hash with the connection whose record carried it, so deleting the connection deletes its data</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.PersonSource>? Sources { get => _explicitNullValueSources; set { _explicitNullValueSources = value; AdditionalData?.Remove("sources"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sources"); else _explicitNullProperties?.Remove("sources"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.PersonSource>? _explicitNullValueSources = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.PersonSource> Sources { get => _explicitNullValueSources; set { _explicitNullValueSources = value; AdditionalData?.Remove("sources"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sources"); else _explicitNullProperties?.Remove("sources"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.PersonSource> _explicitNullValueSources = default!;
+#endif
+        /// <summary>internal: the person&apos;s scope. The workspace whose records built it (unified_person), or the reserved GLOBAL_PERSON_SCOPE for the shared cross-workspace graph (unified_person_global). never returned by the API (reference to KmsSpace)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? WorkspaceId { get => _explicitNullValueWorkspaceId; set { _explicitNullValueWorkspaceId = value; AdditionalData?.Remove("workspace_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workspace_id"); else _explicitNullProperties?.Remove("workspace_id"); } }
+        private string? _explicitNullValueWorkspaceId = default!;
+#nullable restore
+#else
+        public string WorkspaceId { get => _explicitNullValueWorkspaceId; set { _explicitNullValueWorkspaceId = value; AdditionalData?.Remove("workspace_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("workspace_id"); else _explicitNullProperties?.Remove("workspace_id"); } }
+        private string _explicitNullValueWorkspaceId = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Models.Person"/> and sets the default values.
         /// </summary>
@@ -90,13 +138,17 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(9)
             {
-                { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
+                { "hashes", n => { Hashes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "key_version", n => { KeyVersion = n.GetDoubleValue(); } },
+                { "last_seen_at", n => { LastSeenAt = n.GetDateTimeOffsetValue(); } },
+                { "merging_hashes", n => { MergingHashes = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "new_id", n => { NewId = n.GetStringValue(); } },
                 { "previous_ids", n => { PreviousIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
-                { "updated_at", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
+                { "sources", n => { Sources = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.PersonSource>(global::Soenneker.Unified.OpenApiClient.Models.PersonSource.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "workspace_id", n => { WorkspaceId = n.GetStringValue(); } },
             };
         }
         /// <summary>
@@ -106,11 +158,15 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteDateTimeOffsetValue("created_at", CreatedAt);
+            writer.WriteCollectionOfPrimitiveValues<string>("hashes", Hashes);
             writer.WriteStringValue("id", Id);
+            writer.WriteDoubleValue("key_version", KeyVersion);
+            writer.WriteDateTimeOffsetValue("last_seen_at", LastSeenAt);
+            writer.WriteCollectionOfPrimitiveValues<string>("merging_hashes", MergingHashes);
             writer.WriteStringValue("new_id", NewId);
             writer.WriteCollectionOfPrimitiveValues<string>("previous_ids", PreviousIds);
-            writer.WriteDateTimeOffsetValue("updated_at", UpdatedAt);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.PersonSource>("sources", Sources);
+            writer.WriteStringValue("workspace_id", WorkspaceId);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

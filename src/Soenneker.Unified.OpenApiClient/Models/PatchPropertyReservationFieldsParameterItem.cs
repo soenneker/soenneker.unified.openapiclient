@@ -128,6 +128,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         WebUrl,
         #pragma warning restore CS1591
+        [EnumMember(Value = "rateplan_ids")]
+        #pragma warning disable CS1591
+        RateplanIds,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metadata")]
         #pragma warning disable CS1591
         Metadata,

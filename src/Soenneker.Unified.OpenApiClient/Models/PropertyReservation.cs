@@ -65,6 +65,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("paid_amount") is { } nullNodePaidAmount && nullNodePaidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PaidAmount = null;
             if (parseNode.GetChildNode("pets") is null) { _explicitNullValuePets = default!; _explicitNullProperties?.Remove("pets"); }
             else if (parseNode.GetChildNode("pets") is { } nullNodePets && nullNodePets.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Pets = null;
+            if (parseNode.GetChildNode("rateplan_ids") is null) { _explicitNullValueRateplanIds = default!; _explicitNullProperties?.Remove("rateplan_ids"); }
+            else if (parseNode.GetChildNode("rateplan_ids") is { } nullNodeRateplanIds && nullNodeRateplanIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RateplanIds = null;
             if (parseNode.GetChildNode("raw") is null) { _explicitNullValueRaw = default!; _explicitNullProperties?.Remove("raw"); }
             else if (parseNode.GetChildNode("raw") is { } nullNodeRaw && nullNodeRaw.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Raw = null;
             if (parseNode.GetChildNode("source") is null) { _explicitNullValueSource = default!; _explicitNullProperties?.Remove("source"); }
@@ -248,6 +250,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>number of pets</summary>
         public double? Pets { get => _explicitNullValuePets; set { _explicitNullValuePets = value; AdditionalData?.Remove("pets"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("pets"); else _explicitNullProperties?.Remove("pets"); } }
         private double? _explicitNullValuePets = default!;
+        /// <summary>Property Rateplans the booked rooms are priced with</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? RateplanIds { get => _explicitNullValueRateplanIds; set { _explicitNullValueRateplanIds = value; AdditionalData?.Remove("rateplan_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rateplan_ids"); else _explicitNullProperties?.Remove("rateplan_ids"); } }
+        private List<string>? _explicitNullValueRateplanIds = default!;
+#nullable restore
+#else
+        public List<string> RateplanIds { get => _explicitNullValueRateplanIds; set { _explicitNullValueRateplanIds = value; AdditionalData?.Remove("rateplan_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("rateplan_ids"); else _explicitNullProperties?.Remove("rateplan_ids"); } }
+        private List<string> _explicitNullValueRateplanIds = default!;
+#endif
         /// <summary>raw data from the integration</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -323,7 +335,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(32)
+            return new Dictionary<string, Action<IParseNode>>(33)
             {
                 { "adults", n => { Adults = n.GetDoubleValue(); } },
                 { "balance_amount", n => { BalanceAmount = n.GetDoubleValue(); } },
@@ -349,6 +361,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "notes", n => { Notes = n.GetStringValue(); } },
                 { "paid_amount", n => { PaidAmount = n.GetDoubleValue(); } },
                 { "pets", n => { Pets = n.GetDoubleValue(); } },
+                { "rateplan_ids", n => { RateplanIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyReservationRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.PropertyReservationRawProperty.CreateFromDiscriminatorValue); } },
                 { "source", n => { Source = n.GetStringValue(); } },
                 { "start_at", n => { StartAt = n.GetDateTimeOffsetValue(); } },
@@ -390,6 +403,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("notes", Notes);
             writer.WriteDoubleValue("paid_amount", PaidAmount);
             writer.WriteDoubleValue("pets", Pets);
+            writer.WriteCollectionOfPrimitiveValues<string>("rateplan_ids", RateplanIds);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyReservationRawProperty>("raw", Raw);
             writer.WriteStringValue("source", Source);
             writer.WriteDateTimeOffsetValue("start_at", StartAt);

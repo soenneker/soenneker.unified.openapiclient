@@ -12,6 +12,7 @@ using Soenneker.Unified.OpenApiClient.Property.Item.Listing;
 using Soenneker.Unified.OpenApiClient.Property.Item.Payment;
 using Soenneker.Unified.OpenApiClient.Property.Item.Prospect;
 using Soenneker.Unified.OpenApiClient.Property.Item.Quote;
+using Soenneker.Unified.OpenApiClient.Property.Item.Rateplan;
 using Soenneker.Unified.OpenApiClient.Property.Item.Reservation;
 using Soenneker.Unified.OpenApiClient.Property.Item.Resident;
 using Soenneker.Unified.OpenApiClient.Property.Item.Review;
@@ -79,6 +80,11 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Quote.QuoteRequestBuilder Quote
         {
             get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Quote.QuoteRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The rateplan property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Property.Item.Rateplan.RateplanRequestBuilder Rateplan
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Property.Item.Rateplan.RateplanRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The reservation property</summary>
         public global::Soenneker.Unified.OpenApiClient.Property.Item.Reservation.ReservationRequestBuilder Reservation

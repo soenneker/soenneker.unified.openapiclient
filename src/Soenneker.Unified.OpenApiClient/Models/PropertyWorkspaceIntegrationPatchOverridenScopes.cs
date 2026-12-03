@@ -833,6 +833,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("property_quote_read") is { } nullNodePropertyQuoteRead && nullNodePropertyQuoteRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyQuoteRead = null;
             if (parseNode.GetChildNode("property_quote_write") is null) { _explicitNullValuePropertyQuoteWrite = default!; _explicitNullProperties?.Remove("property_quote_write"); }
             else if (parseNode.GetChildNode("property_quote_write") is { } nullNodePropertyQuoteWrite && nullNodePropertyQuoteWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyQuoteWrite = null;
+            if (parseNode.GetChildNode("property_rateplan_read") is null) { _explicitNullValuePropertyRateplanRead = default!; _explicitNullProperties?.Remove("property_rateplan_read"); }
+            else if (parseNode.GetChildNode("property_rateplan_read") is { } nullNodePropertyRateplanRead && nullNodePropertyRateplanRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyRateplanRead = null;
             if (parseNode.GetChildNode("property_reservation_read") is null) { _explicitNullValuePropertyReservationRead = default!; _explicitNullProperties?.Remove("property_reservation_read"); }
             else if (parseNode.GetChildNode("property_reservation_read") is { } nullNodePropertyReservationRead && nullNodePropertyReservationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PropertyReservationRead = null;
             if (parseNode.GetChildNode("property_reservation_write") is null) { _explicitNullValuePropertyReservationWrite = default!; _explicitNullProperties?.Remove("property_reservation_write"); }
@@ -5095,6 +5097,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string PropertyQuoteWrite { get => _explicitNullValuePropertyQuoteWrite; set { _explicitNullValuePropertyQuoteWrite = value; AdditionalData?.Remove("property_quote_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_quote_write"); else _explicitNullProperties?.Remove("property_quote_write"); } }
         private string _explicitNullValuePropertyQuoteWrite = default!;
 #endif
+        /// <summary>The property_rateplan_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PropertyRateplanRead { get => _explicitNullValuePropertyRateplanRead; set { _explicitNullValuePropertyRateplanRead = value; AdditionalData?.Remove("property_rateplan_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_rateplan_read"); else _explicitNullProperties?.Remove("property_rateplan_read"); } }
+        private string? _explicitNullValuePropertyRateplanRead = default!;
+#nullable restore
+#else
+        public string PropertyRateplanRead { get => _explicitNullValuePropertyRateplanRead; set { _explicitNullValuePropertyRateplanRead = value; AdditionalData?.Remove("property_rateplan_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("property_rateplan_read"); else _explicitNullProperties?.Remove("property_rateplan_read"); } }
+        private string _explicitNullValuePropertyRateplanRead = default!;
+#endif
         /// <summary>The property_reservation_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -6008,7 +6020,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(497)
+            return new Dictionary<string, Action<IParseNode>>(498)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6418,6 +6430,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "property_prospect_write", n => { PropertyProspectWrite = n.GetStringValue(); } },
                 { "property_quote_read", n => { PropertyQuoteRead = n.GetStringValue(); } },
                 { "property_quote_write", n => { PropertyQuoteWrite = n.GetStringValue(); } },
+                { "property_rateplan_read", n => { PropertyRateplanRead = n.GetStringValue(); } },
                 { "property_reservation_read", n => { PropertyReservationRead = n.GetStringValue(); } },
                 { "property_reservation_write", n => { PropertyReservationWrite = n.GetStringValue(); } },
                 { "property_resident_read", n => { PropertyResidentRead = n.GetStringValue(); } },
@@ -6924,6 +6937,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("property_prospect_write", PropertyProspectWrite);
             writer.WriteStringValue("property_quote_read", PropertyQuoteRead);
             writer.WriteStringValue("property_quote_write", PropertyQuoteWrite);
+            writer.WriteStringValue("property_rateplan_read", PropertyRateplanRead);
             writer.WriteStringValue("property_reservation_read", PropertyReservationRead);
             writer.WriteStringValue("property_reservation_write", PropertyReservationWrite);
             writer.WriteStringValue("property_resident_read", PropertyResidentRead);

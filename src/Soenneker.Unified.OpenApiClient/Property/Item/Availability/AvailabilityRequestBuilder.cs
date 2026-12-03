@@ -22,7 +22,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Availability
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AvailabilityRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/availability{?end_lt*,fields*,limit*,listing_id*,offset*,order*,query*,raw*,sort*,start_gte*,unittype_id*,updated_gte*}", pathParameters)
+        public AvailabilityRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/availability{?end_lt*,fields*,limit*,listing_id*,offset*,order*,query*,rateplan_id*,raw*,sort*,start_gte*,unittype_id*,updated_gte*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Availability
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public AvailabilityRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/availability{?end_lt*,fields*,limit*,listing_id*,offset*,order*,query*,raw*,sort*,start_gte*,unittype_id*,updated_gte*}", rawUrl)
+        public AvailabilityRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/property/{connectionId}/availability{?end_lt*,fields*,limit*,listing_id*,offset*,order*,query*,rateplan_id*,raw*,sort*,start_gte*,unittype_id*,updated_gte*}", rawUrl)
         {
         }
         /// <summary>
@@ -146,6 +146,16 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Availability
 #else
             [QueryParameter("query")]
             public string Query { get; set; }
+#endif
+            /// <summary>The property rate plan ID to filter by</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("rateplan_id")]
+            public string? RateplanId { get; set; }
+#nullable restore
+#else
+            [QueryParameter("rateplan_id")]
+            public string RateplanId { get; set; }
 #endif
             /// <summary>Raw parameters to include in the 3rd-party request. Encoded as a URL component. eg. raw parameters: foo=bar&amp;zoo=bar -&gt; raw=foo%3Dbar%26zoo%3Dbar</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

@@ -64,6 +64,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         LineItems,
         #pragma warning restore CS1591
+        [EnumMember(Value = "rateplan_id")]
+        #pragma warning disable CS1591
+        RateplanId,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,
