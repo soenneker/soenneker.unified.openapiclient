@@ -49,6 +49,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("prompt_region") is { } nullNodePromptRegion && nullNodePromptRegion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromptRegion = null;
             if (parseNode.GetChildNode("refresh_url") is null) { _explicitNullValueRefreshUrl = default!; _explicitNullProperties?.Remove("refresh_url"); }
             else if (parseNode.GetChildNode("refresh_url") is { } nullNodeRefreshUrl && nullNodeRefreshUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RefreshUrl = null;
+            if (parseNode.GetChildNode("reviewed_permissions") is null) { _explicitNullValueReviewedPermissions = default!; _explicitNullProperties?.Remove("reviewed_permissions"); }
+            else if (parseNode.GetChildNode("reviewed_permissions") is { } nullNodeReviewedPermissions && nullNodeReviewedPermissions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReviewedPermissions = null;
             if (parseNode.GetChildNode("secretsmanager_id") is null) { _explicitNullValueSecretsmanagerId = default!; _explicitNullProperties?.Remove("secretsmanager_id"); }
             else if (parseNode.GetChildNode("secretsmanager_id") is { } nullNodeSecretsmanagerId && nullNodeSecretsmanagerId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SecretsmanagerId = null;
             if (parseNode.GetChildNode("secretsmanager_key") is null) { _explicitNullValueSecretsmanagerKey = default!; _explicitNullProperties?.Remove("secretsmanager_key"); }
@@ -199,6 +201,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string RefreshUrl { get => _explicitNullValueRefreshUrl; set { _explicitNullValueRefreshUrl = value; AdditionalData?.Remove("refresh_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("refresh_url"); else _explicitNullProperties?.Remove("refresh_url"); } }
         private string _explicitNullValueRefreshUrl = default!;
 #endif
+        /// <summary>every permission the integration offered when `permissions` was last saved; permissions added since are new to this workspace</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem?>? ReviewedPermissions { get => _explicitNullValueReviewedPermissions; set { _explicitNullValueReviewedPermissions = value; AdditionalData?.Remove("reviewed_permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reviewed_permissions"); else _explicitNullProperties?.Remove("reviewed_permissions"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem?>? _explicitNullValueReviewedPermissions = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem?> ReviewedPermissions { get => _explicitNullValueReviewedPermissions; set { _explicitNullValueReviewedPermissions = value; AdditionalData?.Remove("reviewed_permissions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("reviewed_permissions"); else _explicitNullProperties?.Remove("reviewed_permissions"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem?> _explicitNullValueReviewedPermissions = default!;
+#endif
         /// <summary>the ID of the SecretsManager object</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -279,7 +291,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(23)
+            return new Dictionary<string, Action<IParseNode>>(24)
             {
                 { "api_url", n => { ApiUrl = n.GetStringValue(); } },
                 { "auth", n => { Auth = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyWorkspaceIntegrationAuth>(global::Soenneker.Unified.OpenApiClient.Models.PropertyWorkspaceIntegrationAuth.CreateFromDiscriminatorValue); } },
@@ -297,6 +309,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "permissions", n => { Permissions = n.GetCollectionOfEnumValues<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationPermissionsItem>()?.AsList(); } },
                 { "prompt_region", n => { PromptRegion = n.GetBoolValue(); } },
                 { "refresh_url", n => { RefreshUrl = n.GetStringValue(); } },
+                { "reviewed_permissions", n => { ReviewedPermissions = n.GetCollectionOfEnumValues<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem>()?.AsList(); } },
                 { "secretsmanager_id", n => { SecretsmanagerId = n.GetStringValue(); } },
                 { "secretsmanager_key", n => { SecretsmanagerKey = n.GetStringValue(); } },
                 { "success_redirect", n => { SuccessRedirect = n.GetStringValue(); } },
@@ -329,6 +342,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteCollectionOfEnumValues<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationPermissionsItem>("permissions", Permissions);
             writer.WriteBoolValue("prompt_region", PromptRegion);
             writer.WriteStringValue("refresh_url", RefreshUrl);
+            writer.WriteCollectionOfEnumValues<global::Soenneker.Unified.OpenApiClient.Models.WorkspaceIntegrationReviewedPermissionsItem>("reviewed_permissions", ReviewedPermissions);
             writer.WriteStringValue("secretsmanager_id", SecretsmanagerId);
             writer.WriteStringValue("secretsmanager_key", SecretsmanagerKey);
             writer.WriteStringValue("success_redirect", SuccessRedirect);
