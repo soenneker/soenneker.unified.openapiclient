@@ -68,6 +68,30 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Metrics,
         #pragma warning restore CS1591
+        [EnumMember(Value = "platform")]
+        #pragma warning disable CS1591
+        Platform,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "published_at")]
+        #pragma warning disable CS1591
+        PublishedAt,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "error_message")]
+        #pragma warning disable CS1591
+        ErrorMessage,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "first_comment")]
+        #pragma warning disable CS1591
+        FirstComment,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "visibility")]
+        #pragma warning disable CS1591
+        Visibility,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "is_ai_generated")]
+        #pragma warning disable CS1591
+        IsAiGenerated,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metadata")]
         #pragma warning disable CS1591
         Metadata,

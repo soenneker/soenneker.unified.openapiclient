@@ -100,5 +100,21 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Instructions,
         #pragma warning restore CS1591
+        [EnumMember(Value = "queue_identifier")]
+        #pragma warning disable CS1591
+        QueueIdentifier,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "disposition")]
+        #pragma warning disable CS1591
+        Disposition,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "notes")]
+        #pragma warning disable CS1591
+        Notes,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "tags")]
+        #pragma warning disable CS1591
+        Tags,
+        #pragma warning restore CS1591
     }
 }

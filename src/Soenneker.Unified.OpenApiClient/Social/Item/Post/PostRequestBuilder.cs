@@ -35,7 +35,7 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PostRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/social/{connectionId}/post{?fields*,limit*,offset*,order*,profile_id*,query*,raw*,sort*,updated_gte*}", pathParameters)
+        public PostRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/social/{connectionId}/post{?end_lt*,fields*,limit*,offset*,order*,profile_id*,query*,raw*,sort*,start_gte*,status*,type*,updated_gte*}", pathParameters)
         {
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PostRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/social/{connectionId}/post{?fields*,limit*,offset*,order*,profile_id*,query*,raw*,sort*,updated_gte*}", rawUrl)
+        public PostRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/social/{connectionId}/post{?end_lt*,fields*,limit*,offset*,order*,profile_id*,query*,raw*,sort*,start_gte*,status*,type*,updated_gte*}", rawUrl)
         {
         }
         /// <summary>
@@ -141,6 +141,16 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PostRequestBuilderGetQueryParameters 
         {
+            /// <summary>Posts published (or scheduled to publish) before this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("end_lt")]
+            public string? EndLt { get; set; }
+#nullable restore
+#else
+            [QueryParameter("end_lt")]
+            public string EndLt { get; set; }
+#endif
             /// <summary>Fields to return</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -213,6 +223,42 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
             #pragma warning disable CS1591
             [QueryParameter("sort")]
             public string Sort { get; set; }
+            #pragma warning restore CS1591
+#endif
+            /// <summary>Posts published (or scheduled to publish) at or after this time (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("start_gte")]
+            public string? StartGte { get; set; }
+#nullable restore
+#else
+            [QueryParameter("start_gte")]
+            public string StartGte { get; set; }
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("status")]
+            public string? Status { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("status")]
+            public string Status { get; set; }
+            #pragma warning restore CS1591
+#endif
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            #pragma warning disable CS1591
+            [QueryParameter("type")]
+            public string? Type { get; set; }
+            #pragma warning restore CS1591
+#nullable restore
+#else
+            #pragma warning disable CS1591
+            [QueryParameter("type")]
+            public string Type { get; set; }
             #pragma warning restore CS1591
 #endif
             /// <summary>Return only results whose updated date is equal or greater to this value (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>

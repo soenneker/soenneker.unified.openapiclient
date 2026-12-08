@@ -19,6 +19,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Gif,
         #pragma warning restore CS1591
+        [EnumMember(Value = "DOCUMENT")]
+        #pragma warning disable CS1591
+        Document,
+        #pragma warning restore CS1591
         [EnumMember(Value = "OTHER")]
         #pragma warning disable CS1591
         Other,

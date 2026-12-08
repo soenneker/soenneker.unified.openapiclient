@@ -208,6 +208,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         EmploymentStatusReason,
         #pragma warning restore CS1591
+        [EnumMember(Value = "is_i9_verified")]
+        #pragma warning disable CS1591
+        IsI9Verified,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "i9_verified_at")]
+        #pragma warning disable CS1591
+        I9VerifiedAt,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,

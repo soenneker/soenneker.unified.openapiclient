@@ -39,6 +39,18 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Story,
         #pragma warning restore CS1591
+        [EnumMember(Value = "REEL")]
+        #pragma warning disable CS1591
+        Reel,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SHORT")]
+        #pragma warning disable CS1591
+        ShortValue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CAROUSEL")]
+        #pragma warning disable CS1591
+        Carousel,
+        #pragma warning restore CS1591
         [EnumMember(Value = "OTHER")]
         #pragma warning disable CS1591
         Other,

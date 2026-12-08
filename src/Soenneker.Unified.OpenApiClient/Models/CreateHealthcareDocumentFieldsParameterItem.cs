@@ -76,5 +76,17 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Raw,
         #pragma warning restore CS1591
+        [EnumMember(Value = "is_draft")]
+        #pragma warning disable CS1591
+        IsDraft,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "is_ai_generated")]
+        #pragma warning disable CS1591
+        IsAiGenerated,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "text")]
+        #pragma warning disable CS1591
+        Text,
+        #pragma warning restore CS1591
     }
 }

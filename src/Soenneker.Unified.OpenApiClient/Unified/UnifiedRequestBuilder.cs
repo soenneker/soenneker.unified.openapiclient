@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Unified.Apicall;
+using Soenneker.Unified.OpenApiClient.Unified.Apicallusage;
 using Soenneker.Unified.OpenApiClient.Unified.Connection;
 using Soenneker.Unified.OpenApiClient.Unified.EnvironmentNamespace;
 using Soenneker.Unified.OpenApiClient.Unified.Integration;
@@ -28,6 +29,11 @@ namespace Soenneker.Unified.OpenApiClient.Unified
         public global::Soenneker.Unified.OpenApiClient.Unified.Apicall.ApicallRequestBuilder Apicall
         {
             get => new global::Soenneker.Unified.OpenApiClient.Unified.Apicall.ApicallRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The apicallusage property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Unified.Apicallusage.ApicallusageRequestBuilder Apicallusage
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Unified.Apicallusage.ApicallusageRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The connection property</summary>
         public global::Soenneker.Unified.OpenApiClient.Unified.Connection.ConnectionRequestBuilder Connection

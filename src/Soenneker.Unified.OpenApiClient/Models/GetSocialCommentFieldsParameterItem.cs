@@ -56,6 +56,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         IsHidden,
         #pragma warning restore CS1591
+        [EnumMember(Value = "is_deleted")]
+        #pragma warning disable CS1591
+        IsDeleted,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "is_from_profile")]
+        #pragma warning disable CS1591
+        IsFromProfile,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metrics")]
         #pragma warning disable CS1591
         Metrics,

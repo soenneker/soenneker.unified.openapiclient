@@ -31,6 +31,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Deleted,
         #pragma warning restore CS1591
+        [EnumMember(Value = "FAILED")]
+        #pragma warning disable CS1591
+        Failed,
+        #pragma warning restore CS1591
         [EnumMember(Value = "OTHER")]
         #pragma warning disable CS1591
         Other,

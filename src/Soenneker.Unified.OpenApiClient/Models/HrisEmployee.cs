@@ -55,10 +55,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("has_mfa") is { } nullNodeHasMfa && nullNodeHasMfa.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasMfa = null;
             if (parseNode.GetChildNode("hired_at") is null) { _explicitNullValueHiredAt = default!; _explicitNullProperties?.Remove("hired_at"); }
             else if (parseNode.GetChildNode("hired_at") is { } nullNodeHiredAt && nullNodeHiredAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HiredAt = null;
+            if (parseNode.GetChildNode("i9_verified_at") is null) { _explicitNullValueI9VerifiedAt = default!; _explicitNullProperties?.Remove("i9_verified_at"); }
+            else if (parseNode.GetChildNode("i9_verified_at") is { } nullNodeI9VerifiedAt && nullNodeI9VerifiedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) I9VerifiedAt = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("image_url") is null) { _explicitNullValueImageUrl = default!; _explicitNullProperties?.Remove("image_url"); }
             else if (parseNode.GetChildNode("image_url") is { } nullNodeImageUrl && nullNodeImageUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ImageUrl = null;
+            if (parseNode.GetChildNode("is_i9_verified") is null) { _explicitNullValueIsI9Verified = default!; _explicitNullProperties?.Remove("is_i9_verified"); }
+            else if (parseNode.GetChildNode("is_i9_verified") is { } nullNodeIsI9Verified && nullNodeIsI9Verified.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsI9Verified = null;
             if (parseNode.GetChildNode("job_id") is null) { _explicitNullValueJobId = default!; _explicitNullProperties?.Remove("job_id"); }
             else if (parseNode.GetChildNode("job_id") is { } nullNodeJobId && nullNodeJobId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) JobId = null;
             if (parseNode.GetChildNode("language_locale") is null) { _explicitNullValueLanguageLocale = default!; _explicitNullProperties?.Remove("language_locale"); }
@@ -252,6 +256,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The employee&apos;s start date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? HiredAt { get => _explicitNullValueHiredAt; set { _explicitNullValueHiredAt = value; AdditionalData?.Remove("hired_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hired_at"); else _explicitNullProperties?.Remove("hired_at"); } }
         private DateTimeOffset? _explicitNullValueHiredAt = default!;
+        /// <summary>when the employee&apos;s US Form I-9 was verified (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? I9VerifiedAt { get => _explicitNullValueI9VerifiedAt; set { _explicitNullValueI9VerifiedAt = value; AdditionalData?.Remove("i9_verified_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("i9_verified_at"); else _explicitNullProperties?.Remove("i9_verified_at"); } }
+        private DateTimeOffset? _explicitNullValueI9VerifiedAt = default!;
         /// <summary>The id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -272,6 +279,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string ImageUrl { get => _explicitNullValueImageUrl; set { _explicitNullValueImageUrl = value; AdditionalData?.Remove("image_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("image_url"); else _explicitNullProperties?.Remove("image_url"); } }
         private string _explicitNullValueImageUrl = default!;
 #endif
+        /// <summary>whether the employee&apos;s US Form I-9 (employment eligibility) has been verified</summary>
+        public bool? IsI9Verified { get => _explicitNullValueIsI9Verified; set { _explicitNullValueIsI9Verified = value; AdditionalData?.Remove("is_i9_verified"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_i9_verified"); else _explicitNullProperties?.Remove("is_i9_verified"); } }
+        private bool? _explicitNullValueIsI9Verified = default!;
         /// <summary>the hris_job (position) this employee holds; their primary job when they hold more than one</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -507,7 +517,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(52)
+            return new Dictionary<string, Action<IParseNode>>(54)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress.CreateFromDiscriminatorValue); } },
                 { "bio", n => { Bio = n.GetStringValue(); } },
@@ -528,8 +538,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "groups", n => { Groups = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisGroup>(global::Soenneker.Unified.OpenApiClient.Models.HrisGroup.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "has_mfa", n => { HasMfa = n.GetBoolValue(); } },
                 { "hired_at", n => { HiredAt = n.GetDateTimeOffsetValue(); } },
+                { "i9_verified_at", n => { I9VerifiedAt = n.GetDateTimeOffsetValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "image_url", n => { ImageUrl = n.GetStringValue(); } },
+                { "is_i9_verified", n => { IsI9Verified = n.GetBoolValue(); } },
                 { "job_id", n => { JobId = n.GetStringValue(); } },
                 { "language_locale", n => { LanguageLocale = n.GetStringValue(); } },
                 { "last_name", n => { LastName = n.GetStringValue(); } },
@@ -589,8 +601,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisGroup>("groups", Groups);
             writer.WriteBoolValue("has_mfa", HasMfa);
             writer.WriteDateTimeOffsetValue("hired_at", HiredAt);
+            writer.WriteDateTimeOffsetValue("i9_verified_at", I9VerifiedAt);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("image_url", ImageUrl);
+            writer.WriteBoolValue("is_i9_verified", IsI9Verified);
             writer.WriteStringValue("job_id", JobId);
             writer.WriteStringValue("language_locale", LanguageLocale);
             writer.WriteStringValue("last_name", LastName);
