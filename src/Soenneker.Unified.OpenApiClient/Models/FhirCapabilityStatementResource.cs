@@ -19,6 +19,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("interaction") is null) { _explicitNullValueInteraction = default!; _explicitNullProperties?.Remove("interaction"); }
             else if (parseNode.GetChildNode("interaction") is { } nullNodeInteraction && nullNodeInteraction.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Interaction = null;
+            if (parseNode.GetChildNode("operation") is null) { _explicitNullValueOperation = default!; _explicitNullProperties?.Remove("operation"); }
+            else if (parseNode.GetChildNode("operation") is { } nullNodeOperation && nullNodeOperation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Operation = null;
             if (parseNode.GetChildNode("searchParam") is null) { _explicitNullValueSearchParam = default!; _explicitNullProperties?.Remove("searchParam"); }
             else if (parseNode.GetChildNode("searchParam") is { } nullNodeSearchParam && nullNodeSearchParam.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SearchParam = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
@@ -36,6 +38,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementInteraction> Interaction { get => _explicitNullValueInteraction; set { _explicitNullValueInteraction = value; AdditionalData?.Remove("interaction"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interaction"); else _explicitNullProperties?.Remove("interaction"); } }
         private List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementInteraction> _explicitNullValueInteraction = default!;
+#endif
+        /// <summary>Definition of a resource operation</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation>? Operation { get => _explicitNullValueOperation; set { _explicitNullValueOperation = value; AdditionalData?.Remove("operation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operation"); else _explicitNullProperties?.Remove("operation"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation>? _explicitNullValueOperation = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation> Operation { get => _explicitNullValueOperation; set { _explicitNullValueOperation = value; AdditionalData?.Remove("operation"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("operation"); else _explicitNullProperties?.Remove("operation"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation> _explicitNullValueOperation = default!;
 #endif
         /// <summary>Search parameters supported by implementation</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -80,9 +92,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>
+            return new Dictionary<string, Action<IParseNode>>(4)
             {
                 { "interaction", n => { Interaction = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementInteraction>(global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementInteraction.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "operation", n => { Operation = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation>(global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "searchParam", n => { SearchParam = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementSearchParam>(global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementSearchParam.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "type", n => { Type = n.GetStringValue(); } },
             };
@@ -95,6 +108,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementInteraction>("interaction", Interaction);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementOperation>("operation", Operation);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.FhirCapabilityStatementSearchParam>("searchParam", SearchParam);
             writer.WriteStringValue("type", Type);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

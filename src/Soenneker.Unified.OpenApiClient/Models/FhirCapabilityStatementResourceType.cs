@@ -55,5 +55,33 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         DiagnosticReport,
         #pragma warning restore CS1591
+        [EnumMember(Value = "DocumentReference")]
+        #pragma warning disable CS1591
+        DocumentReference,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "Procedure")]
+        #pragma warning disable CS1591
+        Procedure,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CarePlan")]
+        #pragma warning disable CS1591
+        CarePlan,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "Goal")]
+        #pragma warning disable CS1591
+        Goal,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "Coverage")]
+        #pragma warning disable CS1591
+        Coverage,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "Appointment")]
+        #pragma warning disable CS1591
+        Appointment,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "Location")]
+        #pragma warning disable CS1591
+        Location,
+        #pragma warning restore CS1591
     }
 }

@@ -3,15 +3,22 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.AllergyIntolerance;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Appointment;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.CarePlan;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Condition;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Coverage;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.DiagnosticReport;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.DocumentReference;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Encounter;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Goal;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Immunization;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Location;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.MedicationRequest;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Metadata;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Observation;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Patient;
 using Soenneker.Unified.OpenApiClient.Fhir.Item.Practitioner;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Procedure;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -29,25 +36,55 @@ namespace Soenneker.Unified.OpenApiClient.Fhir.Item
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.AllergyIntolerance.AllergyIntoleranceRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The Appointment property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Appointment.AppointmentRequestBuilder Appointment
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Appointment.AppointmentRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The CarePlan property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.CarePlan.CarePlanRequestBuilder CarePlan
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.CarePlan.CarePlanRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The Condition property</summary>
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Condition.ConditionRequestBuilder Condition
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Condition.ConditionRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The Coverage property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Coverage.CoverageRequestBuilder Coverage
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Coverage.CoverageRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The DiagnosticReport property</summary>
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.DiagnosticReport.DiagnosticReportRequestBuilder DiagnosticReport
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.DiagnosticReport.DiagnosticReportRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The DocumentReference property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.DocumentReference.DocumentReferenceRequestBuilder DocumentReference
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.DocumentReference.DocumentReferenceRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The Encounter property</summary>
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Encounter.EncounterRequestBuilder Encounter
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Encounter.EncounterRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The Goal property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Goal.GoalRequestBuilder Goal
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Goal.GoalRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The Immunization property</summary>
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Immunization.ImmunizationRequestBuilder Immunization
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Immunization.ImmunizationRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The Location property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Location.LocationRequestBuilder Location
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Location.LocationRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The MedicationRequest property</summary>
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.MedicationRequest.MedicationRequestRequestBuilder MedicationRequest
@@ -73,6 +110,11 @@ namespace Soenneker.Unified.OpenApiClient.Fhir.Item
         public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Practitioner.PractitionerRequestBuilder Practitioner
         {
             get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Practitioner.PractitionerRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The Procedure property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Procedure.ProcedureRequestBuilder Procedure
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Procedure.ProcedureRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Fhir.Item.WithConnectionItemRequestBuilder"/> and sets the default values.

@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Unified.OpenApiClient.Fhir.Item.Patient.Item.Everything;
 using Soenneker.Unified.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -17,6 +18,11 @@ namespace Soenneker.Unified.OpenApiClient.Fhir.Item.Patient.Item
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PatientItemRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The Everything property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Fhir.Item.Patient.Item.Everything.EverythingRequestBuilder Everything
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Fhir.Item.Patient.Item.Everything.EverythingRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Fhir.Item.Patient.Item.PatientItemRequestBuilder"/> and sets the default values.
         /// </summary>
