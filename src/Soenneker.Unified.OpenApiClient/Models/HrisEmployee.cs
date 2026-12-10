@@ -125,6 +125,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("__unified_person_ids") is { } nullNodeUnifiedPersonIds && nullNodeUnifiedPersonIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UnifiedPersonIds = null;
             if (parseNode.GetChildNode("updated_at") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updated_at"); }
             else if (parseNode.GetChildNode("updated_at") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
+            if (parseNode.GetChildNode("visas") is null) { _explicitNullValueVisas = default!; _explicitNullProperties?.Remove("visas"); }
+            else if (parseNode.GetChildNode("visas") is { } nullNodeVisas && nullNodeVisas.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Visas = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -494,6 +496,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? UpdatedAt { get => _explicitNullValueUpdatedAt; set { _explicitNullValueUpdatedAt = value; AdditionalData?.Remove("updated_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("updated_at"); else _explicitNullProperties?.Remove("updated_at"); } }
         private DateTimeOffset? _explicitNullValueUpdatedAt = default!;
+        /// <summary>the employee&apos;s visas and work permits</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa>? Visas { get => _explicitNullValueVisas; set { _explicitNullValueVisas = value; AdditionalData?.Remove("visas"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("visas"); else _explicitNullProperties?.Remove("visas"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa>? _explicitNullValueVisas = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa> Visas { get => _explicitNullValueVisas; set { _explicitNullValueVisas = value; AdditionalData?.Remove("visas"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("visas"); else _explicitNullProperties?.Remove("visas"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa> _explicitNullValueVisas = default!;
+#endif
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisEmployee"/> and sets the default values.
         /// </summary>
@@ -517,7 +529,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(54)
+            return new Dictionary<string, Action<IParseNode>>(55)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress.CreateFromDiscriminatorValue); } },
                 { "bio", n => { Bio = n.GetStringValue(); } },
@@ -573,6 +585,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "__unified_person_ids", n => { UnifiedPersonIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "updated_at", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
+                { "visas", n => { Visas = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa>(global::Soenneker.Unified.OpenApiClient.Models.HrisVisa.CreateFromDiscriminatorValue)?.AsList(); } },
             };
         }
         /// <summary>
@@ -636,6 +649,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("title", Title);
             writer.WriteCollectionOfPrimitiveValues<string>("__unified_person_ids", UnifiedPersonIds);
             writer.WriteDateTimeOffsetValue("updated_at", UpdatedAt);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisVisa>("visas", Visas);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }
