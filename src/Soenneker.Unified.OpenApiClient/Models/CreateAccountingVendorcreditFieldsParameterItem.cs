@@ -80,6 +80,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Metadata,
         #pragma warning restore CS1591
+        [EnumMember(Value = "issued_at")]
+        #pragma warning disable CS1591
+        IssuedAt,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "delivered_at")]
+        #pragma warning disable CS1591
+        DeliveredAt,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "service_start_at")]
+        #pragma warning disable CS1591
+        ServiceStartAt,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "service_end_at")]
+        #pragma warning disable CS1591
+        ServiceEndAt,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,

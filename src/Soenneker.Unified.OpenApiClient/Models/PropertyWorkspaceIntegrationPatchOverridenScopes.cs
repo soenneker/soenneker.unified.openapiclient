@@ -163,6 +163,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("ads_report_read") is { } nullNodeAdsReportRead && nullNodeAdsReportRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsReportRead = null;
             if (parseNode.GetChildNode("ads_target_read") is null) { _explicitNullValueAdsTargetRead = default!; _explicitNullProperties?.Remove("ads_target_read"); }
             else if (parseNode.GetChildNode("ads_target_read") is { } nullNodeAdsTargetRead && nullNodeAdsTargetRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsTargetRead = null;
+            if (parseNode.GetChildNode("affiliate_conversion_read") is null) { _explicitNullValueAffiliateConversionRead = default!; _explicitNullProperties?.Remove("affiliate_conversion_read"); }
+            else if (parseNode.GetChildNode("affiliate_conversion_read") is { } nullNodeAffiliateConversionRead && nullNodeAffiliateConversionRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateConversionRead = null;
+            if (parseNode.GetChildNode("affiliate_conversion_write") is null) { _explicitNullValueAffiliateConversionWrite = default!; _explicitNullProperties?.Remove("affiliate_conversion_write"); }
+            else if (parseNode.GetChildNode("affiliate_conversion_write") is { } nullNodeAffiliateConversionWrite && nullNodeAffiliateConversionWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateConversionWrite = null;
+            if (parseNode.GetChildNode("affiliate_partner_read") is null) { _explicitNullValueAffiliatePartnerRead = default!; _explicitNullProperties?.Remove("affiliate_partner_read"); }
+            else if (parseNode.GetChildNode("affiliate_partner_read") is { } nullNodeAffiliatePartnerRead && nullNodeAffiliatePartnerRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliatePartnerRead = null;
+            if (parseNode.GetChildNode("affiliate_partner_write") is null) { _explicitNullValueAffiliatePartnerWrite = default!; _explicitNullProperties?.Remove("affiliate_partner_write"); }
+            else if (parseNode.GetChildNode("affiliate_partner_write") is { } nullNodeAffiliatePartnerWrite && nullNodeAffiliatePartnerWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliatePartnerWrite = null;
+            if (parseNode.GetChildNode("affiliate_program_read") is null) { _explicitNullValueAffiliateProgramRead = default!; _explicitNullProperties?.Remove("affiliate_program_read"); }
+            else if (parseNode.GetChildNode("affiliate_program_read") is { } nullNodeAffiliateProgramRead && nullNodeAffiliateProgramRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateProgramRead = null;
+            if (parseNode.GetChildNode("affiliate_program_write") is null) { _explicitNullValueAffiliateProgramWrite = default!; _explicitNullProperties?.Remove("affiliate_program_write"); }
+            else if (parseNode.GetChildNode("affiliate_program_write") is { } nullNodeAffiliateProgramWrite && nullNodeAffiliateProgramWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateProgramWrite = null;
+            if (parseNode.GetChildNode("affiliate_report_read") is null) { _explicitNullValueAffiliateReportRead = default!; _explicitNullProperties?.Remove("affiliate_report_read"); }
+            else if (parseNode.GetChildNode("affiliate_report_read") is { } nullNodeAffiliateReportRead && nullNodeAffiliateReportRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateReportRead = null;
+            if (parseNode.GetChildNode("affiliate_report_write") is null) { _explicitNullValueAffiliateReportWrite = default!; _explicitNullProperties?.Remove("affiliate_report_write"); }
+            else if (parseNode.GetChildNode("affiliate_report_write") is { } nullNodeAffiliateReportWrite && nullNodeAffiliateReportWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AffiliateReportWrite = null;
             if (parseNode.GetChildNode("analytics_event_read") is null) { _explicitNullValueAnalyticsEventRead = default!; _explicitNullProperties?.Remove("analytics_event_read"); }
             else if (parseNode.GetChildNode("analytics_event_read") is { } nullNodeAnalyticsEventRead && nullNodeAnalyticsEventRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AnalyticsEventRead = null;
             if (parseNode.GetChildNode("analytics_event_write") is null) { _explicitNullValueAnalyticsEventWrite = default!; _explicitNullProperties?.Remove("analytics_event_write"); }
@@ -1746,6 +1762,86 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string AdsTargetRead { get => _explicitNullValueAdsTargetRead; set { _explicitNullValueAdsTargetRead = value; AdditionalData?.Remove("ads_target_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_target_read"); else _explicitNullProperties?.Remove("ads_target_read"); } }
         private string _explicitNullValueAdsTargetRead = default!;
+#endif
+        /// <summary>The affiliate_conversion_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateConversionRead { get => _explicitNullValueAffiliateConversionRead; set { _explicitNullValueAffiliateConversionRead = value; AdditionalData?.Remove("affiliate_conversion_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_conversion_read"); else _explicitNullProperties?.Remove("affiliate_conversion_read"); } }
+        private string? _explicitNullValueAffiliateConversionRead = default!;
+#nullable restore
+#else
+        public string AffiliateConversionRead { get => _explicitNullValueAffiliateConversionRead; set { _explicitNullValueAffiliateConversionRead = value; AdditionalData?.Remove("affiliate_conversion_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_conversion_read"); else _explicitNullProperties?.Remove("affiliate_conversion_read"); } }
+        private string _explicitNullValueAffiliateConversionRead = default!;
+#endif
+        /// <summary>The affiliate_conversion_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateConversionWrite { get => _explicitNullValueAffiliateConversionWrite; set { _explicitNullValueAffiliateConversionWrite = value; AdditionalData?.Remove("affiliate_conversion_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_conversion_write"); else _explicitNullProperties?.Remove("affiliate_conversion_write"); } }
+        private string? _explicitNullValueAffiliateConversionWrite = default!;
+#nullable restore
+#else
+        public string AffiliateConversionWrite { get => _explicitNullValueAffiliateConversionWrite; set { _explicitNullValueAffiliateConversionWrite = value; AdditionalData?.Remove("affiliate_conversion_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_conversion_write"); else _explicitNullProperties?.Remove("affiliate_conversion_write"); } }
+        private string _explicitNullValueAffiliateConversionWrite = default!;
+#endif
+        /// <summary>The affiliate_partner_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliatePartnerRead { get => _explicitNullValueAffiliatePartnerRead; set { _explicitNullValueAffiliatePartnerRead = value; AdditionalData?.Remove("affiliate_partner_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_partner_read"); else _explicitNullProperties?.Remove("affiliate_partner_read"); } }
+        private string? _explicitNullValueAffiliatePartnerRead = default!;
+#nullable restore
+#else
+        public string AffiliatePartnerRead { get => _explicitNullValueAffiliatePartnerRead; set { _explicitNullValueAffiliatePartnerRead = value; AdditionalData?.Remove("affiliate_partner_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_partner_read"); else _explicitNullProperties?.Remove("affiliate_partner_read"); } }
+        private string _explicitNullValueAffiliatePartnerRead = default!;
+#endif
+        /// <summary>The affiliate_partner_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliatePartnerWrite { get => _explicitNullValueAffiliatePartnerWrite; set { _explicitNullValueAffiliatePartnerWrite = value; AdditionalData?.Remove("affiliate_partner_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_partner_write"); else _explicitNullProperties?.Remove("affiliate_partner_write"); } }
+        private string? _explicitNullValueAffiliatePartnerWrite = default!;
+#nullable restore
+#else
+        public string AffiliatePartnerWrite { get => _explicitNullValueAffiliatePartnerWrite; set { _explicitNullValueAffiliatePartnerWrite = value; AdditionalData?.Remove("affiliate_partner_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_partner_write"); else _explicitNullProperties?.Remove("affiliate_partner_write"); } }
+        private string _explicitNullValueAffiliatePartnerWrite = default!;
+#endif
+        /// <summary>The affiliate_program_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateProgramRead { get => _explicitNullValueAffiliateProgramRead; set { _explicitNullValueAffiliateProgramRead = value; AdditionalData?.Remove("affiliate_program_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_program_read"); else _explicitNullProperties?.Remove("affiliate_program_read"); } }
+        private string? _explicitNullValueAffiliateProgramRead = default!;
+#nullable restore
+#else
+        public string AffiliateProgramRead { get => _explicitNullValueAffiliateProgramRead; set { _explicitNullValueAffiliateProgramRead = value; AdditionalData?.Remove("affiliate_program_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_program_read"); else _explicitNullProperties?.Remove("affiliate_program_read"); } }
+        private string _explicitNullValueAffiliateProgramRead = default!;
+#endif
+        /// <summary>The affiliate_program_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateProgramWrite { get => _explicitNullValueAffiliateProgramWrite; set { _explicitNullValueAffiliateProgramWrite = value; AdditionalData?.Remove("affiliate_program_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_program_write"); else _explicitNullProperties?.Remove("affiliate_program_write"); } }
+        private string? _explicitNullValueAffiliateProgramWrite = default!;
+#nullable restore
+#else
+        public string AffiliateProgramWrite { get => _explicitNullValueAffiliateProgramWrite; set { _explicitNullValueAffiliateProgramWrite = value; AdditionalData?.Remove("affiliate_program_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_program_write"); else _explicitNullProperties?.Remove("affiliate_program_write"); } }
+        private string _explicitNullValueAffiliateProgramWrite = default!;
+#endif
+        /// <summary>The affiliate_report_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateReportRead { get => _explicitNullValueAffiliateReportRead; set { _explicitNullValueAffiliateReportRead = value; AdditionalData?.Remove("affiliate_report_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_report_read"); else _explicitNullProperties?.Remove("affiliate_report_read"); } }
+        private string? _explicitNullValueAffiliateReportRead = default!;
+#nullable restore
+#else
+        public string AffiliateReportRead { get => _explicitNullValueAffiliateReportRead; set { _explicitNullValueAffiliateReportRead = value; AdditionalData?.Remove("affiliate_report_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_report_read"); else _explicitNullProperties?.Remove("affiliate_report_read"); } }
+        private string _explicitNullValueAffiliateReportRead = default!;
+#endif
+        /// <summary>The affiliate_report_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AffiliateReportWrite { get => _explicitNullValueAffiliateReportWrite; set { _explicitNullValueAffiliateReportWrite = value; AdditionalData?.Remove("affiliate_report_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_report_write"); else _explicitNullProperties?.Remove("affiliate_report_write"); } }
+        private string? _explicitNullValueAffiliateReportWrite = default!;
+#nullable restore
+#else
+        public string AffiliateReportWrite { get => _explicitNullValueAffiliateReportWrite; set { _explicitNullValueAffiliateReportWrite = value; AdditionalData?.Remove("affiliate_report_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("affiliate_report_write"); else _explicitNullProperties?.Remove("affiliate_report_write"); } }
+        private string _explicitNullValueAffiliateReportWrite = default!;
 #endif
         /// <summary>The analytics_event_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -6020,7 +6116,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(498)
+            return new Dictionary<string, Action<IParseNode>>(506)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6095,6 +6191,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "ads_promoted_read", n => { AdsPromotedRead = n.GetStringValue(); } },
                 { "ads_report_read", n => { AdsReportRead = n.GetStringValue(); } },
                 { "ads_target_read", n => { AdsTargetRead = n.GetStringValue(); } },
+                { "affiliate_conversion_read", n => { AffiliateConversionRead = n.GetStringValue(); } },
+                { "affiliate_conversion_write", n => { AffiliateConversionWrite = n.GetStringValue(); } },
+                { "affiliate_partner_read", n => { AffiliatePartnerRead = n.GetStringValue(); } },
+                { "affiliate_partner_write", n => { AffiliatePartnerWrite = n.GetStringValue(); } },
+                { "affiliate_program_read", n => { AffiliateProgramRead = n.GetStringValue(); } },
+                { "affiliate_program_write", n => { AffiliateProgramWrite = n.GetStringValue(); } },
+                { "affiliate_report_read", n => { AffiliateReportRead = n.GetStringValue(); } },
+                { "affiliate_report_write", n => { AffiliateReportWrite = n.GetStringValue(); } },
                 { "analytics_event_read", n => { AnalyticsEventRead = n.GetStringValue(); } },
                 { "analytics_event_write", n => { AnalyticsEventWrite = n.GetStringValue(); } },
                 { "analytics_property_read", n => { AnalyticsPropertyRead = n.GetStringValue(); } },
@@ -6602,6 +6706,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("ads_promoted_read", AdsPromotedRead);
             writer.WriteStringValue("ads_report_read", AdsReportRead);
             writer.WriteStringValue("ads_target_read", AdsTargetRead);
+            writer.WriteStringValue("affiliate_conversion_read", AffiliateConversionRead);
+            writer.WriteStringValue("affiliate_conversion_write", AffiliateConversionWrite);
+            writer.WriteStringValue("affiliate_partner_read", AffiliatePartnerRead);
+            writer.WriteStringValue("affiliate_partner_write", AffiliatePartnerWrite);
+            writer.WriteStringValue("affiliate_program_read", AffiliateProgramRead);
+            writer.WriteStringValue("affiliate_program_write", AffiliateProgramWrite);
+            writer.WriteStringValue("affiliate_report_read", AffiliateReportRead);
+            writer.WriteStringValue("affiliate_report_write", AffiliateReportWrite);
             writer.WriteStringValue("analytics_event_read", AnalyticsEventRead);
             writer.WriteStringValue("analytics_event_write", AnalyticsEventWrite);
             writer.WriteStringValue("analytics_property_read", AnalyticsPropertyRead);

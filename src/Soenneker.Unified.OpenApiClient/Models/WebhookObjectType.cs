@@ -187,6 +187,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         CommerceAvailability,
         #pragma warning restore CS1591
+        [EnumMember(Value = "affiliate_partner")]
+        #pragma warning disable CS1591
+        AffiliatePartner,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "affiliate_program")]
+        #pragma warning disable CS1591
+        AffiliateProgram,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "affiliate_conversion")]
+        #pragma warning disable CS1591
+        AffiliateConversion,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "affiliate_report")]
+        #pragma warning disable CS1591
+        AffiliateReport,
+        #pragma warning restore CS1591
         [EnumMember(Value = "verification_package")]
         #pragma warning disable CS1591
         VerificationPackage,

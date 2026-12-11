@@ -184,5 +184,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Printing,
         #pragma warning restore CS1591
+        [EnumMember(Value = "affiliate")]
+        #pragma warning disable CS1591
+        Affiliate,
+        #pragma warning restore CS1591
     }
 }

@@ -31,6 +31,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("created_at") is { } nullNodeCreatedAt && nullNodeCreatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedAt = null;
             if (parseNode.GetChildNode("currency") is null) { _explicitNullValueCurrency = default!; _explicitNullProperties?.Remove("currency"); }
             else if (parseNode.GetChildNode("currency") is { } nullNodeCurrency && nullNodeCurrency.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Currency = null;
+            if (parseNode.GetChildNode("delivered_at") is null) { _explicitNullValueDeliveredAt = default!; _explicitNullProperties?.Remove("delivered_at"); }
+            else if (parseNode.GetChildNode("delivered_at") is { } nullNodeDeliveredAt && nullNodeDeliveredAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DeliveredAt = null;
             if (parseNode.GetChildNode("discount_amount") is null) { _explicitNullValueDiscountAmount = default!; _explicitNullProperties?.Remove("discount_amount"); }
             else if (parseNode.GetChildNode("discount_amount") is { } nullNodeDiscountAmount && nullNodeDiscountAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DiscountAmount = null;
             if (parseNode.GetChildNode("due_at") is null) { _explicitNullValueDueAt = default!; _explicitNullProperties?.Remove("due_at"); }
@@ -45,6 +47,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("invoice_number") is { } nullNodeInvoiceNumber && nullNodeInvoiceNumber.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InvoiceNumber = null;
             if (parseNode.GetChildNode("is_inclusive_of_tax") is null) { _explicitNullValueIsInclusiveOfTax = default!; _explicitNullProperties?.Remove("is_inclusive_of_tax"); }
             else if (parseNode.GetChildNode("is_inclusive_of_tax") is { } nullNodeIsInclusiveOfTax && nullNodeIsInclusiveOfTax.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsInclusiveOfTax = null;
+            if (parseNode.GetChildNode("issued_at") is null) { _explicitNullValueIssuedAt = default!; _explicitNullProperties?.Remove("issued_at"); }
+            else if (parseNode.GetChildNode("issued_at") is { } nullNodeIssuedAt && nullNodeIssuedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IssuedAt = null;
             if (parseNode.GetChildNode("lineitems") is null) { _explicitNullValueLineitems = default!; _explicitNullProperties?.Remove("lineitems"); }
             else if (parseNode.GetChildNode("lineitems") is { } nullNodeLineitems && nullNodeLineitems.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Lineitems = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
@@ -83,6 +87,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("salesorder_ids") is { } nullNodeSalesorderIds && nullNodeSalesorderIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SalesorderIds = null;
             if (parseNode.GetChildNode("send") is null) { _explicitNullValueSend = default!; _explicitNullProperties?.Remove("send"); }
             else if (parseNode.GetChildNode("send") is { } nullNodeSend && nullNodeSend.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Send = null;
+            if (parseNode.GetChildNode("service_end_at") is null) { _explicitNullValueServiceEndAt = default!; _explicitNullProperties?.Remove("service_end_at"); }
+            else if (parseNode.GetChildNode("service_end_at") is { } nullNodeServiceEndAt && nullNodeServiceEndAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServiceEndAt = null;
+            if (parseNode.GetChildNode("service_start_at") is null) { _explicitNullValueServiceStartAt = default!; _explicitNullProperties?.Remove("service_start_at"); }
+            else if (parseNode.GetChildNode("service_start_at") is { } nullNodeServiceStartAt && nullNodeServiceStartAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServiceStartAt = null;
             if (parseNode.GetChildNode("status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("status"); }
             else if (parseNode.GetChildNode("status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("sub_total_amount") is null) { _explicitNullValueSubTotalAmount = default!; _explicitNullProperties?.Remove("sub_total_amount"); }
@@ -152,6 +160,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Currency { get => _explicitNullValueCurrency; set { _explicitNullValueCurrency = value; AdditionalData?.Remove("currency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currency"); else _explicitNullProperties?.Remove("currency"); } }
         private string _explicitNullValueCurrency = default!;
 #endif
+        /// <summary>Actual delivery date of the goods or services (EN 16931 BT-72) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? DeliveredAt { get => _explicitNullValueDeliveredAt; set { _explicitNullValueDeliveredAt = value; AdditionalData?.Remove("delivered_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("delivered_at"); else _explicitNullProperties?.Remove("delivered_at"); } }
+        private DateTimeOffset? _explicitNullValueDeliveredAt = default!;
         /// <summary>The discount_amount property</summary>
         public double? DiscountAmount { get => _explicitNullValueDiscountAmount; set { _explicitNullValueDiscountAmount = value; AdditionalData?.Remove("discount_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("discount_amount"); else _explicitNullProperties?.Remove("discount_amount"); } }
         private double? _explicitNullValueDiscountAmount = default!;
@@ -194,6 +205,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>True when the document amounts already include tax</summary>
         public bool? IsInclusiveOfTax { get => _explicitNullValueIsInclusiveOfTax; set { _explicitNullValueIsInclusiveOfTax = value; AdditionalData?.Remove("is_inclusive_of_tax"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_inclusive_of_tax"); else _explicitNullProperties?.Remove("is_inclusive_of_tax"); } }
         private bool? _explicitNullValueIsInclusiveOfTax = default!;
+        /// <summary>Date printed on the document (the invoice date); posted_at is the bookkeeping entry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? IssuedAt { get => _explicitNullValueIssuedAt; set { _explicitNullValueIssuedAt = value; AdditionalData?.Remove("issued_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("issued_at"); else _explicitNullProperties?.Remove("issued_at"); } }
+        private DateTimeOffset? _explicitNullValueIssuedAt = default!;
         /// <summary>The invoice&apos;s line items: what is billed, with the quantity, price and amount of each</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -328,6 +342,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The send property</summary>
         public bool? Send { get => _explicitNullValueSend; set { _explicitNullValueSend = value; AdditionalData?.Remove("send"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("send"); else _explicitNullProperties?.Remove("send"); } }
         private bool? _explicitNullValueSend = default!;
+        /// <summary>End of the period the document covers (EN 16931 BT-74) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? ServiceEndAt { get => _explicitNullValueServiceEndAt; set { _explicitNullValueServiceEndAt = value; AdditionalData?.Remove("service_end_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_end_at"); else _explicitNullProperties?.Remove("service_end_at"); } }
+        private DateTimeOffset? _explicitNullValueServiceEndAt = default!;
+        /// <summary>Start of the period the document covers (EN 16931 BT-73) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? ServiceStartAt { get => _explicitNullValueServiceStartAt; set { _explicitNullValueServiceStartAt = value; AdditionalData?.Remove("service_start_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_start_at"); else _explicitNullProperties?.Remove("service_start_at"); } }
+        private DateTimeOffset? _explicitNullValueServiceStartAt = default!;
         /// <summary>The status property</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.AccountingInvoiceStatus? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("status"); else _explicitNullProperties?.Remove("status"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.AccountingInvoiceStatus? _explicitNullValueStatus = default!;
@@ -382,7 +402,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(41)
+            return new Dictionary<string, Action<IParseNode>>(45)
             {
                 { "attachments", n => { Attachments = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingAttachment>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAttachment.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "balance_amount", n => { BalanceAmount = n.GetDoubleValue(); } },
@@ -391,6 +411,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "contact_id", n => { ContactId = n.GetStringValue(); } },
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
                 { "currency", n => { Currency = n.GetStringValue(); } },
+                { "delivered_at", n => { DeliveredAt = n.GetDateTimeOffsetValue(); } },
                 { "discount_amount", n => { DiscountAmount = n.GetDoubleValue(); } },
                 { "due_at", n => { DueAt = n.GetDateTimeOffsetValue(); } },
                 { "exchange_rate", n => { ExchangeRate = n.GetDoubleValue(); } },
@@ -398,6 +419,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "invoice_number", n => { InvoiceNumber = n.GetStringValue(); } },
                 { "is_inclusive_of_tax", n => { IsInclusiveOfTax = n.GetBoolValue(); } },
+                { "issued_at", n => { IssuedAt = n.GetDateTimeOffsetValue(); } },
                 { "lineitems", n => { Lineitems = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingLineitem>(global::Soenneker.Unified.OpenApiClient.Models.AccountingLineitem.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata>(global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "notes", n => { Notes = n.GetStringValue(); } },
@@ -417,6 +439,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "refunded_at", n => { RefundedAt = n.GetDateTimeOffsetValue(); } },
                 { "salesorder_ids", n => { SalesorderIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "send", n => { Send = n.GetBoolValue(); } },
+                { "service_end_at", n => { ServiceEndAt = n.GetDateTimeOffsetValue(); } },
+                { "service_start_at", n => { ServiceStartAt = n.GetDateTimeOffsetValue(); } },
                 { "status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingInvoiceStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueStatus = default; _explicitNullProperties?.Remove("status"); AdditionalData["status"] = unknown; } else { Status = parsed; AdditionalData.Remove("status"); } } },
                 { "sub_total_amount", n => { SubTotalAmount = n.GetDoubleValue(); } },
                 { "tax_amount", n => { TaxAmount = n.GetDoubleValue(); } },
@@ -441,6 +465,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("contact_id", ContactId);
             writer.WriteDateTimeOffsetValue("created_at", CreatedAt);
             writer.WriteStringValue("currency", Currency);
+            writer.WriteDateTimeOffsetValue("delivered_at", DeliveredAt);
             writer.WriteDoubleValue("discount_amount", DiscountAmount);
             writer.WriteDateTimeOffsetValue("due_at", DueAt);
             writer.WriteDoubleValue("exchange_rate", ExchangeRate);
@@ -448,6 +473,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("invoice_number", InvoiceNumber);
             writer.WriteBoolValue("is_inclusive_of_tax", IsInclusiveOfTax);
+            writer.WriteDateTimeOffsetValue("issued_at", IssuedAt);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingLineitem>("lineitems", Lineitems);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata>("metadata", Metadata);
             writer.WriteStringValue("notes", Notes);
@@ -467,6 +493,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("refund_reason", RefundReason);
             writer.WriteCollectionOfPrimitiveValues<string>("salesorder_ids", SalesorderIds);
             writer.WriteBoolValue("send", Send);
+            writer.WriteDateTimeOffsetValue("service_end_at", ServiceEndAt);
+            writer.WriteDateTimeOffsetValue("service_start_at", ServiceStartAt);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingInvoiceStatus>("status", Status);
             writer.WriteDoubleValue("sub_total_amount", SubTotalAmount);
             writer.WriteDoubleValue("tax_amount", TaxAmount);

@@ -8,6 +8,7 @@ using Microsoft.Kiota.Serialization.Multipart;
 using Microsoft.Kiota.Serialization.Text;
 using Soenneker.Unified.OpenApiClient.Accounting;
 using Soenneker.Unified.OpenApiClient.Ads;
+using Soenneker.Unified.OpenApiClient.Affiliate;
 using Soenneker.Unified.OpenApiClient.Analytics;
 using Soenneker.Unified.OpenApiClient.Assessment;
 using Soenneker.Unified.OpenApiClient.Ats;
@@ -70,6 +71,11 @@ namespace Soenneker.Unified.OpenApiClient
         public global::Soenneker.Unified.OpenApiClient.Ads.AdsRequestBuilder Ads
         {
             get => new global::Soenneker.Unified.OpenApiClient.Ads.AdsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The affiliate property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Affiliate.AffiliateRequestBuilder Affiliate
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Affiliate.AffiliateRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The analytics property</summary>
         public global::Soenneker.Unified.OpenApiClient.Analytics.AnalyticsRequestBuilder Analytics

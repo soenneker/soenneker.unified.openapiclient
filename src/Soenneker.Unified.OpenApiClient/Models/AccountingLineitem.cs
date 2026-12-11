@@ -55,6 +55,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("refund_amount") is { } nullNodeRefundAmount && nullNodeRefundAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RefundAmount = null;
             if (parseNode.GetChildNode("refunded_at") is null) { _explicitNullValueRefundedAt = default!; _explicitNullProperties?.Remove("refunded_at"); }
             else if (parseNode.GetChildNode("refunded_at") is { } nullNodeRefundedAt && nullNodeRefundedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RefundedAt = null;
+            if (parseNode.GetChildNode("service_end_at") is null) { _explicitNullValueServiceEndAt = default!; _explicitNullProperties?.Remove("service_end_at"); }
+            else if (parseNode.GetChildNode("service_end_at") is { } nullNodeServiceEndAt && nullNodeServiceEndAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServiceEndAt = null;
+            if (parseNode.GetChildNode("service_start_at") is null) { _explicitNullValueServiceStartAt = default!; _explicitNullProperties?.Remove("service_start_at"); }
+            else if (parseNode.GetChildNode("service_start_at") is { } nullNodeServiceStartAt && nullNodeServiceStartAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServiceStartAt = null;
+            if (parseNode.GetChildNode("sub_total_amount") is null) { _explicitNullValueSubTotalAmount = default!; _explicitNullProperties?.Remove("sub_total_amount"); }
+            else if (parseNode.GetChildNode("sub_total_amount") is { } nullNodeSubTotalAmount && nullNodeSubTotalAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SubTotalAmount = null;
             if (parseNode.GetChildNode("tax_amount") is null) { _explicitNullValueTaxAmount = default!; _explicitNullProperties?.Remove("tax_amount"); }
             else if (parseNode.GetChildNode("tax_amount") is { } nullNodeTaxAmount && nullNodeTaxAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TaxAmount = null;
             if (parseNode.GetChildNode("taxrate_id") is null) { _explicitNullValueTaxrateId = default!; _explicitNullProperties?.Remove("taxrate_id"); }
@@ -219,6 +225,15 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? RefundedAt { get => _explicitNullValueRefundedAt; set { _explicitNullValueRefundedAt = value; AdditionalData?.Remove("refunded_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("refunded_at"); else _explicitNullProperties?.Remove("refunded_at"); } }
         private DateTimeOffset? _explicitNullValueRefundedAt = default!;
+        /// <summary>End of the period this line covers (EN 16931 BT-135) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? ServiceEndAt { get => _explicitNullValueServiceEndAt; set { _explicitNullValueServiceEndAt = value; AdditionalData?.Remove("service_end_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_end_at"); else _explicitNullProperties?.Remove("service_end_at"); } }
+        private DateTimeOffset? _explicitNullValueServiceEndAt = default!;
+        /// <summary>Start of the period this line covers (EN 16931 BT-134) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? ServiceStartAt { get => _explicitNullValueServiceStartAt; set { _explicitNullValueServiceStartAt = value; AdditionalData?.Remove("service_start_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_start_at"); else _explicitNullProperties?.Remove("service_start_at"); } }
+        private DateTimeOffset? _explicitNullValueServiceStartAt = default!;
+        /// <summary>Line amount before tax, after the line discount</summary>
+        public double? SubTotalAmount { get => _explicitNullValueSubTotalAmount; set { _explicitNullValueSubTotalAmount = value; AdditionalData?.Remove("sub_total_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("sub_total_amount"); else _explicitNullProperties?.Remove("sub_total_amount"); } }
+        private double? _explicitNullValueSubTotalAmount = default!;
         /// <summary>The tax_amount property</summary>
         public double? TaxAmount { get => _explicitNullValueTaxAmount; set { _explicitNullValueTaxAmount = value; AdditionalData?.Remove("tax_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tax_amount"); else _explicitNullProperties?.Remove("tax_amount"); } }
         private double? _explicitNullValueTaxAmount = default!;
@@ -267,7 +282,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(25)
+            return new Dictionary<string, Action<IParseNode>>(28)
             {
                 { "account_id", n => { AccountId = n.GetStringValue(); } },
                 { "category_ids", n => { CategoryIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -288,6 +303,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "project_id", n => { ProjectId = n.GetStringValue(); } },
                 { "refund_amount", n => { RefundAmount = n.GetDoubleValue(); } },
                 { "refunded_at", n => { RefundedAt = n.GetDateTimeOffsetValue(); } },
+                { "service_end_at", n => { ServiceEndAt = n.GetDateTimeOffsetValue(); } },
+                { "service_start_at", n => { ServiceStartAt = n.GetDateTimeOffsetValue(); } },
+                { "sub_total_amount", n => { SubTotalAmount = n.GetDoubleValue(); } },
                 { "tax_amount", n => { TaxAmount = n.GetDoubleValue(); } },
                 { "taxrate_id", n => { TaxrateId = n.GetStringValue(); } },
                 { "total_amount", n => { TotalAmount = n.GetDoubleValue(); } },
@@ -322,6 +340,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("project_id", ProjectId);
             writer.WriteDoubleValue("refund_amount", RefundAmount);
             writer.WriteDateTimeOffsetValue("refunded_at", RefundedAt);
+            writer.WriteDateTimeOffsetValue("service_end_at", ServiceEndAt);
+            writer.WriteDateTimeOffsetValue("service_start_at", ServiceStartAt);
+            writer.WriteDoubleValue("sub_total_amount", SubTotalAmount);
             writer.WriteDoubleValue("tax_amount", TaxAmount);
             writer.WriteStringValue("taxrate_id", TaxrateId);
             writer.WriteDoubleValue("total_amount", TotalAmount);
