@@ -635,6 +635,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         AdsAsset,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversion")]
+        #pragma warning disable CS1591
+        AdsConversion,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversionevent")]
+        #pragma warning disable CS1591
+        AdsConversionevent,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audience")]
+        #pragma warning disable CS1591
+        AdsAudience,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audiencemember")]
+        #pragma warning disable CS1591
+        AdsAudiencemember,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_keyword")]
+        #pragma warning disable CS1591
+        AdsKeyword,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ads_insertionorder")]
         #pragma warning disable CS1591
         AdsInsertionorder,

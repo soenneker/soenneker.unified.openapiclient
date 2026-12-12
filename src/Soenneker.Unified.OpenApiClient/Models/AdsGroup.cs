@@ -17,6 +17,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("beneficiary_name") is null) { _explicitNullValueBeneficiaryName = default!; _explicitNullProperties?.Remove("beneficiary_name"); }
+            else if (parseNode.GetChildNode("beneficiary_name") is { } nullNodeBeneficiaryName && nullNodeBeneficiaryName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BeneficiaryName = null;
             if (parseNode.GetChildNode("bid_amount") is null) { _explicitNullValueBidAmount = default!; _explicitNullProperties?.Remove("bid_amount"); }
             else if (parseNode.GetChildNode("bid_amount") is { } nullNodeBidAmount && nullNodeBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) BidAmount = null;
             if (parseNode.GetChildNode("bid_strategy") is null) { _explicitNullValueBidStrategy = default!; _explicitNullProperties?.Remove("bid_strategy"); }
@@ -53,10 +55,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("delivery_goal") is { } nullNodeDeliveryGoal && nullNodeDeliveryGoal.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DeliveryGoal = null;
             if (parseNode.GetChildNode("delivery_type") is null) { _explicitNullValueDeliveryType = default!; _explicitNullProperties?.Remove("delivery_type"); }
             else if (parseNode.GetChildNode("delivery_type") is { } nullNodeDeliveryType && nullNodeDeliveryType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DeliveryType = null;
+            if (parseNode.GetChildNode("destination_type") is null) { _explicitNullValueDestinationType = default!; _explicitNullProperties?.Remove("destination_type"); }
+            else if (parseNode.GetChildNode("destination_type") is { } nullNodeDestinationType && nullNodeDestinationType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DestinationType = null;
             if (parseNode.GetChildNode("effective_status") is null) { _explicitNullValueEffectiveStatus = default!; _explicitNullProperties?.Remove("effective_status"); }
             else if (parseNode.GetChildNode("effective_status") is { } nullNodeEffectiveStatus && nullNodeEffectiveStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EffectiveStatus = null;
             if (parseNode.GetChildNode("end_at") is null) { _explicitNullValueEndAt = default!; _explicitNullProperties?.Remove("end_at"); }
             else if (parseNode.GetChildNode("end_at") is { } nullNodeEndAt && nullNodeEndAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EndAt = null;
+            if (parseNode.GetChildNode("final_url") is null) { _explicitNullValueFinalUrl = default!; _explicitNullProperties?.Remove("final_url"); }
+            else if (parseNode.GetChildNode("final_url") is { } nullNodeFinalUrl && nullNodeFinalUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FinalUrl = null;
             if (parseNode.GetChildNode("frequency_cap") is null) { _explicitNullValueFrequencyCap = default!; _explicitNullProperties?.Remove("frequency_cap"); }
             else if (parseNode.GetChildNode("frequency_cap") is { } nullNodeFrequencyCap && nullNodeFrequencyCap.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FrequencyCap = null;
             if (parseNode.GetChildNode("has_eu_political_ads") is null) { _explicitNullValueHasEuPoliticalAds = default!; _explicitNullProperties?.Remove("has_eu_political_ads"); }
@@ -79,6 +85,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("pacing") is { } nullNodePacing && nullNodePacing.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Pacing = null;
             if (parseNode.GetChildNode("parent_id") is null) { _explicitNullValueParentId = default!; _explicitNullProperties?.Remove("parent_id"); }
             else if (parseNode.GetChildNode("parent_id") is { } nullNodeParentId && nullNodeParentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ParentId = null;
+            if (parseNode.GetChildNode("payer_name") is null) { _explicitNullValuePayerName = default!; _explicitNullProperties?.Remove("payer_name"); }
+            else if (parseNode.GetChildNode("payer_name") is { } nullNodePayerName && nullNodePayerName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PayerName = null;
             if (parseNode.GetChildNode("priority") is null) { _explicitNullValuePriority = default!; _explicitNullProperties?.Remove("priority"); }
             else if (parseNode.GetChildNode("priority") is { } nullNodePriority && nullNodePriority.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Priority = null;
             if (parseNode.GetChildNode("promoted") is null) { _explicitNullValuePromoted = default!; _explicitNullProperties?.Remove("promoted"); }
@@ -99,6 +107,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Person or organization the ads benefit, shown in the EU ad transparency disclosure (Meta dsa_beneficiary)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? BeneficiaryName { get => _explicitNullValueBeneficiaryName; set { _explicitNullValueBeneficiaryName = value; AdditionalData?.Remove("beneficiary_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beneficiary_name"); else _explicitNullProperties?.Remove("beneficiary_name"); } }
+        private string? _explicitNullValueBeneficiaryName = default!;
+#nullable restore
+#else
+        public string BeneficiaryName { get => _explicitNullValueBeneficiaryName; set { _explicitNullValueBeneficiaryName = value; AdditionalData?.Remove("beneficiary_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("beneficiary_name"); else _explicitNullProperties?.Remove("beneficiary_name"); } }
+        private string _explicitNullValueBeneficiaryName = default!;
+#endif
         /// <summary>The bid_amount property</summary>
         public double? BidAmount { get => _explicitNullValueBidAmount; set { _explicitNullValueBidAmount = value; AdditionalData?.Remove("bid_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bid_amount"); else _explicitNullProperties?.Remove("bid_amount"); } }
         private double? _explicitNullValueBidAmount = default!;
@@ -202,12 +220,25 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>Ad server line item type / delivery class (Google Ad Manager lineItemType)</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDeliveryType? DeliveryType { get => _explicitNullValueDeliveryType; set { _explicitNullValueDeliveryType = value; AdditionalData?.Remove("delivery_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("delivery_type"); else _explicitNullProperties?.Remove("delivery_type"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDeliveryType? _explicitNullValueDeliveryType = default!;
+        /// <summary>Where people go when they act on the ad</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDestinationType? DestinationType { get => _explicitNullValueDestinationType; set { _explicitNullValueDestinationType = value; AdditionalData?.Remove("destination_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("destination_type"); else _explicitNullProperties?.Remove("destination_type"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDestinationType? _explicitNullValueDestinationType = default!;
         /// <summary>The effective_status property</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.AdsGroupEffectiveStatus? EffectiveStatus { get => _explicitNullValueEffectiveStatus; set { _explicitNullValueEffectiveStatus = value; AdditionalData?.Remove("effective_status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("effective_status"); else _explicitNullProperties?.Remove("effective_status"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.AdsGroupEffectiveStatus? _explicitNullValueEffectiveStatus = default!;
         /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? EndAt { get => _explicitNullValueEndAt; set { _explicitNullValueEndAt = value; AdditionalData?.Remove("end_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("end_at"); else _explicitNullProperties?.Remove("end_at"); } }
         private DateTimeOffset? _explicitNullValueEndAt = default!;
+        /// <summary>Landing page for the group (Google Ads Performance Max asset group final_urls)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FinalUrl { get => _explicitNullValueFinalUrl; set { _explicitNullValueFinalUrl = value; AdditionalData?.Remove("final_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("final_url"); else _explicitNullProperties?.Remove("final_url"); } }
+        private string? _explicitNullValueFinalUrl = default!;
+#nullable restore
+#else
+        public string FinalUrl { get => _explicitNullValueFinalUrl; set { _explicitNullValueFinalUrl = value; AdditionalData?.Remove("final_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("final_url"); else _explicitNullProperties?.Remove("final_url"); } }
+        private string _explicitNullValueFinalUrl = default!;
+#endif
         /// <summary>The frequency_cap property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -304,6 +335,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string ParentId { get => _explicitNullValueParentId; set { _explicitNullValueParentId = value; AdditionalData?.Remove("parent_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parent_id"); else _explicitNullProperties?.Remove("parent_id"); } }
         private string _explicitNullValueParentId = default!;
 #endif
+        /// <summary>Person or organization paying for the ads, if different from the beneficiary (Meta dsa_payor)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PayerName { get => _explicitNullValuePayerName; set { _explicitNullValuePayerName = value; AdditionalData?.Remove("payer_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("payer_name"); else _explicitNullProperties?.Remove("payer_name"); } }
+        private string? _explicitNullValuePayerName = default!;
+#nullable restore
+#else
+        public string PayerName { get => _explicitNullValuePayerName; set { _explicitNullValuePayerName = value; AdditionalData?.Remove("payer_name"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("payer_name"); else _explicitNullProperties?.Remove("payer_name"); } }
+        private string _explicitNullValuePayerName = default!;
+#endif
         /// <summary>Ad server delivery priority, lower serves first (Google Ad Manager priority, Kevel priority)</summary>
         public double? Priority { get => _explicitNullValuePriority; set { _explicitNullValuePriority = value; AdditionalData?.Remove("priority"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("priority"); else _explicitNullProperties?.Remove("priority"); } }
         private double? _explicitNullValuePriority = default!;
@@ -372,8 +413,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(39)
+            return new Dictionary<string, Action<IParseNode>>(43)
             {
+                { "beneficiary_name", n => { BeneficiaryName = n.GetStringValue(); } },
                 { "bid_amount", n => { BidAmount = n.GetDoubleValue(); } },
                 { "bid_strategy", n => { BidStrategy = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategy>(global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategy.CreateFromDiscriminatorValue); } },
                 { "billing_event", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupBillingEvent>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueBillingEvent = default; _explicitNullProperties?.Remove("billing_event"); AdditionalData["billing_event"] = unknown; } else { BillingEvent = parsed; AdditionalData.Remove("billing_event"); } } },
@@ -392,8 +434,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "currency", n => { Currency = n.GetStringValue(); } },
                 { "delivery_goal", n => { DeliveryGoal = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupDeliveryGoal>(global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupDeliveryGoal.CreateFromDiscriminatorValue); } },
                 { "delivery_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDeliveryType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDeliveryType = default; _explicitNullProperties?.Remove("delivery_type"); AdditionalData["delivery_type"] = unknown; } else { DeliveryType = parsed; AdditionalData.Remove("delivery_type"); } } },
+                { "destination_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDestinationType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDestinationType = default; _explicitNullProperties?.Remove("destination_type"); AdditionalData["destination_type"] = unknown; } else { DestinationType = parsed; AdditionalData.Remove("destination_type"); } } },
                 { "effective_status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupEffectiveStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEffectiveStatus = default; _explicitNullProperties?.Remove("effective_status"); AdditionalData["effective_status"] = unknown; } else { EffectiveStatus = parsed; AdditionalData.Remove("effective_status"); } } },
                 { "end_at", n => { EndAt = n.GetDateTimeOffsetValue(); } },
+                { "final_url", n => { FinalUrl = n.GetStringValue(); } },
                 { "frequency_cap", n => { FrequencyCap = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupFrequencyCap>(global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupFrequencyCap.CreateFromDiscriminatorValue); } },
                 { "has_eu_political_ads", n => { HasEuPoliticalAds = n.GetBoolValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
@@ -405,6 +449,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "organization_id", n => { OrganizationId = n.GetStringValue(); } },
                 { "pacing", n => { Pacing = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupPacing>(global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupPacing.CreateFromDiscriminatorValue); } },
                 { "parent_id", n => { ParentId = n.GetStringValue(); } },
+                { "payer_name", n => { PayerName = n.GetStringValue(); } },
                 { "priority", n => { Priority = n.GetDoubleValue(); } },
                 { "promoted", n => { Promoted = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsPromoted>(global::Soenneker.Unified.OpenApiClient.Models.AdsPromoted.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.AdsGroupRawProperty.CreateFromDiscriminatorValue); } },
@@ -422,6 +467,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteStringValue("beneficiary_name", BeneficiaryName);
             writer.WriteDoubleValue("bid_amount", BidAmount);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategy>("bid_strategy", BidStrategy);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupBillingEvent>("billing_event", BillingEvent);
@@ -440,8 +486,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("currency", Currency);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupDeliveryGoal>("delivery_goal", DeliveryGoal);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDeliveryType>("delivery_type", DeliveryType);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupDestinationType>("destination_type", DestinationType);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupEffectiveStatus>("effective_status", EffectiveStatus);
             writer.WriteDateTimeOffsetValue("end_at", EndAt);
+            writer.WriteStringValue("final_url", FinalUrl);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupFrequencyCap>("frequency_cap", FrequencyCap);
             writer.WriteBoolValue("has_eu_political_ads", HasEuPoliticalAds);
             writer.WriteStringValue("id", Id);
@@ -453,6 +501,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("organization_id", OrganizationId);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupPacing>("pacing", Pacing);
             writer.WriteStringValue("parent_id", ParentId);
+            writer.WriteStringValue("payer_name", PayerName);
             writer.WriteDoubleValue("priority", Priority);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsPromoted>("promoted", Promoted);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AdsGroupRawProperty>("raw", Raw);

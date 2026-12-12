@@ -4,11 +4,16 @@ using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Ad;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Asset;
+using Soenneker.Unified.OpenApiClient.Ads.Item.Audience;
+using Soenneker.Unified.OpenApiClient.Ads.Item.Audiencemember;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Campaign;
+using Soenneker.Unified.OpenApiClient.Ads.Item.Conversion;
+using Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Creative;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Group;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Insertionorder;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Inventory;
+using Soenneker.Unified.OpenApiClient.Ads.Item.Keyword;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Organization;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Promoted;
 using Soenneker.Unified.OpenApiClient.Ads.Item.Report;
@@ -35,10 +40,30 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item
         {
             get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Asset.AssetRequestBuilder(PathParameters, RequestAdapter);
         }
+        /// <summary>The audience property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Ads.Item.Audience.AudienceRequestBuilder Audience
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Audience.AudienceRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The audiencemember property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Ads.Item.Audiencemember.AudiencememberRequestBuilder Audiencemember
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Audiencemember.AudiencememberRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>The campaign property</summary>
         public global::Soenneker.Unified.OpenApiClient.Ads.Item.Campaign.CampaignRequestBuilder Campaign
         {
             get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Campaign.CampaignRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The conversion property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Ads.Item.Conversion.ConversionRequestBuilder Conversion
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Conversion.ConversionRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The conversionevent property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent.ConversioneventRequestBuilder Conversionevent
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent.ConversioneventRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The creative property</summary>
         public global::Soenneker.Unified.OpenApiClient.Ads.Item.Creative.CreativeRequestBuilder Creative
@@ -59,6 +84,11 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item
         public global::Soenneker.Unified.OpenApiClient.Ads.Item.Inventory.InventoryRequestBuilder Inventory
         {
             get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Inventory.InventoryRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The keyword property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Ads.Item.Keyword.KeywordRequestBuilder Keyword
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Ads.Item.Keyword.KeywordRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The organization property</summary>
         public global::Soenneker.Unified.OpenApiClient.Ads.Item.Organization.OrganizationRequestBuilder Organization

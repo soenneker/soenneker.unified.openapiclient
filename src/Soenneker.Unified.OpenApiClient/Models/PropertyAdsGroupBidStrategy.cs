@@ -22,14 +22,24 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("custom_bidding_algorithm_id") is { } nullNodeCustomBiddingAlgorithmId && nullNodeCustomBiddingAlgorithmId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomBiddingAlgorithmId = null;
             if (parseNode.GetChildNode("fixed_bid_amount") is null) { _explicitNullValueFixedBidAmount = default!; _explicitNullProperties?.Remove("fixed_bid_amount"); }
             else if (parseNode.GetChildNode("fixed_bid_amount") is { } nullNodeFixedBidAmount && nullNodeFixedBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FixedBidAmount = null;
+            if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
+            else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("max_average_cpm_bid_amount") is null) { _explicitNullValueMaxAverageCpmBidAmount = default!; _explicitNullProperties?.Remove("max_average_cpm_bid_amount"); }
             else if (parseNode.GetChildNode("max_average_cpm_bid_amount") is { } nullNodeMaxAverageCpmBidAmount && nullNodeMaxAverageCpmBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxAverageCpmBidAmount = null;
+            if (parseNode.GetChildNode("max_cpc_bid_amount") is null) { _explicitNullValueMaxCpcBidAmount = default!; _explicitNullProperties?.Remove("max_cpc_bid_amount"); }
+            else if (parseNode.GetChildNode("max_cpc_bid_amount") is { } nullNodeMaxCpcBidAmount && nullNodeMaxCpcBidAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxCpcBidAmount = null;
             if (parseNode.GetChildNode("performance_goal_amount") is null) { _explicitNullValuePerformanceGoalAmount = default!; _explicitNullProperties?.Remove("performance_goal_amount"); }
             else if (parseNode.GetChildNode("performance_goal_amount") is { } nullNodePerformanceGoalAmount && nullNodePerformanceGoalAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PerformanceGoalAmount = null;
             if (parseNode.GetChildNode("performance_goal_type") is null) { _explicitNullValuePerformanceGoalType = default!; _explicitNullProperties?.Remove("performance_goal_type"); }
             else if (parseNode.GetChildNode("performance_goal_type") is { } nullNodePerformanceGoalType && nullNodePerformanceGoalType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PerformanceGoalType = null;
             if (parseNode.GetChildNode("raise_bid_for_deals") is null) { _explicitNullValueRaiseBidForDeals = default!; _explicitNullProperties?.Remove("raise_bid_for_deals"); }
             else if (parseNode.GetChildNode("raise_bid_for_deals") is { } nullNodeRaiseBidForDeals && nullNodeRaiseBidForDeals.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RaiseBidForDeals = null;
+            if (parseNode.GetChildNode("target_cpa_amount") is null) { _explicitNullValueTargetCpaAmount = default!; _explicitNullProperties?.Remove("target_cpa_amount"); }
+            else if (parseNode.GetChildNode("target_cpa_amount") is { } nullNodeTargetCpaAmount && nullNodeTargetCpaAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TargetCpaAmount = null;
+            if (parseNode.GetChildNode("target_impression_share") is null) { _explicitNullValueTargetImpressionShare = default!; _explicitNullProperties?.Remove("target_impression_share"); }
+            else if (parseNode.GetChildNode("target_impression_share") is { } nullNodeTargetImpressionShare && nullNodeTargetImpressionShare.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TargetImpressionShare = null;
+            if (parseNode.GetChildNode("target_impression_share_location") is null) { _explicitNullValueTargetImpressionShareLocation = default!; _explicitNullProperties?.Remove("target_impression_share_location"); }
+            else if (parseNode.GetChildNode("target_impression_share_location") is { } nullNodeTargetImpressionShareLocation && nullNodeTargetImpressionShareLocation.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TargetImpressionShareLocation = null;
             if (parseNode.GetChildNode("target_roas") is null) { _explicitNullValueTargetRoas = default!; _explicitNullProperties?.Remove("target_roas"); }
             else if (parseNode.GetChildNode("target_roas") is { } nullNodeTargetRoas && nullNodeTargetRoas.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TargetRoas = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
@@ -55,9 +65,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The fixed_bid_amount property</summary>
         public double? FixedBidAmount { get => _explicitNullValueFixedBidAmount; set { _explicitNullValueFixedBidAmount = value; AdditionalData?.Remove("fixed_bid_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("fixed_bid_amount"); else _explicitNullProperties?.Remove("fixed_bid_amount"); } }
         private double? _explicitNullValueFixedBidAmount = default!;
+        /// <summary>Portfolio (shared) bid strategy the campaign uses (Google Ads bidding_strategy id); unset for a campaign&apos;s own strategy</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
+        private string? _explicitNullValueId = default!;
+#nullable restore
+#else
+        public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
+        private string _explicitNullValueId = default!;
+#endif
         /// <summary>The max_average_cpm_bid_amount property</summary>
         public double? MaxAverageCpmBidAmount { get => _explicitNullValueMaxAverageCpmBidAmount; set { _explicitNullValueMaxAverageCpmBidAmount = value; AdditionalData?.Remove("max_average_cpm_bid_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("max_average_cpm_bid_amount"); else _explicitNullProperties?.Remove("max_average_cpm_bid_amount"); } }
         private double? _explicitNullValueMaxAverageCpmBidAmount = default!;
+        /// <summary>Bid ceiling for automated strategies</summary>
+        public double? MaxCpcBidAmount { get => _explicitNullValueMaxCpcBidAmount; set { _explicitNullValueMaxCpcBidAmount = value; AdditionalData?.Remove("max_cpc_bid_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("max_cpc_bid_amount"); else _explicitNullProperties?.Remove("max_cpc_bid_amount"); } }
+        private double? _explicitNullValueMaxCpcBidAmount = default!;
         /// <summary>The performance_goal_amount property</summary>
         public double? PerformanceGoalAmount { get => _explicitNullValuePerformanceGoalAmount; set { _explicitNullValuePerformanceGoalAmount = value; AdditionalData?.Remove("performance_goal_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("performance_goal_amount"); else _explicitNullProperties?.Remove("performance_goal_amount"); } }
         private double? _explicitNullValuePerformanceGoalAmount = default!;
@@ -67,6 +90,15 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The raise_bid_for_deals property</summary>
         public bool? RaiseBidForDeals { get => _explicitNullValueRaiseBidForDeals; set { _explicitNullValueRaiseBidForDeals = value; AdditionalData?.Remove("raise_bid_for_deals"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("raise_bid_for_deals"); else _explicitNullProperties?.Remove("raise_bid_for_deals"); } }
         private bool? _explicitNullValueRaiseBidForDeals = default!;
+        /// <summary>The target_cpa_amount property</summary>
+        public double? TargetCpaAmount { get => _explicitNullValueTargetCpaAmount; set { _explicitNullValueTargetCpaAmount = value; AdditionalData?.Remove("target_cpa_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("target_cpa_amount"); else _explicitNullProperties?.Remove("target_cpa_amount"); } }
+        private double? _explicitNullValueTargetCpaAmount = default!;
+        /// <summary>0-1</summary>
+        public double? TargetImpressionShare { get => _explicitNullValueTargetImpressionShare; set { _explicitNullValueTargetImpressionShare = value; AdditionalData?.Remove("target_impression_share"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("target_impression_share"); else _explicitNullProperties?.Remove("target_impression_share"); } }
+        private double? _explicitNullValueTargetImpressionShare = default!;
+        /// <summary>The target_impression_share_location property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyTargetImpressionShareLocation? TargetImpressionShareLocation { get => _explicitNullValueTargetImpressionShareLocation; set { _explicitNullValueTargetImpressionShareLocation = value; AdditionalData?.Remove("target_impression_share_location"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("target_impression_share_location"); else _explicitNullProperties?.Remove("target_impression_share_location"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyTargetImpressionShareLocation? _explicitNullValueTargetImpressionShareLocation = default!;
         /// <summary>Target ROAS e.g. 2.5 = 250% (Google)</summary>
         public double? TargetRoas { get => _explicitNullValueTargetRoas; set { _explicitNullValueTargetRoas = value; AdditionalData?.Remove("target_roas"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("target_roas"); else _explicitNullProperties?.Remove("target_roas"); } }
         private double? _explicitNullValueTargetRoas = default!;
@@ -109,14 +141,19 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(15)
             {
                 { "custom_bidding_algorithm_id", n => { CustomBiddingAlgorithmId = n.GetStringValue(); } },
                 { "fixed_bid_amount", n => { FixedBidAmount = n.GetDoubleValue(); } },
+                { "id", n => { Id = n.GetStringValue(); } },
                 { "max_average_cpm_bid_amount", n => { MaxAverageCpmBidAmount = n.GetDoubleValue(); } },
+                { "max_cpc_bid_amount", n => { MaxCpcBidAmount = n.GetDoubleValue(); } },
                 { "performance_goal_amount", n => { PerformanceGoalAmount = n.GetDoubleValue(); } },
                 { "performance_goal_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyPerformanceGoalType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePerformanceGoalType = default; _explicitNullProperties?.Remove("performance_goal_type"); AdditionalData["performance_goal_type"] = unknown; } else { PerformanceGoalType = parsed; AdditionalData.Remove("performance_goal_type"); } } },
                 { "raise_bid_for_deals", n => { RaiseBidForDeals = n.GetBoolValue(); } },
+                { "target_cpa_amount", n => { TargetCpaAmount = n.GetDoubleValue(); } },
+                { "target_impression_share", n => { TargetImpressionShare = n.GetDoubleValue(); } },
+                { "target_impression_share_location", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyTargetImpressionShareLocation>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueTargetImpressionShareLocation = default; _explicitNullProperties?.Remove("target_impression_share_location"); AdditionalData["target_impression_share_location"] = unknown; } else { TargetImpressionShareLocation = parsed; AdditionalData.Remove("target_impression_share_location"); } } },
                 { "target_roas", n => { TargetRoas = n.GetDoubleValue(); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "youtube_and_partners_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyYoutubeAndPartnersType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueYoutubeAndPartnersType = default; _explicitNullProperties?.Remove("youtube_and_partners_type"); AdditionalData["youtube_and_partners_type"] = unknown; } else { YoutubeAndPartnersType = parsed; AdditionalData.Remove("youtube_and_partners_type"); } } },
@@ -132,10 +169,15 @@ namespace Soenneker.Unified.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("custom_bidding_algorithm_id", CustomBiddingAlgorithmId);
             writer.WriteDoubleValue("fixed_bid_amount", FixedBidAmount);
+            writer.WriteStringValue("id", Id);
             writer.WriteDoubleValue("max_average_cpm_bid_amount", MaxAverageCpmBidAmount);
+            writer.WriteDoubleValue("max_cpc_bid_amount", MaxCpcBidAmount);
             writer.WriteDoubleValue("performance_goal_amount", PerformanceGoalAmount);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyPerformanceGoalType>("performance_goal_type", PerformanceGoalType);
             writer.WriteBoolValue("raise_bid_for_deals", RaiseBidForDeals);
+            writer.WriteDoubleValue("target_cpa_amount", TargetCpaAmount);
+            writer.WriteDoubleValue("target_impression_share", TargetImpressionShare);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyTargetImpressionShareLocation>("target_impression_share_location", TargetImpressionShareLocation);
             writer.WriteDoubleValue("target_roas", TargetRoas);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyType>("type", Type);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsGroupBidStrategyYoutubeAndPartnersType>("youtube_and_partners_type", YoutubeAndPartnersType);

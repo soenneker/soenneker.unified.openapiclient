@@ -24,5 +24,77 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Device,
         #pragma warning restore CS1591
+        [EnumMember(Value = "HOUR")]
+        #pragma warning disable CS1591
+        Hour,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DAY_OF_WEEK")]
+        #pragma warning disable CS1591
+        DayOfWeek,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "WEEK")]
+        #pragma warning disable CS1591
+        Week,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MONTH")]
+        #pragma warning disable CS1591
+        Month,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "AGE")]
+        #pragma warning disable CS1591
+        Age,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "GENDER")]
+        #pragma warning disable CS1591
+        Gender,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "COUNTRY")]
+        #pragma warning disable CS1591
+        Country,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "REGION")]
+        #pragma warning disable CS1591
+        Region,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CONVERSION_ACTION")]
+        #pragma warning disable CS1591
+        ConversionAction,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SEARCH_TERM")]
+        #pragma warning disable CS1591
+        SearchTerm,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "LANDING_PAGE")]
+        #pragma warning disable CS1591
+        LandingPage,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "KEYWORD")]
+        #pragma warning disable CS1591
+        Keyword,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "COMPANY")]
+        #pragma warning disable CS1591
+        Company,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "COMPANY_SIZE")]
+        #pragma warning disable CS1591
+        CompanySize,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "INDUSTRY")]
+        #pragma warning disable CS1591
+        Industry,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SENIORITY")]
+        #pragma warning disable CS1591
+        Seniority,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "JOB_TITLE")]
+        #pragma warning disable CS1591
+        JobTitle,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "JOB_FUNCTION")]
+        #pragma warning disable CS1591
+        JobFunction,
+        #pragma warning restore CS1591
     }
 }

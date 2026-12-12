@@ -136,5 +136,13 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Raw,
         #pragma warning restore CS1591
+        [EnumMember(Value = "headlines")]
+        #pragma warning disable CS1591
+        Headlines,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "descriptions")]
+        #pragma warning disable CS1591
+        Descriptions,
+        #pragma warning restore CS1591
     }
 }

@@ -40,5 +40,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         PayGroup,
         #pragma warning restore CS1591
+        [EnumMember(Value = "COST_CENTER")]
+        #pragma warning disable CS1591
+        CostCenter,
+        #pragma warning restore CS1591
     }
 }

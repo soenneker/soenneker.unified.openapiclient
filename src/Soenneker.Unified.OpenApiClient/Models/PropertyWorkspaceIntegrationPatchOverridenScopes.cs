@@ -135,10 +135,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("ads_asset_read") is { } nullNodeAdsAssetRead && nullNodeAdsAssetRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAssetRead = null;
             if (parseNode.GetChildNode("ads_asset_write") is null) { _explicitNullValueAdsAssetWrite = default!; _explicitNullProperties?.Remove("ads_asset_write"); }
             else if (parseNode.GetChildNode("ads_asset_write") is { } nullNodeAdsAssetWrite && nullNodeAdsAssetWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAssetWrite = null;
+            if (parseNode.GetChildNode("ads_audiencemember_read") is null) { _explicitNullValueAdsAudiencememberRead = default!; _explicitNullProperties?.Remove("ads_audiencemember_read"); }
+            else if (parseNode.GetChildNode("ads_audiencemember_read") is { } nullNodeAdsAudiencememberRead && nullNodeAdsAudiencememberRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAudiencememberRead = null;
+            if (parseNode.GetChildNode("ads_audiencemember_write") is null) { _explicitNullValueAdsAudiencememberWrite = default!; _explicitNullProperties?.Remove("ads_audiencemember_write"); }
+            else if (parseNode.GetChildNode("ads_audiencemember_write") is { } nullNodeAdsAudiencememberWrite && nullNodeAdsAudiencememberWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAudiencememberWrite = null;
+            if (parseNode.GetChildNode("ads_audience_read") is null) { _explicitNullValueAdsAudienceRead = default!; _explicitNullProperties?.Remove("ads_audience_read"); }
+            else if (parseNode.GetChildNode("ads_audience_read") is { } nullNodeAdsAudienceRead && nullNodeAdsAudienceRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAudienceRead = null;
+            if (parseNode.GetChildNode("ads_audience_write") is null) { _explicitNullValueAdsAudienceWrite = default!; _explicitNullProperties?.Remove("ads_audience_write"); }
+            else if (parseNode.GetChildNode("ads_audience_write") is { } nullNodeAdsAudienceWrite && nullNodeAdsAudienceWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsAudienceWrite = null;
             if (parseNode.GetChildNode("ads_campaign_read") is null) { _explicitNullValueAdsCampaignRead = default!; _explicitNullProperties?.Remove("ads_campaign_read"); }
             else if (parseNode.GetChildNode("ads_campaign_read") is { } nullNodeAdsCampaignRead && nullNodeAdsCampaignRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsCampaignRead = null;
             if (parseNode.GetChildNode("ads_campaign_write") is null) { _explicitNullValueAdsCampaignWrite = default!; _explicitNullProperties?.Remove("ads_campaign_write"); }
             else if (parseNode.GetChildNode("ads_campaign_write") is { } nullNodeAdsCampaignWrite && nullNodeAdsCampaignWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsCampaignWrite = null;
+            if (parseNode.GetChildNode("ads_conversionevent_read") is null) { _explicitNullValueAdsConversioneventRead = default!; _explicitNullProperties?.Remove("ads_conversionevent_read"); }
+            else if (parseNode.GetChildNode("ads_conversionevent_read") is { } nullNodeAdsConversioneventRead && nullNodeAdsConversioneventRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsConversioneventRead = null;
+            if (parseNode.GetChildNode("ads_conversionevent_write") is null) { _explicitNullValueAdsConversioneventWrite = default!; _explicitNullProperties?.Remove("ads_conversionevent_write"); }
+            else if (parseNode.GetChildNode("ads_conversionevent_write") is { } nullNodeAdsConversioneventWrite && nullNodeAdsConversioneventWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsConversioneventWrite = null;
+            if (parseNode.GetChildNode("ads_conversion_read") is null) { _explicitNullValueAdsConversionRead = default!; _explicitNullProperties?.Remove("ads_conversion_read"); }
+            else if (parseNode.GetChildNode("ads_conversion_read") is { } nullNodeAdsConversionRead && nullNodeAdsConversionRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsConversionRead = null;
+            if (parseNode.GetChildNode("ads_conversion_write") is null) { _explicitNullValueAdsConversionWrite = default!; _explicitNullProperties?.Remove("ads_conversion_write"); }
+            else if (parseNode.GetChildNode("ads_conversion_write") is { } nullNodeAdsConversionWrite && nullNodeAdsConversionWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsConversionWrite = null;
             if (parseNode.GetChildNode("ads_creative_read") is null) { _explicitNullValueAdsCreativeRead = default!; _explicitNullProperties?.Remove("ads_creative_read"); }
             else if (parseNode.GetChildNode("ads_creative_read") is { } nullNodeAdsCreativeRead && nullNodeAdsCreativeRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsCreativeRead = null;
             if (parseNode.GetChildNode("ads_creative_write") is null) { _explicitNullValueAdsCreativeWrite = default!; _explicitNullProperties?.Remove("ads_creative_write"); }
@@ -153,6 +169,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("ads_insertionorder_write") is { } nullNodeAdsInsertionorderWrite && nullNodeAdsInsertionorderWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsInsertionorderWrite = null;
             if (parseNode.GetChildNode("ads_inventory_read") is null) { _explicitNullValueAdsInventoryRead = default!; _explicitNullProperties?.Remove("ads_inventory_read"); }
             else if (parseNode.GetChildNode("ads_inventory_read") is { } nullNodeAdsInventoryRead && nullNodeAdsInventoryRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsInventoryRead = null;
+            if (parseNode.GetChildNode("ads_keyword_read") is null) { _explicitNullValueAdsKeywordRead = default!; _explicitNullProperties?.Remove("ads_keyword_read"); }
+            else if (parseNode.GetChildNode("ads_keyword_read") is { } nullNodeAdsKeywordRead && nullNodeAdsKeywordRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsKeywordRead = null;
+            if (parseNode.GetChildNode("ads_keyword_write") is null) { _explicitNullValueAdsKeywordWrite = default!; _explicitNullProperties?.Remove("ads_keyword_write"); }
+            else if (parseNode.GetChildNode("ads_keyword_write") is { } nullNodeAdsKeywordWrite && nullNodeAdsKeywordWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsKeywordWrite = null;
             if (parseNode.GetChildNode("ads_organization_read") is null) { _explicitNullValueAdsOrganizationRead = default!; _explicitNullProperties?.Remove("ads_organization_read"); }
             else if (parseNode.GetChildNode("ads_organization_read") is { } nullNodeAdsOrganizationRead && nullNodeAdsOrganizationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdsOrganizationRead = null;
             if (parseNode.GetChildNode("ads_organization_write") is null) { _explicitNullValueAdsOrganizationWrite = default!; _explicitNullProperties?.Remove("ads_organization_write"); }
@@ -1623,6 +1643,46 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string AdsAssetWrite { get => _explicitNullValueAdsAssetWrite; set { _explicitNullValueAdsAssetWrite = value; AdditionalData?.Remove("ads_asset_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_asset_write"); else _explicitNullProperties?.Remove("ads_asset_write"); } }
         private string _explicitNullValueAdsAssetWrite = default!;
 #endif
+        /// <summary>The ads_audiencemember_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsAudiencememberRead { get => _explicitNullValueAdsAudiencememberRead; set { _explicitNullValueAdsAudiencememberRead = value; AdditionalData?.Remove("ads_audiencemember_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audiencemember_read"); else _explicitNullProperties?.Remove("ads_audiencemember_read"); } }
+        private string? _explicitNullValueAdsAudiencememberRead = default!;
+#nullable restore
+#else
+        public string AdsAudiencememberRead { get => _explicitNullValueAdsAudiencememberRead; set { _explicitNullValueAdsAudiencememberRead = value; AdditionalData?.Remove("ads_audiencemember_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audiencemember_read"); else _explicitNullProperties?.Remove("ads_audiencemember_read"); } }
+        private string _explicitNullValueAdsAudiencememberRead = default!;
+#endif
+        /// <summary>The ads_audiencemember_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsAudiencememberWrite { get => _explicitNullValueAdsAudiencememberWrite; set { _explicitNullValueAdsAudiencememberWrite = value; AdditionalData?.Remove("ads_audiencemember_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audiencemember_write"); else _explicitNullProperties?.Remove("ads_audiencemember_write"); } }
+        private string? _explicitNullValueAdsAudiencememberWrite = default!;
+#nullable restore
+#else
+        public string AdsAudiencememberWrite { get => _explicitNullValueAdsAudiencememberWrite; set { _explicitNullValueAdsAudiencememberWrite = value; AdditionalData?.Remove("ads_audiencemember_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audiencemember_write"); else _explicitNullProperties?.Remove("ads_audiencemember_write"); } }
+        private string _explicitNullValueAdsAudiencememberWrite = default!;
+#endif
+        /// <summary>The ads_audience_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsAudienceRead { get => _explicitNullValueAdsAudienceRead; set { _explicitNullValueAdsAudienceRead = value; AdditionalData?.Remove("ads_audience_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audience_read"); else _explicitNullProperties?.Remove("ads_audience_read"); } }
+        private string? _explicitNullValueAdsAudienceRead = default!;
+#nullable restore
+#else
+        public string AdsAudienceRead { get => _explicitNullValueAdsAudienceRead; set { _explicitNullValueAdsAudienceRead = value; AdditionalData?.Remove("ads_audience_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audience_read"); else _explicitNullProperties?.Remove("ads_audience_read"); } }
+        private string _explicitNullValueAdsAudienceRead = default!;
+#endif
+        /// <summary>The ads_audience_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsAudienceWrite { get => _explicitNullValueAdsAudienceWrite; set { _explicitNullValueAdsAudienceWrite = value; AdditionalData?.Remove("ads_audience_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audience_write"); else _explicitNullProperties?.Remove("ads_audience_write"); } }
+        private string? _explicitNullValueAdsAudienceWrite = default!;
+#nullable restore
+#else
+        public string AdsAudienceWrite { get => _explicitNullValueAdsAudienceWrite; set { _explicitNullValueAdsAudienceWrite = value; AdditionalData?.Remove("ads_audience_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_audience_write"); else _explicitNullProperties?.Remove("ads_audience_write"); } }
+        private string _explicitNullValueAdsAudienceWrite = default!;
+#endif
         /// <summary>The ads_campaign_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -1642,6 +1702,46 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string AdsCampaignWrite { get => _explicitNullValueAdsCampaignWrite; set { _explicitNullValueAdsCampaignWrite = value; AdditionalData?.Remove("ads_campaign_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_campaign_write"); else _explicitNullProperties?.Remove("ads_campaign_write"); } }
         private string _explicitNullValueAdsCampaignWrite = default!;
+#endif
+        /// <summary>The ads_conversionevent_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsConversioneventRead { get => _explicitNullValueAdsConversioneventRead; set { _explicitNullValueAdsConversioneventRead = value; AdditionalData?.Remove("ads_conversionevent_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversionevent_read"); else _explicitNullProperties?.Remove("ads_conversionevent_read"); } }
+        private string? _explicitNullValueAdsConversioneventRead = default!;
+#nullable restore
+#else
+        public string AdsConversioneventRead { get => _explicitNullValueAdsConversioneventRead; set { _explicitNullValueAdsConversioneventRead = value; AdditionalData?.Remove("ads_conversionevent_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversionevent_read"); else _explicitNullProperties?.Remove("ads_conversionevent_read"); } }
+        private string _explicitNullValueAdsConversioneventRead = default!;
+#endif
+        /// <summary>The ads_conversionevent_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsConversioneventWrite { get => _explicitNullValueAdsConversioneventWrite; set { _explicitNullValueAdsConversioneventWrite = value; AdditionalData?.Remove("ads_conversionevent_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversionevent_write"); else _explicitNullProperties?.Remove("ads_conversionevent_write"); } }
+        private string? _explicitNullValueAdsConversioneventWrite = default!;
+#nullable restore
+#else
+        public string AdsConversioneventWrite { get => _explicitNullValueAdsConversioneventWrite; set { _explicitNullValueAdsConversioneventWrite = value; AdditionalData?.Remove("ads_conversionevent_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversionevent_write"); else _explicitNullProperties?.Remove("ads_conversionevent_write"); } }
+        private string _explicitNullValueAdsConversioneventWrite = default!;
+#endif
+        /// <summary>The ads_conversion_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsConversionRead { get => _explicitNullValueAdsConversionRead; set { _explicitNullValueAdsConversionRead = value; AdditionalData?.Remove("ads_conversion_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversion_read"); else _explicitNullProperties?.Remove("ads_conversion_read"); } }
+        private string? _explicitNullValueAdsConversionRead = default!;
+#nullable restore
+#else
+        public string AdsConversionRead { get => _explicitNullValueAdsConversionRead; set { _explicitNullValueAdsConversionRead = value; AdditionalData?.Remove("ads_conversion_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversion_read"); else _explicitNullProperties?.Remove("ads_conversion_read"); } }
+        private string _explicitNullValueAdsConversionRead = default!;
+#endif
+        /// <summary>The ads_conversion_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsConversionWrite { get => _explicitNullValueAdsConversionWrite; set { _explicitNullValueAdsConversionWrite = value; AdditionalData?.Remove("ads_conversion_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversion_write"); else _explicitNullProperties?.Remove("ads_conversion_write"); } }
+        private string? _explicitNullValueAdsConversionWrite = default!;
+#nullable restore
+#else
+        public string AdsConversionWrite { get => _explicitNullValueAdsConversionWrite; set { _explicitNullValueAdsConversionWrite = value; AdditionalData?.Remove("ads_conversion_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_conversion_write"); else _explicitNullProperties?.Remove("ads_conversion_write"); } }
+        private string _explicitNullValueAdsConversionWrite = default!;
 #endif
         /// <summary>The ads_creative_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -1712,6 +1812,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string AdsInventoryRead { get => _explicitNullValueAdsInventoryRead; set { _explicitNullValueAdsInventoryRead = value; AdditionalData?.Remove("ads_inventory_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_inventory_read"); else _explicitNullProperties?.Remove("ads_inventory_read"); } }
         private string _explicitNullValueAdsInventoryRead = default!;
+#endif
+        /// <summary>The ads_keyword_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsKeywordRead { get => _explicitNullValueAdsKeywordRead; set { _explicitNullValueAdsKeywordRead = value; AdditionalData?.Remove("ads_keyword_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_keyword_read"); else _explicitNullProperties?.Remove("ads_keyword_read"); } }
+        private string? _explicitNullValueAdsKeywordRead = default!;
+#nullable restore
+#else
+        public string AdsKeywordRead { get => _explicitNullValueAdsKeywordRead; set { _explicitNullValueAdsKeywordRead = value; AdditionalData?.Remove("ads_keyword_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_keyword_read"); else _explicitNullProperties?.Remove("ads_keyword_read"); } }
+        private string _explicitNullValueAdsKeywordRead = default!;
+#endif
+        /// <summary>The ads_keyword_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AdsKeywordWrite { get => _explicitNullValueAdsKeywordWrite; set { _explicitNullValueAdsKeywordWrite = value; AdditionalData?.Remove("ads_keyword_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_keyword_write"); else _explicitNullProperties?.Remove("ads_keyword_write"); } }
+        private string? _explicitNullValueAdsKeywordWrite = default!;
+#nullable restore
+#else
+        public string AdsKeywordWrite { get => _explicitNullValueAdsKeywordWrite; set { _explicitNullValueAdsKeywordWrite = value; AdditionalData?.Remove("ads_keyword_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ads_keyword_write"); else _explicitNullProperties?.Remove("ads_keyword_write"); } }
+        private string _explicitNullValueAdsKeywordWrite = default!;
 #endif
         /// <summary>The ads_organization_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -6116,7 +6236,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(506)
+            return new Dictionary<string, Action<IParseNode>>(516)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6177,8 +6297,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "ads_ad_write", n => { AdsAdWrite = n.GetStringValue(); } },
                 { "ads_asset_read", n => { AdsAssetRead = n.GetStringValue(); } },
                 { "ads_asset_write", n => { AdsAssetWrite = n.GetStringValue(); } },
+                { "ads_audience_read", n => { AdsAudienceRead = n.GetStringValue(); } },
+                { "ads_audience_write", n => { AdsAudienceWrite = n.GetStringValue(); } },
+                { "ads_audiencemember_read", n => { AdsAudiencememberRead = n.GetStringValue(); } },
+                { "ads_audiencemember_write", n => { AdsAudiencememberWrite = n.GetStringValue(); } },
                 { "ads_campaign_read", n => { AdsCampaignRead = n.GetStringValue(); } },
                 { "ads_campaign_write", n => { AdsCampaignWrite = n.GetStringValue(); } },
+                { "ads_conversion_read", n => { AdsConversionRead = n.GetStringValue(); } },
+                { "ads_conversion_write", n => { AdsConversionWrite = n.GetStringValue(); } },
+                { "ads_conversionevent_read", n => { AdsConversioneventRead = n.GetStringValue(); } },
+                { "ads_conversionevent_write", n => { AdsConversioneventWrite = n.GetStringValue(); } },
                 { "ads_creative_read", n => { AdsCreativeRead = n.GetStringValue(); } },
                 { "ads_creative_write", n => { AdsCreativeWrite = n.GetStringValue(); } },
                 { "ads_group_read", n => { AdsGroupRead = n.GetStringValue(); } },
@@ -6186,6 +6314,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "ads_insertionorder_read", n => { AdsInsertionorderRead = n.GetStringValue(); } },
                 { "ads_insertionorder_write", n => { AdsInsertionorderWrite = n.GetStringValue(); } },
                 { "ads_inventory_read", n => { AdsInventoryRead = n.GetStringValue(); } },
+                { "ads_keyword_read", n => { AdsKeywordRead = n.GetStringValue(); } },
+                { "ads_keyword_write", n => { AdsKeywordWrite = n.GetStringValue(); } },
                 { "ads_organization_read", n => { AdsOrganizationRead = n.GetStringValue(); } },
                 { "ads_organization_write", n => { AdsOrganizationWrite = n.GetStringValue(); } },
                 { "ads_promoted_read", n => { AdsPromotedRead = n.GetStringValue(); } },
@@ -6692,8 +6822,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("ads_ad_write", AdsAdWrite);
             writer.WriteStringValue("ads_asset_read", AdsAssetRead);
             writer.WriteStringValue("ads_asset_write", AdsAssetWrite);
+            writer.WriteStringValue("ads_audiencemember_read", AdsAudiencememberRead);
+            writer.WriteStringValue("ads_audiencemember_write", AdsAudiencememberWrite);
+            writer.WriteStringValue("ads_audience_read", AdsAudienceRead);
+            writer.WriteStringValue("ads_audience_write", AdsAudienceWrite);
             writer.WriteStringValue("ads_campaign_read", AdsCampaignRead);
             writer.WriteStringValue("ads_campaign_write", AdsCampaignWrite);
+            writer.WriteStringValue("ads_conversionevent_read", AdsConversioneventRead);
+            writer.WriteStringValue("ads_conversionevent_write", AdsConversioneventWrite);
+            writer.WriteStringValue("ads_conversion_read", AdsConversionRead);
+            writer.WriteStringValue("ads_conversion_write", AdsConversionWrite);
             writer.WriteStringValue("ads_creative_read", AdsCreativeRead);
             writer.WriteStringValue("ads_creative_write", AdsCreativeWrite);
             writer.WriteStringValue("ads_group_read", AdsGroupRead);
@@ -6701,6 +6839,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("ads_insertionorder_read", AdsInsertionorderRead);
             writer.WriteStringValue("ads_insertionorder_write", AdsInsertionorderWrite);
             writer.WriteStringValue("ads_inventory_read", AdsInventoryRead);
+            writer.WriteStringValue("ads_keyword_read", AdsKeywordRead);
+            writer.WriteStringValue("ads_keyword_write", AdsKeywordWrite);
             writer.WriteStringValue("ads_organization_read", AdsOrganizationRead);
             writer.WriteStringValue("ads_organization_write", AdsOrganizationWrite);
             writer.WriteStringValue("ads_promoted_read", AdsPromotedRead);

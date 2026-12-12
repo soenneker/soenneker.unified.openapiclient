@@ -28,5 +28,37 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Text,
         #pragma warning restore CS1591
+        [EnumMember(Value = "SITELINK")]
+        #pragma warning disable CS1591
+        Sitelink,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CALLOUT")]
+        #pragma warning disable CS1591
+        Callout,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "STRUCTURED_SNIPPET")]
+        #pragma warning disable CS1591
+        StructuredSnippet,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CALL")]
+        #pragma warning disable CS1591
+        Call,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PRICE")]
+        #pragma warning disable CS1591
+        Price,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PROMOTION")]
+        #pragma warning disable CS1591
+        Promotion,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "LEAD_FORM")]
+        #pragma warning disable CS1591
+        LeadForm,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "LOCATION")]
+        #pragma warning disable CS1591
+        Location,
+        #pragma warning restore CS1591
     }
 }

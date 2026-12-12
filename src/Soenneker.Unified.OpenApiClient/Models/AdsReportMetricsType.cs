@@ -516,5 +516,85 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         AudioMutes,
         #pragma warning restore CS1591
+        [EnumMember(Value = "SEARCH_IMPRESSION_SHARE")]
+        #pragma warning disable CS1591
+        SearchImpressionShare,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SEARCH_BUDGET_LOST_IMPRESSION_SHARE")]
+        #pragma warning disable CS1591
+        SearchBudgetLostImpressionShare,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SEARCH_RANK_LOST_IMPRESSION_SHARE")]
+        #pragma warning disable CS1591
+        SearchRankLostImpressionShare,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PHONE_CALLS")]
+        #pragma warning disable CS1591
+        PhoneCalls,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "INVALID_CLICKS")]
+        #pragma warning disable CS1591
+        InvalidClicks,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "FREQUENCY")]
+        #pragma warning disable CS1591
+        Frequency,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "OUTBOUND_CLICKS")]
+        #pragma warning disable CS1591
+        OutboundClicks,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "LANDING_PAGE_VIEWS")]
+        #pragma warning disable CS1591
+        LandingPageViews,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PURCHASES")]
+        #pragma warning disable CS1591
+        Purchases,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "PURCHASE_VALUE")]
+        #pragma warning disable CS1591
+        PurchaseValue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ADD_TO_CARTS")]
+        #pragma warning disable CS1591
+        AddToCarts,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "CHECKOUTS")]
+        #pragma warning disable CS1591
+        Checkouts,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "REGISTRATIONS")]
+        #pragma warning disable CS1591
+        Registrations,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "APP_INSTALLS")]
+        #pragma warning disable CS1591
+        AppInstalls,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "QUALIFIED_LEADS")]
+        #pragma warning disable CS1591
+        QualifiedLeads,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "SENDS")]
+        #pragma warning disable CS1591
+        Sends,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "JOB_APPLICATIONS")]
+        #pragma warning disable CS1591
+        JobApplications,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "DOCUMENT_COMPLETIONS")]
+        #pragma warning disable CS1591
+        DocumentCompletions,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "AUDIENCE_PENETRATION")]
+        #pragma warning disable CS1591
+        AudiencePenetration,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "AVG_DWELL_TIME")]
+        #pragma warning disable CS1591
+        AvgDwellTime,
+        #pragma warning restore CS1591
     }
 }

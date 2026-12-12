@@ -17,16 +17,36 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("campaign_ids") is null) { _explicitNullValueCampaignIds = default!; _explicitNullProperties?.Remove("campaign_ids"); }
+            else if (parseNode.GetChildNode("campaign_ids") is { } nullNodeCampaignIds && nullNodeCampaignIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CampaignIds = null;
             if (parseNode.GetChildNode("content") is null) { _explicitNullValueContent = default!; _explicitNullProperties?.Remove("content"); }
             else if (parseNode.GetChildNode("content") is { } nullNodeContent && nullNodeContent.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Content = null;
+            if (parseNode.GetChildNode("country") is null) { _explicitNullValueCountry = default!; _explicitNullProperties?.Remove("country"); }
+            else if (parseNode.GetChildNode("country") is { } nullNodeCountry && nullNodeCountry.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Country = null;
             if (parseNode.GetChildNode("created_at") is null) { _explicitNullValueCreatedAt = default!; _explicitNullProperties?.Remove("created_at"); }
             else if (parseNode.GetChildNode("created_at") is { } nullNodeCreatedAt && nullNodeCreatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CreatedAt = null;
+            if (parseNode.GetChildNode("currency") is null) { _explicitNullValueCurrency = default!; _explicitNullProperties?.Remove("currency"); }
+            else if (parseNode.GetChildNode("currency") is { } nullNodeCurrency && nullNodeCurrency.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Currency = null;
+            if (parseNode.GetChildNode("descriptions") is null) { _explicitNullValueDescriptions = default!; _explicitNullProperties?.Remove("descriptions"); }
+            else if (parseNode.GetChildNode("descriptions") is { } nullNodeDescriptions && nullNodeDescriptions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Descriptions = null;
+            if (parseNode.GetChildNode("end_at") is null) { _explicitNullValueEndAt = default!; _explicitNullProperties?.Remove("end_at"); }
+            else if (parseNode.GetChildNode("end_at") is { } nullNodeEndAt && nullNodeEndAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EndAt = null;
             if (parseNode.GetChildNode("file_size") is null) { _explicitNullValueFileSize = default!; _explicitNullProperties?.Remove("file_size"); }
             else if (parseNode.GetChildNode("file_size") is { } nullNodeFileSize && nullNodeFileSize.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FileSize = null;
+            if (parseNode.GetChildNode("final_url") is null) { _explicitNullValueFinalUrl = default!; _explicitNullProperties?.Remove("final_url"); }
+            else if (parseNode.GetChildNode("final_url") is { } nullNodeFinalUrl && nullNodeFinalUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FinalUrl = null;
+            if (parseNode.GetChildNode("group_ids") is null) { _explicitNullValueGroupIds = default!; _explicitNullProperties?.Remove("group_ids"); }
+            else if (parseNode.GetChildNode("group_ids") is { } nullNodeGroupIds && nullNodeGroupIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GroupIds = null;
             if (parseNode.GetChildNode("height") is null) { _explicitNullValueHeight = default!; _explicitNullProperties?.Remove("height"); }
             else if (parseNode.GetChildNode("height") is { } nullNodeHeight && nullNodeHeight.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Height = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("is_organization_level") is null) { _explicitNullValueIsOrganizationLevel = default!; _explicitNullProperties?.Remove("is_organization_level"); }
+            else if (parseNode.GetChildNode("is_organization_level") is { } nullNodeIsOrganizationLevel && nullNodeIsOrganizationLevel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsOrganizationLevel = null;
+            if (parseNode.GetChildNode("is_promotion_up_to") is null) { _explicitNullValueIsPromotionUpTo = default!; _explicitNullProperties?.Remove("is_promotion_up_to"); }
+            else if (parseNode.GetChildNode("is_promotion_up_to") is { } nullNodeIsPromotionUpTo && nullNodeIsPromotionUpTo.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsPromotionUpTo = null;
+            if (parseNode.GetChildNode("language") is null) { _explicitNullValueLanguage = default!; _explicitNullProperties?.Remove("language"); }
+            else if (parseNode.GetChildNode("language") is { } nullNodeLanguage && nullNodeLanguage.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Language = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
             else if (parseNode.GetChildNode("metadata") is { } nullNodeMetadata && nullNodeMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Metadata = null;
             if (parseNode.GetChildNode("mime_type") is null) { _explicitNullValueMimeType = default!; _explicitNullProperties?.Remove("mime_type"); }
@@ -35,8 +55,36 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("organization_id") is null) { _explicitNullValueOrganizationId = default!; _explicitNullProperties?.Remove("organization_id"); }
             else if (parseNode.GetChildNode("organization_id") is { } nullNodeOrganizationId && nullNodeOrganizationId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OrganizationId = null;
+            if (parseNode.GetChildNode("price_offerings") is null) { _explicitNullValuePriceOfferings = default!; _explicitNullProperties?.Remove("price_offerings"); }
+            else if (parseNode.GetChildNode("price_offerings") is { } nullNodePriceOfferings && nullNodePriceOfferings.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PriceOfferings = null;
+            if (parseNode.GetChildNode("price_qualifier") is null) { _explicitNullValuePriceQualifier = default!; _explicitNullProperties?.Remove("price_qualifier"); }
+            else if (parseNode.GetChildNode("price_qualifier") is { } nullNodePriceQualifier && nullNodePriceQualifier.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PriceQualifier = null;
+            if (parseNode.GetChildNode("price_type") is null) { _explicitNullValuePriceType = default!; _explicitNullProperties?.Remove("price_type"); }
+            else if (parseNode.GetChildNode("price_type") is { } nullNodePriceType && nullNodePriceType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PriceType = null;
+            if (parseNode.GetChildNode("promotion_code") is null) { _explicitNullValuePromotionCode = default!; _explicitNullProperties?.Remove("promotion_code"); }
+            else if (parseNode.GetChildNode("promotion_code") is { } nullNodePromotionCode && nullNodePromotionCode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionCode = null;
+            if (parseNode.GetChildNode("promotion_discount_amount") is null) { _explicitNullValuePromotionDiscountAmount = default!; _explicitNullProperties?.Remove("promotion_discount_amount"); }
+            else if (parseNode.GetChildNode("promotion_discount_amount") is { } nullNodePromotionDiscountAmount && nullNodePromotionDiscountAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionDiscountAmount = null;
+            if (parseNode.GetChildNode("promotion_min_order_amount") is null) { _explicitNullValuePromotionMinOrderAmount = default!; _explicitNullProperties?.Remove("promotion_min_order_amount"); }
+            else if (parseNode.GetChildNode("promotion_min_order_amount") is { } nullNodePromotionMinOrderAmount && nullNodePromotionMinOrderAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionMinOrderAmount = null;
+            if (parseNode.GetChildNode("promotion_occasion") is null) { _explicitNullValuePromotionOccasion = default!; _explicitNullProperties?.Remove("promotion_occasion"); }
+            else if (parseNode.GetChildNode("promotion_occasion") is { } nullNodePromotionOccasion && nullNodePromotionOccasion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionOccasion = null;
+            if (parseNode.GetChildNode("promotion_percent_off") is null) { _explicitNullValuePromotionPercentOff = default!; _explicitNullProperties?.Remove("promotion_percent_off"); }
+            else if (parseNode.GetChildNode("promotion_percent_off") is { } nullNodePromotionPercentOff && nullNodePromotionPercentOff.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionPercentOff = null;
+            if (parseNode.GetChildNode("promotion_target") is null) { _explicitNullValuePromotionTarget = default!; _explicitNullProperties?.Remove("promotion_target"); }
+            else if (parseNode.GetChildNode("promotion_target") is { } nullNodePromotionTarget && nullNodePromotionTarget.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PromotionTarget = null;
             if (parseNode.GetChildNode("raw") is null) { _explicitNullValueRaw = default!; _explicitNullProperties?.Remove("raw"); }
             else if (parseNode.GetChildNode("raw") is { } nullNodeRaw && nullNodeRaw.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Raw = null;
+            if (parseNode.GetChildNode("snippet_header") is null) { _explicitNullValueSnippetHeader = default!; _explicitNullProperties?.Remove("snippet_header"); }
+            else if (parseNode.GetChildNode("snippet_header") is { } nullNodeSnippetHeader && nullNodeSnippetHeader.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SnippetHeader = null;
+            if (parseNode.GetChildNode("snippet_values") is null) { _explicitNullValueSnippetValues = default!; _explicitNullProperties?.Remove("snippet_values"); }
+            else if (parseNode.GetChildNode("snippet_values") is { } nullNodeSnippetValues && nullNodeSnippetValues.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SnippetValues = null;
+            if (parseNode.GetChildNode("start_at") is null) { _explicitNullValueStartAt = default!; _explicitNullProperties?.Remove("start_at"); }
+            else if (parseNode.GetChildNode("start_at") is { } nullNodeStartAt && nullNodeStartAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StartAt = null;
+            if (parseNode.GetChildNode("telephone") is null) { _explicitNullValueTelephone = default!; _explicitNullProperties?.Remove("telephone"); }
+            else if (parseNode.GetChildNode("telephone") is { } nullNodeTelephone && nullNodeTelephone.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Telephone = null;
+            if (parseNode.GetChildNode("text") is null) { _explicitNullValueText = default!; _explicitNullProperties?.Remove("text"); }
+            else if (parseNode.GetChildNode("text") is { } nullNodeText && nullNodeText.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Text = null;
             if (parseNode.GetChildNode("type") is null) { _explicitNullValueType = default!; _explicitNullProperties?.Remove("type"); }
             else if (parseNode.GetChildNode("type") is { } nullNodeType && nullNodeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Type = null;
             if (parseNode.GetChildNode("updated_at") is null) { _explicitNullValueUpdatedAt = default!; _explicitNullProperties?.Remove("updated_at"); }
@@ -49,6 +97,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Campaigns the asset is attached to</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? CampaignIds { get => _explicitNullValueCampaignIds; set { _explicitNullValueCampaignIds = value; AdditionalData?.Remove("campaign_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("campaign_ids"); else _explicitNullProperties?.Remove("campaign_ids"); } }
+        private List<string>? _explicitNullValueCampaignIds = default!;
+#nullable restore
+#else
+        public List<string> CampaignIds { get => _explicitNullValueCampaignIds; set { _explicitNullValueCampaignIds = value; AdditionalData?.Remove("campaign_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("campaign_ids"); else _explicitNullProperties?.Remove("campaign_ids"); } }
+        private List<string> _explicitNullValueCampaignIds = default!;
+#endif
         /// <summary>inbound create-only: base64-encoded image/media bytes to upload</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -59,12 +117,65 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Content { get => _explicitNullValueContent; set { _explicitNullValueContent = value; AdditionalData?.Remove("content"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("content"); else _explicitNullProperties?.Remove("content"); } }
         private string _explicitNullValueContent = default!;
 #endif
+        /// <summary>CALL: ISO 3166-1 alpha-2 country of the phone number</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
+        private string? _explicitNullValueCountry = default!;
+#nullable restore
+#else
+        public string Country { get => _explicitNullValueCountry; set { _explicitNullValueCountry = value; AdditionalData?.Remove("country"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("country"); else _explicitNullProperties?.Remove("country"); } }
+        private string _explicitNullValueCountry = default!;
+#endif
         /// <summary>(ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? CreatedAt { get => _explicitNullValueCreatedAt; set { _explicitNullValueCreatedAt = value; AdditionalData?.Remove("created_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("created_at"); else _explicitNullProperties?.Remove("created_at"); } }
         private DateTimeOffset? _explicitNullValueCreatedAt = default!;
+        /// <summary>PRICE, PROMOTION: ISO 4217 currency of the amounts</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Currency { get => _explicitNullValueCurrency; set { _explicitNullValueCurrency = value; AdditionalData?.Remove("currency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currency"); else _explicitNullProperties?.Remove("currency"); } }
+        private string? _explicitNullValueCurrency = default!;
+#nullable restore
+#else
+        public string Currency { get => _explicitNullValueCurrency; set { _explicitNullValueCurrency = value; AdditionalData?.Remove("currency"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("currency"); else _explicitNullProperties?.Remove("currency"); } }
+        private string _explicitNullValueCurrency = default!;
+#endif
+        /// <summary>SITELINK description lines</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Descriptions { get => _explicitNullValueDescriptions; set { _explicitNullValueDescriptions = value; AdditionalData?.Remove("descriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("descriptions"); else _explicitNullProperties?.Remove("descriptions"); } }
+        private List<string>? _explicitNullValueDescriptions = default!;
+#nullable restore
+#else
+        public List<string> Descriptions { get => _explicitNullValueDescriptions; set { _explicitNullValueDescriptions = value; AdditionalData?.Remove("descriptions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("descriptions"); else _explicitNullProperties?.Remove("descriptions"); } }
+        private List<string> _explicitNullValueDescriptions = default!;
+#endif
+        /// <summary>Last day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? EndAt { get => _explicitNullValueEndAt; set { _explicitNullValueEndAt = value; AdditionalData?.Remove("end_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("end_at"); else _explicitNullProperties?.Remove("end_at"); } }
+        private DateTimeOffset? _explicitNullValueEndAt = default!;
         /// <summary>The file_size property</summary>
         public double? FileSize { get => _explicitNullValueFileSize; set { _explicitNullValueFileSize = value; AdditionalData?.Remove("file_size"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("file_size"); else _explicitNullProperties?.Remove("file_size"); } }
         private double? _explicitNullValueFileSize = default!;
+        /// <summary>Landing page (SITELINK, PROMOTION)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FinalUrl { get => _explicitNullValueFinalUrl; set { _explicitNullValueFinalUrl = value; AdditionalData?.Remove("final_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("final_url"); else _explicitNullProperties?.Remove("final_url"); } }
+        private string? _explicitNullValueFinalUrl = default!;
+#nullable restore
+#else
+        public string FinalUrl { get => _explicitNullValueFinalUrl; set { _explicitNullValueFinalUrl = value; AdditionalData?.Remove("final_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("final_url"); else _explicitNullProperties?.Remove("final_url"); } }
+        private string _explicitNullValueFinalUrl = default!;
+#endif
+        /// <summary>Ad groups the asset is attached to</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? GroupIds { get => _explicitNullValueGroupIds; set { _explicitNullValueGroupIds = value; AdditionalData?.Remove("group_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group_ids"); else _explicitNullProperties?.Remove("group_ids"); } }
+        private List<string>? _explicitNullValueGroupIds = default!;
+#nullable restore
+#else
+        public List<string> GroupIds { get => _explicitNullValueGroupIds; set { _explicitNullValueGroupIds = value; AdditionalData?.Remove("group_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group_ids"); else _explicitNullProperties?.Remove("group_ids"); } }
+        private List<string> _explicitNullValueGroupIds = default!;
+#endif
         /// <summary>The height property</summary>
         public double? Height { get => _explicitNullValueHeight; set { _explicitNullValueHeight = value; AdditionalData?.Remove("height"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("height"); else _explicitNullProperties?.Remove("height"); } }
         private double? _explicitNullValueHeight = default!;
@@ -77,6 +188,22 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
+#endif
+        /// <summary>Attached to the whole account</summary>
+        public bool? IsOrganizationLevel { get => _explicitNullValueIsOrganizationLevel; set { _explicitNullValueIsOrganizationLevel = value; AdditionalData?.Remove("is_organization_level"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_organization_level"); else _explicitNullProperties?.Remove("is_organization_level"); } }
+        private bool? _explicitNullValueIsOrganizationLevel = default!;
+        /// <summary>The discount is &quot;up to&quot; the percent or amount</summary>
+        public bool? IsPromotionUpTo { get => _explicitNullValueIsPromotionUpTo; set { _explicitNullValueIsPromotionUpTo = value; AdditionalData?.Remove("is_promotion_up_to"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_promotion_up_to"); else _explicitNullProperties?.Remove("is_promotion_up_to"); } }
+        private bool? _explicitNullValueIsPromotionUpTo = default!;
+        /// <summary>PRICE, PROMOTION: BCP 47 language tag</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string? _explicitNullValueLanguage = default!;
+#nullable restore
+#else
+        public string Language { get => _explicitNullValueLanguage; set { _explicitNullValueLanguage = value; AdditionalData?.Remove("language"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("language"); else _explicitNullProperties?.Remove("language"); } }
+        private string _explicitNullValueLanguage = default!;
 #endif
         /// <summary>The metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -118,6 +245,61 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string OrganizationId { get => _explicitNullValueOrganizationId; set { _explicitNullValueOrganizationId = value; AdditionalData?.Remove("organization_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("organization_id"); else _explicitNullProperties?.Remove("organization_id"); } }
         private string _explicitNullValueOrganizationId = default!;
 #endif
+        /// <summary>The price_offerings property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering>? PriceOfferings { get => _explicitNullValuePriceOfferings; set { _explicitNullValuePriceOfferings = value; AdditionalData?.Remove("price_offerings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("price_offerings"); else _explicitNullProperties?.Remove("price_offerings"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering>? _explicitNullValuePriceOfferings = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering> PriceOfferings { get => _explicitNullValuePriceOfferings; set { _explicitNullValuePriceOfferings = value; AdditionalData?.Remove("price_offerings"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("price_offerings"); else _explicitNullProperties?.Remove("price_offerings"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering> _explicitNullValuePriceOfferings = default!;
+#endif
+        /// <summary>The price_qualifier property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceQualifier? PriceQualifier { get => _explicitNullValuePriceQualifier; set { _explicitNullValuePriceQualifier = value; AdditionalData?.Remove("price_qualifier"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("price_qualifier"); else _explicitNullProperties?.Remove("price_qualifier"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceQualifier? _explicitNullValuePriceQualifier = default!;
+        /// <summary>The price_type property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceType? PriceType { get => _explicitNullValuePriceType; set { _explicitNullValuePriceType = value; AdditionalData?.Remove("price_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("price_type"); else _explicitNullProperties?.Remove("price_type"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceType? _explicitNullValuePriceType = default!;
+        /// <summary>The promotion_code property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PromotionCode { get => _explicitNullValuePromotionCode; set { _explicitNullValuePromotionCode = value; AdditionalData?.Remove("promotion_code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_code"); else _explicitNullProperties?.Remove("promotion_code"); } }
+        private string? _explicitNullValuePromotionCode = default!;
+#nullable restore
+#else
+        public string PromotionCode { get => _explicitNullValuePromotionCode; set { _explicitNullValuePromotionCode = value; AdditionalData?.Remove("promotion_code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_code"); else _explicitNullProperties?.Remove("promotion_code"); } }
+        private string _explicitNullValuePromotionCode = default!;
+#endif
+        /// <summary>Money off; set this or promotion_percent_off</summary>
+        public double? PromotionDiscountAmount { get => _explicitNullValuePromotionDiscountAmount; set { _explicitNullValuePromotionDiscountAmount = value; AdditionalData?.Remove("promotion_discount_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_discount_amount"); else _explicitNullProperties?.Remove("promotion_discount_amount"); } }
+        private double? _explicitNullValuePromotionDiscountAmount = default!;
+        /// <summary>Minimum order total to qualify</summary>
+        public double? PromotionMinOrderAmount { get => _explicitNullValuePromotionMinOrderAmount; set { _explicitNullValuePromotionMinOrderAmount = value; AdditionalData?.Remove("promotion_min_order_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_min_order_amount"); else _explicitNullProperties?.Remove("promotion_min_order_amount"); } }
+        private double? _explicitNullValuePromotionMinOrderAmount = default!;
+        /// <summary>Platform occasion value (e.g. BLACK_FRIDAY)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PromotionOccasion { get => _explicitNullValuePromotionOccasion; set { _explicitNullValuePromotionOccasion = value; AdditionalData?.Remove("promotion_occasion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_occasion"); else _explicitNullProperties?.Remove("promotion_occasion"); } }
+        private string? _explicitNullValuePromotionOccasion = default!;
+#nullable restore
+#else
+        public string PromotionOccasion { get => _explicitNullValuePromotionOccasion; set { _explicitNullValuePromotionOccasion = value; AdditionalData?.Remove("promotion_occasion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_occasion"); else _explicitNullProperties?.Remove("promotion_occasion"); } }
+        private string _explicitNullValuePromotionOccasion = default!;
+#endif
+        /// <summary>0-100; set this or promotion_discount_amount</summary>
+        public double? PromotionPercentOff { get => _explicitNullValuePromotionPercentOff; set { _explicitNullValuePromotionPercentOff = value; AdditionalData?.Remove("promotion_percent_off"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_percent_off"); else _explicitNullProperties?.Remove("promotion_percent_off"); } }
+        private double? _explicitNullValuePromotionPercentOff = default!;
+        /// <summary>What the promotion is for (e.g. &quot;Summer shoes&quot;)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? PromotionTarget { get => _explicitNullValuePromotionTarget; set { _explicitNullValuePromotionTarget = value; AdditionalData?.Remove("promotion_target"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_target"); else _explicitNullProperties?.Remove("promotion_target"); } }
+        private string? _explicitNullValuePromotionTarget = default!;
+#nullable restore
+#else
+        public string PromotionTarget { get => _explicitNullValuePromotionTarget; set { _explicitNullValuePromotionTarget = value; AdditionalData?.Remove("promotion_target"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("promotion_target"); else _explicitNullProperties?.Remove("promotion_target"); } }
+        private string _explicitNullValuePromotionTarget = default!;
+#endif
         /// <summary>The raw property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -127,6 +309,49 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public global::Soenneker.Unified.OpenApiClient.Models.AdsAssetRawProperty Raw { get => _explicitNullValueRaw; set { _explicitNullValueRaw = value; AdditionalData?.Remove("raw"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("raw"); else _explicitNullProperties?.Remove("raw"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.AdsAssetRawProperty _explicitNullValueRaw = default!;
+#endif
+        /// <summary>STRUCTURED_SNIPPET: header from the platform&apos;s predefined list (e.g. Brands, Services)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? SnippetHeader { get => _explicitNullValueSnippetHeader; set { _explicitNullValueSnippetHeader = value; AdditionalData?.Remove("snippet_header"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("snippet_header"); else _explicitNullProperties?.Remove("snippet_header"); } }
+        private string? _explicitNullValueSnippetHeader = default!;
+#nullable restore
+#else
+        public string SnippetHeader { get => _explicitNullValueSnippetHeader; set { _explicitNullValueSnippetHeader = value; AdditionalData?.Remove("snippet_header"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("snippet_header"); else _explicitNullProperties?.Remove("snippet_header"); } }
+        private string _explicitNullValueSnippetHeader = default!;
+#endif
+        /// <summary>STRUCTURED_SNIPPET values</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? SnippetValues { get => _explicitNullValueSnippetValues; set { _explicitNullValueSnippetValues = value; AdditionalData?.Remove("snippet_values"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("snippet_values"); else _explicitNullProperties?.Remove("snippet_values"); } }
+        private List<string>? _explicitNullValueSnippetValues = default!;
+#nullable restore
+#else
+        public List<string> SnippetValues { get => _explicitNullValueSnippetValues; set { _explicitNullValueSnippetValues = value; AdditionalData?.Remove("snippet_values"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("snippet_values"); else _explicitNullProperties?.Remove("snippet_values"); } }
+        private List<string> _explicitNullValueSnippetValues = default!;
+#endif
+        /// <summary>First day the asset may serve (SITELINK, CALLOUT, PROMOTION) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? StartAt { get => _explicitNullValueStartAt; set { _explicitNullValueStartAt = value; AdditionalData?.Remove("start_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("start_at"); else _explicitNullProperties?.Remove("start_at"); } }
+        private DateTimeOffset? _explicitNullValueStartAt = default!;
+        /// <summary>CALL: phone number</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Telephone { get => _explicitNullValueTelephone; set { _explicitNullValueTelephone = value; AdditionalData?.Remove("telephone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("telephone"); else _explicitNullProperties?.Remove("telephone"); } }
+        private string? _explicitNullValueTelephone = default!;
+#nullable restore
+#else
+        public string Telephone { get => _explicitNullValueTelephone; set { _explicitNullValueTelephone = value; AdditionalData?.Remove("telephone"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("telephone"); else _explicitNullProperties?.Remove("telephone"); } }
+        private string _explicitNullValueTelephone = default!;
+#endif
+        /// <summary>TEXT asset text, SITELINK link text, CALLOUT text</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Text { get => _explicitNullValueText; set { _explicitNullValueText = value; AdditionalData?.Remove("text"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("text"); else _explicitNullProperties?.Remove("text"); } }
+        private string? _explicitNullValueText = default!;
+#nullable restore
+#else
+        public string Text { get => _explicitNullValueText; set { _explicitNullValueText = value; AdditionalData?.Remove("text"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("text"); else _explicitNullProperties?.Remove("text"); } }
+        private string _explicitNullValueText = default!;
 #endif
         /// <summary>The type property</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.AdsAssetType? Type { get => _explicitNullValueType; set { _explicitNullValueType = value; AdditionalData?.Remove("type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("type"); else _explicitNullProperties?.Remove("type"); } }
@@ -170,18 +395,42 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(14)
+            return new Dictionary<string, Action<IParseNode>>(38)
             {
+                { "campaign_ids", n => { CampaignIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "content", n => { Content = n.GetStringValue(); } },
+                { "country", n => { Country = n.GetStringValue(); } },
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
+                { "currency", n => { Currency = n.GetStringValue(); } },
+                { "descriptions", n => { Descriptions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "end_at", n => { EndAt = n.GetDateTimeOffsetValue(); } },
                 { "file_size", n => { FileSize = n.GetDoubleValue(); } },
+                { "final_url", n => { FinalUrl = n.GetStringValue(); } },
+                { "group_ids", n => { GroupIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "height", n => { Height = n.GetDoubleValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "is_organization_level", n => { IsOrganizationLevel = n.GetBoolValue(); } },
+                { "is_promotion_up_to", n => { IsPromotionUpTo = n.GetBoolValue(); } },
+                { "language", n => { Language = n.GetStringValue(); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsMetadata>(global::Soenneker.Unified.OpenApiClient.Models.AdsMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "mime_type", n => { MimeType = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "organization_id", n => { OrganizationId = n.GetStringValue(); } },
+                { "price_offerings", n => { PriceOfferings = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering>(global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "price_qualifier", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceQualifier>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePriceQualifier = default; _explicitNullProperties?.Remove("price_qualifier"); AdditionalData["price_qualifier"] = unknown; } else { PriceQualifier = parsed; AdditionalData.Remove("price_qualifier"); } } },
+                { "price_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValuePriceType = default; _explicitNullProperties?.Remove("price_type"); AdditionalData["price_type"] = unknown; } else { PriceType = parsed; AdditionalData.Remove("price_type"); } } },
+                { "promotion_code", n => { PromotionCode = n.GetStringValue(); } },
+                { "promotion_discount_amount", n => { PromotionDiscountAmount = n.GetDoubleValue(); } },
+                { "promotion_min_order_amount", n => { PromotionMinOrderAmount = n.GetDoubleValue(); } },
+                { "promotion_occasion", n => { PromotionOccasion = n.GetStringValue(); } },
+                { "promotion_percent_off", n => { PromotionPercentOff = n.GetDoubleValue(); } },
+                { "promotion_target", n => { PromotionTarget = n.GetStringValue(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.AdsAssetRawProperty.CreateFromDiscriminatorValue); } },
+                { "snippet_header", n => { SnippetHeader = n.GetStringValue(); } },
+                { "snippet_values", n => { SnippetValues = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "start_at", n => { StartAt = n.GetDateTimeOffsetValue(); } },
+                { "telephone", n => { Telephone = n.GetStringValue(); } },
+                { "text", n => { Text = n.GetStringValue(); } },
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "updated_at", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
                 { "url", n => { Url = n.GetStringValue(); } },
@@ -195,16 +444,40 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteCollectionOfPrimitiveValues<string>("campaign_ids", CampaignIds);
             writer.WriteStringValue("content", Content);
+            writer.WriteStringValue("country", Country);
             writer.WriteDateTimeOffsetValue("created_at", CreatedAt);
+            writer.WriteStringValue("currency", Currency);
+            writer.WriteCollectionOfPrimitiveValues<string>("descriptions", Descriptions);
+            writer.WriteDateTimeOffsetValue("end_at", EndAt);
             writer.WriteDoubleValue("file_size", FileSize);
+            writer.WriteStringValue("final_url", FinalUrl);
+            writer.WriteCollectionOfPrimitiveValues<string>("group_ids", GroupIds);
             writer.WriteDoubleValue("height", Height);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("is_organization_level", IsOrganizationLevel);
+            writer.WriteBoolValue("is_promotion_up_to", IsPromotionUpTo);
+            writer.WriteStringValue("language", Language);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsMetadata>("metadata", Metadata);
             writer.WriteStringValue("mime_type", MimeType);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("organization_id", OrganizationId);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceOffering>("price_offerings", PriceOfferings);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceQualifier>("price_qualifier", PriceQualifier);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetPriceType>("price_type", PriceType);
+            writer.WriteStringValue("promotion_code", PromotionCode);
+            writer.WriteDoubleValue("promotion_discount_amount", PromotionDiscountAmount);
+            writer.WriteDoubleValue("promotion_min_order_amount", PromotionMinOrderAmount);
+            writer.WriteStringValue("promotion_occasion", PromotionOccasion);
+            writer.WriteDoubleValue("promotion_percent_off", PromotionPercentOff);
+            writer.WriteStringValue("promotion_target", PromotionTarget);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetRawProperty>("raw", Raw);
+            writer.WriteStringValue("snippet_header", SnippetHeader);
+            writer.WriteCollectionOfPrimitiveValues<string>("snippet_values", SnippetValues);
+            writer.WriteDateTimeOffsetValue("start_at", StartAt);
+            writer.WriteStringValue("telephone", Telephone);
+            writer.WriteStringValue("text", Text);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsAssetType>("type", Type);
             writer.WriteDateTimeOffsetValue("updated_at", UpdatedAt);
             writer.WriteStringValue("url", Url);

@@ -24,5 +24,41 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         YoutubeAndPartners,
         #pragma warning restore CS1591
+        [EnumMember(Value = "MANUAL_CPC")]
+        #pragma warning disable CS1591
+        ManualCpc,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MANUAL_CPM")]
+        #pragma warning disable CS1591
+        ManualCpm,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MANUAL_CPV")]
+        #pragma warning disable CS1591
+        ManualCpv,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MAXIMIZE_CLICKS")]
+        #pragma warning disable CS1591
+        MaximizeClicks,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MAXIMIZE_CONVERSIONS")]
+        #pragma warning disable CS1591
+        MaximizeConversions,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "MAXIMIZE_CONVERSION_VALUE")]
+        #pragma warning disable CS1591
+        MaximizeConversionValue,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TARGET_CPA")]
+        #pragma warning disable CS1591
+        TargetCpa,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TARGET_ROAS")]
+        #pragma warning disable CS1591
+        TargetRoas,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "TARGET_IMPRESSION_SHARE")]
+        #pragma warning disable CS1591
+        TargetImpressionShare,
+        #pragma warning restore CS1591
     }
 }

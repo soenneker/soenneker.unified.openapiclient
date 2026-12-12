@@ -126,7 +126,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string CustomerMessage { get => _explicitNullValueCustomerMessage; set { _explicitNullValueCustomerMessage = value; AdditionalData?.Remove("customer_message"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("customer_message"); else _explicitNullProperties?.Remove("customer_message"); } }
         private string _explicitNullValueCustomerMessage = default!;
 #endif
-        /// <summary>Exchange rate to the base/home currency at the transaction date</summary>
+        /// <summary>Exchange rate to the base/home currency at the transaction date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)</summary>
         public double? ExchangeRate { get => _explicitNullValueExchangeRate; set { _explicitNullValueExchangeRate = value; AdditionalData?.Remove("exchange_rate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("exchange_rate"); else _explicitNullProperties?.Remove("exchange_rate"); } }
         private double? _explicitNullValueExchangeRate = default!;
         /// <summary>The id property</summary>

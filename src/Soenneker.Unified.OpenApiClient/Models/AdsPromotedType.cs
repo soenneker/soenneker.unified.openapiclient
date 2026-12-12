@@ -67,5 +67,13 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         AdGroupType,
         #pragma warning restore CS1591
+        [EnumMember(Value = "INSTAGRAM_ACCOUNT_ID")]
+        #pragma warning disable CS1591
+        InstagramAccountId,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "POST_ID")]
+        #pragma warning disable CS1591
+        PostId,
+        #pragma warning restore CS1591
     }
 }

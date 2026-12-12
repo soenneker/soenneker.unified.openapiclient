@@ -20,6 +20,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Pixel,
         #pragma warning restore CS1591
+        [EnumMember(Value = "CONVERSION_ACTION")]
+        #pragma warning disable CS1591
+        ConversionAction,
+        #pragma warning restore CS1591
         [EnumMember(Value = "OTHER")]
         #pragma warning disable CS1591
         Other,

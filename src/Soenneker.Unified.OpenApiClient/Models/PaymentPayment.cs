@@ -176,7 +176,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string DeviceId { get => _explicitNullValueDeviceId; set { _explicitNullValueDeviceId = value; AdditionalData?.Remove("device_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("device_id"); else _explicitNullProperties?.Remove("device_id"); } }
         private string _explicitNullValueDeviceId = default!;
 #endif
-        /// <summary>Exchange rate to the base/home currency at the payment date</summary>
+        /// <summary>Exchange rate to the base/home currency at the payment date; base/home-currency units per 1 unit of the record currency (e.g. 0.92 for USD when the base currency is EUR)</summary>
         public double? ExchangeRate { get => _explicitNullValueExchangeRate; set { _explicitNullValueExchangeRate = value; AdditionalData?.Remove("exchange_rate"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("exchange_rate"); else _explicitNullProperties?.Remove("exchange_rate"); } }
         private double? _explicitNullValueExchangeRate = default!;
         /// <summary>processing/processor fee</summary>

@@ -104,6 +104,30 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Kpi,
         #pragma warning restore CS1591
+        [EnumMember(Value = "bid_strategy")]
+        #pragma warning disable CS1591
+        BidStrategy,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "tracking_url_template")]
+        #pragma warning disable CS1591
+        TrackingUrlTemplate,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "final_url_suffix")]
+        #pragma warning disable CS1591
+        FinalUrlSuffix,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "url_custom_parameters")]
+        #pragma warning disable CS1591
+        UrlCustomParameters,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "networks")]
+        #pragma warning disable CS1591
+        Networks,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "optimization_score")]
+        #pragma warning disable CS1591
+        OptimizationScore,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metadata")]
         #pragma warning disable CS1591
         Metadata,

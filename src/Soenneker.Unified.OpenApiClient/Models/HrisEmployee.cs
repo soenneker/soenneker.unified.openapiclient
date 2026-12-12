@@ -65,6 +65,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("is_i9_verified") is { } nullNodeIsI9Verified && nullNodeIsI9Verified.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsI9Verified = null;
             if (parseNode.GetChildNode("job_id") is null) { _explicitNullValueJobId = default!; _explicitNullProperties?.Remove("job_id"); }
             else if (parseNode.GetChildNode("job_id") is { } nullNodeJobId && nullNodeJobId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) JobId = null;
+            if (parseNode.GetChildNode("job_level") is null) { _explicitNullValueJobLevel = default!; _explicitNullProperties?.Remove("job_level"); }
+            else if (parseNode.GetChildNode("job_level") is { } nullNodeJobLevel && nullNodeJobLevel.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) JobLevel = null;
             if (parseNode.GetChildNode("language_locale") is null) { _explicitNullValueLanguageLocale = default!; _explicitNullProperties?.Remove("language_locale"); }
             else if (parseNode.GetChildNode("language_locale") is { } nullNodeLanguageLocale && nullNodeLanguageLocale.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LanguageLocale = null;
             if (parseNode.GetChildNode("last_name") is null) { _explicitNullValueLastName = default!; _explicitNullProperties?.Remove("last_name"); }
@@ -293,6 +295,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string JobId { get => _explicitNullValueJobId; set { _explicitNullValueJobId = value; AdditionalData?.Remove("job_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("job_id"); else _explicitNullProperties?.Remove("job_id"); } }
         private string _explicitNullValueJobId = default!;
+#endif
+        /// <summary>the job level or seniority, as the integration names it (eg. Junior, Senior, L3)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? JobLevel { get => _explicitNullValueJobLevel; set { _explicitNullValueJobLevel = value; AdditionalData?.Remove("job_level"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("job_level"); else _explicitNullProperties?.Remove("job_level"); } }
+        private string? _explicitNullValueJobLevel = default!;
+#nullable restore
+#else
+        public string JobLevel { get => _explicitNullValueJobLevel; set { _explicitNullValueJobLevel = value; AdditionalData?.Remove("job_level"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("job_level"); else _explicitNullProperties?.Remove("job_level"); } }
+        private string _explicitNullValueJobLevel = default!;
 #endif
         /// <summary>The language_locale property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -529,7 +541,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(55)
+            return new Dictionary<string, Action<IParseNode>>(56)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress.CreateFromDiscriminatorValue); } },
                 { "bio", n => { Bio = n.GetStringValue(); } },
@@ -555,6 +567,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "image_url", n => { ImageUrl = n.GetStringValue(); } },
                 { "is_i9_verified", n => { IsI9Verified = n.GetBoolValue(); } },
                 { "job_id", n => { JobId = n.GetStringValue(); } },
+                { "job_level", n => { JobLevel = n.GetStringValue(); } },
                 { "language_locale", n => { LanguageLocale = n.GetStringValue(); } },
                 { "last_name", n => { LastName = n.GetStringValue(); } },
                 { "leave_end_at", n => { LeaveEndAt = n.GetDateTimeOffsetValue(); } },
@@ -619,6 +632,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("image_url", ImageUrl);
             writer.WriteBoolValue("is_i9_verified", IsI9Verified);
             writer.WriteStringValue("job_id", JobId);
+            writer.WriteStringValue("job_level", JobLevel);
             writer.WriteStringValue("language_locale", LanguageLocale);
             writer.WriteStringValue("last_name", LastName);
             writer.WriteDateTimeOffsetValue("leave_end_at", LeaveEndAt);

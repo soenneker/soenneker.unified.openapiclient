@@ -164,5 +164,21 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         ConversionTracking,
         #pragma warning restore CS1591
+        [EnumMember(Value = "beneficiary_name")]
+        #pragma warning disable CS1591
+        BeneficiaryName,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "payer_name")]
+        #pragma warning disable CS1591
+        PayerName,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "destination_type")]
+        #pragma warning disable CS1591
+        DestinationType,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "final_url")]
+        #pragma warning disable CS1591
+        FinalUrl,
+        #pragma warning restore CS1591
     }
 }

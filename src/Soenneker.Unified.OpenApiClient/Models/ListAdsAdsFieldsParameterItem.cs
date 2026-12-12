@@ -96,6 +96,38 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         LogoCreativeId,
         #pragma warning restore CS1591
+        [EnumMember(Value = "headlines")]
+        #pragma warning disable CS1591
+        Headlines,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "descriptions")]
+        #pragma warning disable CS1591
+        Descriptions,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "long_headline")]
+        #pragma warning disable CS1591
+        LongHeadline,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "business_name")]
+        #pragma warning disable CS1591
+        BusinessName,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "asset_ids")]
+        #pragma warning disable CS1591
+        AssetIds,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "approval_status")]
+        #pragma warning disable CS1591
+        ApprovalStatus,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "policy_issues")]
+        #pragma warning disable CS1591
+        PolicyIssues,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ad_strength")]
+        #pragma warning disable CS1591
+        AdStrength,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metadata")]
         #pragma warning disable CS1591
         Metadata,
@@ -103,6 +135,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "effective_status")]
+        #pragma warning disable CS1591
+        EffectiveStatus,
         #pragma warning restore CS1591
     }
 }

@@ -1176,6 +1176,46 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         AdsAssetWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversion_read")]
+        #pragma warning disable CS1591
+        AdsConversionRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversion_write")]
+        #pragma warning disable CS1591
+        AdsConversionWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversionevent_read")]
+        #pragma warning disable CS1591
+        AdsConversioneventRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_conversionevent_write")]
+        #pragma warning disable CS1591
+        AdsConversioneventWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audience_read")]
+        #pragma warning disable CS1591
+        AdsAudienceRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audience_write")]
+        #pragma warning disable CS1591
+        AdsAudienceWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audiencemember_read")]
+        #pragma warning disable CS1591
+        AdsAudiencememberRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_audiencemember_write")]
+        #pragma warning disable CS1591
+        AdsAudiencememberWrite,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_keyword_read")]
+        #pragma warning disable CS1591
+        AdsKeywordRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "ads_keyword_write")]
+        #pragma warning disable CS1591
+        AdsKeywordWrite,
+        #pragma warning restore CS1591
         [EnumMember(Value = "ads_insertionorder_read")]
         #pragma warning disable CS1591
         AdsInsertionorderRead,
