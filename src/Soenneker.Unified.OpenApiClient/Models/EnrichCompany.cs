@@ -42,6 +42,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("industry") is { } nullNodeIndustry && nullNodeIndustry.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Industry = null;
             if (parseNode.GetChildNode("instagram_url") is null) { _explicitNullValueInstagramUrl = default!; _explicitNullProperties?.Remove("instagram_url"); }
             else if (parseNode.GetChildNode("instagram_url") is { } nullNodeInstagramUrl && nullNodeInstagramUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InstagramUrl = null;
+            if (parseNode.GetChildNode("last_funding_amount") is null) { _explicitNullValueLastFundingAmount = default!; _explicitNullProperties?.Remove("last_funding_amount"); }
+            else if (parseNode.GetChildNode("last_funding_amount") is { } nullNodeLastFundingAmount && nullNodeLastFundingAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastFundingAmount = null;
+            if (parseNode.GetChildNode("last_funding_at") is null) { _explicitNullValueLastFundingAt = default!; _explicitNullProperties?.Remove("last_funding_at"); }
+            else if (parseNode.GetChildNode("last_funding_at") is { } nullNodeLastFundingAt && nullNodeLastFundingAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastFundingAt = null;
+            if (parseNode.GetChildNode("last_funding_type") is null) { _explicitNullValueLastFundingType = default!; _explicitNullProperties?.Remove("last_funding_type"); }
+            else if (parseNode.GetChildNode("last_funding_type") is { } nullNodeLastFundingType && nullNodeLastFundingType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LastFundingType = null;
             if (parseNode.GetChildNode("linkedin_url") is null) { _explicitNullValueLinkedinUrl = default!; _explicitNullProperties?.Remove("linkedin_url"); }
             else if (parseNode.GetChildNode("linkedin_url") is { } nullNodeLinkedinUrl && nullNodeLinkedinUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LinkedinUrl = null;
             if (parseNode.GetChildNode("logo_url") is null) { _explicitNullValueLogoUrl = default!; _explicitNullProperties?.Remove("logo_url"); }
@@ -58,8 +64,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("sic_code") is { } nullNodeSicCode && nullNodeSicCode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SicCode = null;
             if (parseNode.GetChildNode("stock") is null) { _explicitNullValueStock = default!; _explicitNullProperties?.Remove("stock"); }
             else if (parseNode.GetChildNode("stock") is { } nullNodeStock && nullNodeStock.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Stock = null;
+            if (parseNode.GetChildNode("tags") is null) { _explicitNullValueTags = default!; _explicitNullProperties?.Remove("tags"); }
+            else if (parseNode.GetChildNode("tags") is { } nullNodeTags && nullNodeTags.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Tags = null;
             if (parseNode.GetChildNode("telephones") is null) { _explicitNullValueTelephones = default!; _explicitNullProperties?.Remove("telephones"); }
             else if (parseNode.GetChildNode("telephones") is { } nullNodeTelephones && nullNodeTelephones.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Telephones = null;
+            if (parseNode.GetChildNode("total_funding_amount") is null) { _explicitNullValueTotalFundingAmount = default!; _explicitNullProperties?.Remove("total_funding_amount"); }
+            else if (parseNode.GetChildNode("total_funding_amount") is { } nullNodeTotalFundingAmount && nullNodeTotalFundingAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TotalFundingAmount = null;
             if (parseNode.GetChildNode("twitter_handle") is null) { _explicitNullValueTwitterHandle = default!; _explicitNullProperties?.Remove("twitter_handle"); }
             else if (parseNode.GetChildNode("twitter_handle") is { } nullNodeTwitterHandle && nullNodeTwitterHandle.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TwitterHandle = null;
             if (parseNode.GetChildNode("twitter_url") is null) { _explicitNullValueTwitterUrl = default!; _explicitNullProperties?.Remove("twitter_url"); }
@@ -182,6 +192,15 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string InstagramUrl { get => _explicitNullValueInstagramUrl; set { _explicitNullValueInstagramUrl = value; AdditionalData?.Remove("instagram_url"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("instagram_url"); else _explicitNullProperties?.Remove("instagram_url"); } }
         private string _explicitNullValueInstagramUrl = default!;
 #endif
+        /// <summary>The amount raised in the company&apos;s latest funding round, in USD</summary>
+        public double? LastFundingAmount { get => _explicitNullValueLastFundingAmount; set { _explicitNullValueLastFundingAmount = value; AdditionalData?.Remove("last_funding_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_funding_amount"); else _explicitNullProperties?.Remove("last_funding_amount"); } }
+        private double? _explicitNullValueLastFundingAmount = default!;
+        /// <summary>When the company&apos;s latest funding round was announced (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
+        public DateTimeOffset? LastFundingAt { get => _explicitNullValueLastFundingAt; set { _explicitNullValueLastFundingAt = value; AdditionalData?.Remove("last_funding_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_funding_at"); else _explicitNullProperties?.Remove("last_funding_at"); } }
+        private DateTimeOffset? _explicitNullValueLastFundingAt = default!;
+        /// <summary>The type of the company&apos;s latest funding round</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.EnrichCompanyLastFundingType? LastFundingType { get => _explicitNullValueLastFundingType; set { _explicitNullValueLastFundingType = value; AdditionalData?.Remove("last_funding_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("last_funding_type"); else _explicitNullProperties?.Remove("last_funding_type"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.EnrichCompanyLastFundingType? _explicitNullValueLastFundingType = default!;
         /// <summary>The LinkedIn URL of the company</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -248,6 +267,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Stock { get => _explicitNullValueStock; set { _explicitNullValueStock = value; AdditionalData?.Remove("stock"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("stock"); else _explicitNullProperties?.Remove("stock"); } }
         private string _explicitNullValueStock = default!;
 #endif
+        /// <summary>Keyword tags or categories that the integration gives the company</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
+        private List<string>? _explicitNullValueTags = default!;
+#nullable restore
+#else
+        public List<string> Tags { get => _explicitNullValueTags; set { _explicitNullValueTags = value; AdditionalData?.Remove("tags"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("tags"); else _explicitNullProperties?.Remove("tags"); } }
+        private List<string> _explicitNullValueTags = default!;
+#endif
         /// <summary>An array of telephones for this company</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -258,6 +287,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public List<global::Soenneker.Unified.OpenApiClient.Models.EnrichTelephone> Telephones { get => _explicitNullValueTelephones; set { _explicitNullValueTelephones = value; AdditionalData?.Remove("telephones"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("telephones"); else _explicitNullProperties?.Remove("telephones"); } }
         private List<global::Soenneker.Unified.OpenApiClient.Models.EnrichTelephone> _explicitNullValueTelephones = default!;
 #endif
+        /// <summary>The total amount the company has raised across all funding rounds, in USD</summary>
+        public double? TotalFundingAmount { get => _explicitNullValueTotalFundingAmount; set { _explicitNullValueTotalFundingAmount = value; AdditionalData?.Remove("total_funding_amount"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("total_funding_amount"); else _explicitNullProperties?.Remove("total_funding_amount"); } }
+        private double? _explicitNullValueTotalFundingAmount = default!;
         /// <summary>The twitter handle of the company</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -327,7 +359,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(27)
+            return new Dictionary<string, Action<IParseNode>>(32)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyEnrichCompanyAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyEnrichCompanyAddress.CreateFromDiscriminatorValue); } },
                 { "alexa_rank", n => { AlexaRank = n.GetDoubleValue(); } },
@@ -341,6 +373,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "industry", n => { Industry = n.GetStringValue(); } },
                 { "instagram_url", n => { InstagramUrl = n.GetStringValue(); } },
+                { "last_funding_amount", n => { LastFundingAmount = n.GetDoubleValue(); } },
+                { "last_funding_at", n => { LastFundingAt = n.GetDateTimeOffsetValue(); } },
+                { "last_funding_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.EnrichCompanyLastFundingType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueLastFundingType = default; _explicitNullProperties?.Remove("last_funding_type"); AdditionalData["last_funding_type"] = unknown; } else { LastFundingType = parsed; AdditionalData.Remove("last_funding_type"); } } },
                 { "linkedin_url", n => { LinkedinUrl = n.GetStringValue(); } },
                 { "logo_url", n => { LogoUrl = n.GetStringValue(); } },
                 { "naics_code", n => { NaicsCode = n.GetDoubleValue(); } },
@@ -349,7 +384,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "revenue", n => { Revenue = n.GetStringValue(); } },
                 { "sic_code", n => { SicCode = n.GetDoubleValue(); } },
                 { "stock", n => { Stock = n.GetStringValue(); } },
+                { "tags", n => { Tags = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "telephones", n => { Telephones = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.EnrichTelephone>(global::Soenneker.Unified.OpenApiClient.Models.EnrichTelephone.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "total_funding_amount", n => { TotalFundingAmount = n.GetDoubleValue(); } },
                 { "twitter_handle", n => { TwitterHandle = n.GetStringValue(); } },
                 { "twitter_url", n => { TwitterUrl = n.GetStringValue(); } },
                 { "updated_at", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
@@ -377,6 +414,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("industry", Industry);
             writer.WriteStringValue("instagram_url", InstagramUrl);
+            writer.WriteDoubleValue("last_funding_amount", LastFundingAmount);
+            writer.WriteDateTimeOffsetValue("last_funding_at", LastFundingAt);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.EnrichCompanyLastFundingType>("last_funding_type", LastFundingType);
             writer.WriteStringValue("linkedin_url", LinkedinUrl);
             writer.WriteStringValue("logo_url", LogoUrl);
             writer.WriteDoubleValue("naics_code", NaicsCode);
@@ -385,7 +425,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("revenue", Revenue);
             writer.WriteDoubleValue("sic_code", SicCode);
             writer.WriteStringValue("stock", Stock);
+            writer.WriteCollectionOfPrimitiveValues<string>("tags", Tags);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.EnrichTelephone>("telephones", Telephones);
+            writer.WriteDoubleValue("total_funding_amount", TotalFundingAmount);
             writer.WriteStringValue("twitter_handle", TwitterHandle);
             writer.WriteStringValue("twitter_url", TwitterUrl);
             writer.WriteDateTimeOffsetValue("updated_at", UpdatedAt);

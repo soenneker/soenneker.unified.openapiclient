@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Unified.OpenApiClient.Enrich.Item.Company.Search;
 using Soenneker.Unified.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -17,6 +18,11 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Company
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class CompanyRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The search property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Enrich.Item.Company.Search.SearchRequestBuilder Search
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Enrich.Item.Company.Search.SearchRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Enrich.Item.Company.CompanyRequestBuilder"/> and sets the default values.
         /// </summary>

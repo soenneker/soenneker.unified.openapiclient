@@ -44,5 +44,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Raw,
         #pragma warning restore CS1591
+        [EnumMember(Value = "is_private")]
+        #pragma warning disable CS1591
+        IsPrivate,
+        #pragma warning restore CS1591
     }
 }

@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Unified.OpenApiClient.Enrich.Item.Person.Search;
 using Soenneker.Unified.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -17,12 +18,17 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Person
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class PersonRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The search property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Enrich.Item.Person.Search.SearchRequestBuilder Search
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Enrich.Item.Person.Search.SearchRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Enrich.Item.Person.PersonRequestBuilder"/> and sets the default values.
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PersonRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/person{?company_name*,email*,linkedin_url*,name*,twitter*}", pathParameters)
+        public PersonRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/person{?company_name*,email*,id*,linkedin_url*,name*,twitter*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +36,7 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Person
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public PersonRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/person{?company_name*,email*,linkedin_url*,name*,twitter*}", rawUrl)
+        public PersonRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/person{?company_name*,email*,id*,linkedin_url*,name*,twitter*}", rawUrl)
         {
         }
         /// <summary>
@@ -104,6 +110,16 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Person
 #else
             [QueryParameter("email")]
             public string Email { get; set; }
+#endif
+            /// <summary>The integration&apos;s id of the person (from a person search)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("id")]
+            public string? Id { get; set; }
+#nullable restore
+#else
+            [QueryParameter("id")]
+            public string Id { get; set; }
 #endif
             /// <summary>The LinkedIn URL of the person to search</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
