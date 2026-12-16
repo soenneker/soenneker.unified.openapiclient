@@ -224,6 +224,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         JobLevel,
         #pragma warning restore CS1591
+        [EnumMember(Value = "skills")]
+        #pragma warning disable CS1591
+        Skills,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "certifications")]
+        #pragma warning disable CS1591
+        Certifications,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,

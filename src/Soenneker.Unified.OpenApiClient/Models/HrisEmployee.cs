@@ -21,6 +21,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("address") is { } nullNodeAddress && nullNodeAddress.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Address = null;
             if (parseNode.GetChildNode("bio") is null) { _explicitNullValueBio = default!; _explicitNullProperties?.Remove("bio"); }
             else if (parseNode.GetChildNode("bio") is { } nullNodeBio && nullNodeBio.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Bio = null;
+            if (parseNode.GetChildNode("certifications") is null) { _explicitNullValueCertifications = default!; _explicitNullProperties?.Remove("certifications"); }
+            else if (parseNode.GetChildNode("certifications") is { } nullNodeCertifications && nullNodeCertifications.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Certifications = null;
             if (parseNode.GetChildNode("company_id") is null) { _explicitNullValueCompanyId = default!; _explicitNullProperties?.Remove("company_id"); }
             else if (parseNode.GetChildNode("company_id") is { } nullNodeCompanyId && nullNodeCompanyId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CompanyId = null;
             if (parseNode.GetChildNode("compensation") is null) { _explicitNullValueCompensation = default!; _explicitNullProperties?.Remove("compensation"); }
@@ -101,6 +103,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("seniority_started_at") is { } nullNodeSeniorityStartedAt && nullNodeSeniorityStartedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SeniorityStartedAt = null;
             if (parseNode.GetChildNode("service_started_at") is null) { _explicitNullValueServiceStartedAt = default!; _explicitNullProperties?.Remove("service_started_at"); }
             else if (parseNode.GetChildNode("service_started_at") is { } nullNodeServiceStartedAt && nullNodeServiceStartedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ServiceStartedAt = null;
+            if (parseNode.GetChildNode("skills") is null) { _explicitNullValueSkills = default!; _explicitNullProperties?.Remove("skills"); }
+            else if (parseNode.GetChildNode("skills") is { } nullNodeSkills && nullNodeSkills.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Skills = null;
             if (parseNode.GetChildNode("ssn_sin") is null) { _explicitNullValueSsnSin = default!; _explicitNullProperties?.Remove("ssn_sin"); }
             else if (parseNode.GetChildNode("ssn_sin") is { } nullNodeSsnSin && nullNodeSsnSin.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SsnSin = null;
             if (parseNode.GetChildNode("storage_quota_allocated") is null) { _explicitNullValueStorageQuotaAllocated = default!; _explicitNullProperties?.Remove("storage_quota_allocated"); }
@@ -152,6 +156,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string Bio { get => _explicitNullValueBio; set { _explicitNullValueBio = value; AdditionalData?.Remove("bio"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("bio"); else _explicitNullProperties?.Remove("bio"); } }
         private string _explicitNullValueBio = default!;
+#endif
+        /// <summary>the certifications and professional licenses this employee holds</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification>? Certifications { get => _explicitNullValueCertifications; set { _explicitNullValueCertifications = value; AdditionalData?.Remove("certifications"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("certifications"); else _explicitNullProperties?.Remove("certifications"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification>? _explicitNullValueCertifications = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification> Certifications { get => _explicitNullValueCertifications; set { _explicitNullValueCertifications = value; AdditionalData?.Remove("certifications"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("certifications"); else _explicitNullProperties?.Remove("certifications"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification> _explicitNullValueCertifications = default!;
 #endif
         /// <summary>(reference to HrisCompany)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -427,6 +441,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>adjusted service date used for benefits eligibility and vesting (YYYY-MM-DD) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? ServiceStartedAt { get => _explicitNullValueServiceStartedAt; set { _explicitNullValueServiceStartedAt = value; AdditionalData?.Remove("service_started_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("service_started_at"); else _explicitNullProperties?.Remove("service_started_at"); } }
         private DateTimeOffset? _explicitNullValueServiceStartedAt = default!;
+        /// <summary>the skills this employee has</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill>? Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill>? _explicitNullValueSkills = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill> Skills { get => _explicitNullValueSkills; set { _explicitNullValueSkills = value; AdditionalData?.Remove("skills"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skills"); else _explicitNullProperties?.Remove("skills"); } }
+        private List<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill> _explicitNullValueSkills = default!;
+#endif
         /// <summary>The ssn_sin property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -541,10 +565,11 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(56)
+            return new Dictionary<string, Action<IParseNode>>(58)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress.CreateFromDiscriminatorValue); } },
                 { "bio", n => { Bio = n.GetStringValue(); } },
+                { "certifications", n => { Certifications = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification>(global::Soenneker.Unified.OpenApiClient.Models.HrisCertification.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "company_id", n => { CompanyId = n.GetStringValue(); } },
                 { "compensation", n => { Compensation = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisCompensation>(global::Soenneker.Unified.OpenApiClient.Models.HrisCompensation.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
@@ -585,6 +610,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "salutation", n => { Salutation = n.GetStringValue(); } },
                 { "seniority_started_at", n => { SeniorityStartedAt = n.GetDateTimeOffsetValue(); } },
                 { "service_started_at", n => { ServiceStartedAt = n.GetDateTimeOffsetValue(); } },
+                { "skills", n => { Skills = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill>(global::Soenneker.Unified.OpenApiClient.Models.HrisSkill.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "ssn_sin", n => { SsnSin = n.GetStringValue(); } },
                 { "storage_quota_allocated", n => { StorageQuotaAllocated = n.GetDoubleValue(); } },
                 { "storage_quota_available", n => { StorageQuotaAvailable = n.GetDoubleValue(); } },
@@ -610,6 +636,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>("address", Address);
             writer.WriteStringValue("bio", Bio);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisCertification>("certifications", Certifications);
             writer.WriteStringValue("company_id", CompanyId);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisCompensation>("compensation", Compensation);
             writer.WriteDateTimeOffsetValue("created_at", CreatedAt);
@@ -650,6 +677,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("salutation", Salutation);
             writer.WriteDateTimeOffsetValue("seniority_started_at", SeniorityStartedAt);
             writer.WriteDateTimeOffsetValue("service_started_at", ServiceStartedAt);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisSkill>("skills", Skills);
             writer.WriteStringValue("ssn_sin", SsnSin);
             writer.WriteDoubleValue("storage_quota_allocated", StorageQuotaAllocated);
             writer.WriteDoubleValue("storage_quota_available", StorageQuotaAvailable);

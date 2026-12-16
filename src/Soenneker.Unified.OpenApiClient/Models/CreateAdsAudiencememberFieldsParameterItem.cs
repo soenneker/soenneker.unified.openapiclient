@@ -32,6 +32,18 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Action,
         #pragma warning restore CS1591
+        [EnumMember(Value = "members")]
+        #pragma warning disable CS1591
+        Members,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "is_hashed")]
+        #pragma warning disable CS1591
+        IsHashed,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "member_count")]
+        #pragma warning disable CS1591
+        MemberCount,
+        #pragma warning restore CS1591
         [EnumMember(Value = "emails")]
         #pragma warning disable CS1591
         Emails,
