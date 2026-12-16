@@ -144,5 +144,13 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Descriptions,
         #pragma warning restore CS1591
+        [EnumMember(Value = "has_end_card")]
+        #pragma warning disable CS1591
+        HasEndCard,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "is_card_order_optimized")]
+        #pragma warning disable CS1591
+        IsCardOrderOptimized,
+        #pragma warning restore CS1591
     }
 }

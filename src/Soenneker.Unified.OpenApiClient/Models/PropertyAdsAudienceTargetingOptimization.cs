@@ -22,6 +22,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("advantage_audience") is { } nullNodeAdvantageAudience && nullNodeAdvantageAudience.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdvantageAudience = null;
             if (parseNode.GetChildNode("advantage_placements") is null) { _explicitNullValueAdvantagePlacements = default!; _explicitNullProperties?.Remove("advantage_placements"); }
             else if (parseNode.GetChildNode("advantage_placements") is { } nullNodeAdvantagePlacements && nullNodeAdvantagePlacements.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AdvantagePlacements = null;
+            if (parseNode.GetChildNode("has_custom_audience_expansion") is null) { _explicitNullValueHasCustomAudienceExpansion = default!; _explicitNullProperties?.Remove("has_custom_audience_expansion"); }
+            else if (parseNode.GetChildNode("has_custom_audience_expansion") is { } nullNodeHasCustomAudienceExpansion && nullNodeHasCustomAudienceExpansion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasCustomAudienceExpansion = null;
+            if (parseNode.GetChildNode("has_lookalike_expansion") is null) { _explicitNullValueHasLookalikeExpansion = default!; _explicitNullProperties?.Remove("has_lookalike_expansion"); }
+            else if (parseNode.GetChildNode("has_lookalike_expansion") is { } nullNodeHasLookalikeExpansion && nullNodeHasLookalikeExpansion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasLookalikeExpansion = null;
             if (parseNode.GetChildNode("mode") is null) { _explicitNullValueMode = default!; _explicitNullProperties?.Remove("mode"); }
             else if (parseNode.GetChildNode("mode") is { } nullNodeMode && nullNodeMode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mode = null;
             if (parseNode.GetChildNode("targeting_optimization_expansion_all") is null) { _explicitNullValueTargetingOptimizationExpansionAll = default!; _explicitNullProperties?.Remove("targeting_optimization_expansion_all"); }
@@ -36,6 +40,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The advantage_placements property</summary>
         public bool? AdvantagePlacements { get => _explicitNullValueAdvantagePlacements; set { _explicitNullValueAdvantagePlacements = value; AdditionalData?.Remove("advantage_placements"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("advantage_placements"); else _explicitNullProperties?.Remove("advantage_placements"); } }
         private bool? _explicitNullValueAdvantagePlacements = default!;
+        /// <summary>Platform may deliver beyond the custom audiences (Meta targeting_relaxation_types.custom_audience)</summary>
+        public bool? HasCustomAudienceExpansion { get => _explicitNullValueHasCustomAudienceExpansion; set { _explicitNullValueHasCustomAudienceExpansion = value; AdditionalData?.Remove("has_custom_audience_expansion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_custom_audience_expansion"); else _explicitNullProperties?.Remove("has_custom_audience_expansion"); } }
+        private bool? _explicitNullValueHasCustomAudienceExpansion = default!;
+        /// <summary>Platform may deliver beyond the lookalike audiences (Meta targeting_relaxation_types.lookalike)</summary>
+        public bool? HasLookalikeExpansion { get => _explicitNullValueHasLookalikeExpansion; set { _explicitNullValueHasLookalikeExpansion = value; AdditionalData?.Remove("has_lookalike_expansion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_lookalike_expansion"); else _explicitNullProperties?.Remove("has_lookalike_expansion"); } }
+        private bool? _explicitNullValueHasLookalikeExpansion = default!;
         /// <summary>Google: bid_only falsetrue</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsAudienceTargetingOptimizationMode? Mode { get => _explicitNullValueMode; set { _explicitNullValueMode = value; AdditionalData?.Remove("mode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mode"); else _explicitNullProperties?.Remove("mode"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsAudienceTargetingOptimizationMode? _explicitNullValueMode = default!;
@@ -65,10 +75,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "advantage_audience", n => { AdvantageAudience = n.GetBoolValue(); } },
                 { "advantage_placements", n => { AdvantagePlacements = n.GetBoolValue(); } },
+                { "has_custom_audience_expansion", n => { HasCustomAudienceExpansion = n.GetBoolValue(); } },
+                { "has_lookalike_expansion", n => { HasLookalikeExpansion = n.GetBoolValue(); } },
                 { "mode", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsAudienceTargetingOptimizationMode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueMode = default; _explicitNullProperties?.Remove("mode"); AdditionalData["mode"] = unknown; } else { Mode = parsed; AdditionalData.Remove("mode"); } } },
                 { "targeting_optimization_expansion_all", n => { TargetingOptimizationExpansionAll = n.GetBoolValue(); } },
             };
@@ -82,6 +94,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteBoolValue("advantage_audience", AdvantageAudience);
             writer.WriteBoolValue("advantage_placements", AdvantagePlacements);
+            writer.WriteBoolValue("has_custom_audience_expansion", HasCustomAudienceExpansion);
+            writer.WriteBoolValue("has_lookalike_expansion", HasLookalikeExpansion);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyAdsAudienceTargetingOptimizationMode>("mode", Mode);
             writer.WriteBoolValue("targeting_optimization_expansion_all", TargetingOptimizationExpansionAll);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

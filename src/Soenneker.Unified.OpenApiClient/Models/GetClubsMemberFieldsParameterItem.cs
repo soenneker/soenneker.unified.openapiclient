@@ -56,5 +56,25 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Raw,
         #pragma warning restore CS1591
+        [EnumMember(Value = "emails")]
+        #pragma warning disable CS1591
+        Emails,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "telephones")]
+        #pragma warning disable CS1591
+        Telephones,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "address")]
+        #pragma warning disable CS1591
+        Address,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "date_of_birth")]
+        #pragma warning disable CS1591
+        DateOfBirth,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "gender")]
+        #pragma warning disable CS1591
+        Gender,
+        #pragma warning restore CS1591
     }
 }

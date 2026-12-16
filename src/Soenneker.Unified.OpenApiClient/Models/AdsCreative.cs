@@ -43,6 +43,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("external_placement_reference") is { } nullNodeExternalPlacementReference && nullNodeExternalPlacementReference.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ExternalPlacementReference = null;
             if (parseNode.GetChildNode("group_id") is null) { _explicitNullValueGroupId = default!; _explicitNullProperties?.Remove("group_id"); }
             else if (parseNode.GetChildNode("group_id") is { } nullNodeGroupId && nullNodeGroupId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GroupId = null;
+            if (parseNode.GetChildNode("has_end_card") is null) { _explicitNullValueHasEndCard = default!; _explicitNullProperties?.Remove("has_end_card"); }
+            else if (parseNode.GetChildNode("has_end_card") is { } nullNodeHasEndCard && nullNodeHasEndCard.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasEndCard = null;
             if (parseNode.GetChildNode("headlines") is null) { _explicitNullValueHeadlines = default!; _explicitNullProperties?.Remove("headlines"); }
             else if (parseNode.GetChildNode("headlines") is { } nullNodeHeadlines && nullNodeHeadlines.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Headlines = null;
             if (parseNode.GetChildNode("height") is null) { _explicitNullValueHeight = default!; _explicitNullProperties?.Remove("height"); }
@@ -51,6 +53,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("hosting_source") is { } nullNodeHostingSource && nullNodeHostingSource.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HostingSource = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("is_card_order_optimized") is null) { _explicitNullValueIsCardOrderOptimized = default!; _explicitNullProperties?.Remove("is_card_order_optimized"); }
+            else if (parseNode.GetChildNode("is_card_order_optimized") is { } nullNodeIsCardOrderOptimized && nullNodeIsCardOrderOptimized.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsCardOrderOptimized = null;
             if (parseNode.GetChildNode("item_id") is null) { _explicitNullValueItemId = default!; _explicitNullProperties?.Remove("item_id"); }
             else if (parseNode.GetChildNode("item_id") is { } nullNodeItemId && nullNodeItemId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ItemId = null;
             if (parseNode.GetChildNode("labels") is null) { _explicitNullValueLabels = default!; _explicitNullProperties?.Remove("labels"); }
@@ -205,6 +209,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string GroupId { get => _explicitNullValueGroupId; set { _explicitNullValueGroupId = value; AdditionalData?.Remove("group_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("group_id"); else _explicitNullProperties?.Remove("group_id"); } }
         private string _explicitNullValueGroupId = default!;
 #endif
+        /// <summary>Carousel: the platform adds a closing card after the last one (Meta multi_share_end_card)</summary>
+        public bool? HasEndCard { get => _explicitNullValueHasEndCard; set { _explicitNullValueHasEndCard = value; AdditionalData?.Remove("has_end_card"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_end_card"); else _explicitNullProperties?.Remove("has_end_card"); } }
+        private bool? _explicitNullValueHasEndCard = default!;
         /// <summary>Text options the platform rotates (Meta asset_feed_spec titles); same shape as AdsAd headlines</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -231,6 +238,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
+        /// <summary>Carousel: the platform picks and orders the cards by performance instead of the order given (Meta multi_share_optimized)</summary>
+        public bool? IsCardOrderOptimized { get => _explicitNullValueIsCardOrderOptimized; set { _explicitNullValueIsCardOrderOptimized = value; AdditionalData?.Remove("is_card_order_optimized"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_card_order_optimized"); else _explicitNullProperties?.Remove("is_card_order_optimized"); } }
+        private bool? _explicitNullValueIsCardOrderOptimized = default!;
         /// <summary>references Commerce Item ID (reference to CommerceItem)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -403,7 +413,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(34)
+            return new Dictionary<string, Action<IParseNode>>(36)
             {
                 { "asset_urls", n => { AssetUrls = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "body", n => { Body = n.GetStringValue(); } },
@@ -418,10 +428,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "external_creative_reference", n => { ExternalCreativeReference = n.GetStringValue(); } },
                 { "external_placement_reference", n => { ExternalPlacementReference = n.GetStringValue(); } },
                 { "group_id", n => { GroupId = n.GetStringValue(); } },
+                { "has_end_card", n => { HasEndCard = n.GetBoolValue(); } },
                 { "headlines", n => { Headlines = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsAdText>(global::Soenneker.Unified.OpenApiClient.Models.AdsAdText.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "height", n => { Height = n.GetDoubleValue(); } },
                 { "hosting_source", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsCreativeHostingSource>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueHostingSource = default; _explicitNullProperties?.Remove("hosting_source"); AdditionalData["hosting_source"] = unknown; } else { HostingSource = parsed; AdditionalData.Remove("hosting_source"); } } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "is_card_order_optimized", n => { IsCardOrderOptimized = n.GetBoolValue(); } },
                 { "item_id", n => { ItemId = n.GetStringValue(); } },
                 { "labels", n => { Labels = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "link_url", n => { LinkUrl = n.GetStringValue(); } },
@@ -461,10 +473,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("external_creative_reference", ExternalCreativeReference);
             writer.WriteStringValue("external_placement_reference", ExternalPlacementReference);
             writer.WriteStringValue("group_id", GroupId);
+            writer.WriteBoolValue("has_end_card", HasEndCard);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AdsAdText>("headlines", Headlines);
             writer.WriteDoubleValue("height", Height);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.AdsCreativeHostingSource>("hosting_source", HostingSource);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("is_card_order_optimized", IsCardOrderOptimized);
             writer.WriteStringValue("item_id", ItemId);
             writer.WriteCollectionOfPrimitiveValues<string>("labels", Labels);
             writer.WriteStringValue("link_url", LinkUrl);

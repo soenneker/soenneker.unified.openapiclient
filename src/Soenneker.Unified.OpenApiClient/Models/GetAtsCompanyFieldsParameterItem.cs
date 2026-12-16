@@ -52,6 +52,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Fees,
         #pragma warning restore CS1591
+        [EnumMember(Value = "logo_url")]
+        #pragma warning disable CS1591
+        LogoUrl,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,

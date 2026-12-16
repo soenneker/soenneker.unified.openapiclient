@@ -232,6 +232,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Certifications,
         #pragma warning restore CS1591
+        [EnumMember(Value = "ethnicity")]
+        #pragma warning disable CS1591
+        Ethnicity,
+        #pragma warning restore CS1591
         [EnumMember(Value = "raw")]
         #pragma warning disable CS1591
         Raw,

@@ -84,6 +84,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Priority,
         #pragma warning restore CS1591
+        [EnumMember(Value = "holder_name")]
+        #pragma warning disable CS1591
+        HolderName,
+        #pragma warning restore CS1591
         [EnumMember(Value = "metadata")]
         #pragma warning disable CS1591
         Metadata,

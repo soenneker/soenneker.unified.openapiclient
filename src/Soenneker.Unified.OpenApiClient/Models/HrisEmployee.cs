@@ -45,6 +45,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("employment_status_reason") is { } nullNodeEmploymentStatusReason && nullNodeEmploymentStatusReason.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmploymentStatusReason = null;
             if (parseNode.GetChildNode("employment_type") is null) { _explicitNullValueEmploymentType = default!; _explicitNullProperties?.Remove("employment_type"); }
             else if (parseNode.GetChildNode("employment_type") is { } nullNodeEmploymentType && nullNodeEmploymentType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmploymentType = null;
+            if (parseNode.GetChildNode("ethnicity") is null) { _explicitNullValueEthnicity = default!; _explicitNullProperties?.Remove("ethnicity"); }
+            else if (parseNode.GetChildNode("ethnicity") is { } nullNodeEthnicity && nullNodeEthnicity.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Ethnicity = null;
             if (parseNode.GetChildNode("first_name") is null) { _explicitNullValueFirstName = default!; _explicitNullProperties?.Remove("first_name"); }
             else if (parseNode.GetChildNode("first_name") is { } nullNodeFirstName && nullNodeFirstName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FirstName = null;
             if (parseNode.GetChildNode("flsa_status") is null) { _explicitNullValueFlsaStatus = default!; _explicitNullProperties?.Remove("flsa_status"); }
@@ -242,6 +244,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The employment_type property</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentType? EmploymentType { get => _explicitNullValueEmploymentType; set { _explicitNullValueEmploymentType = value; AdditionalData?.Remove("employment_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("employment_type"); else _explicitNullProperties?.Remove("employment_type"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentType? _explicitNullValueEmploymentType = default!;
+        /// <summary>the employee&apos;s race or ethnicity, as the integration names it (eg. a US EEO-1 category or a South African population group)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Ethnicity { get => _explicitNullValueEthnicity; set { _explicitNullValueEthnicity = value; AdditionalData?.Remove("ethnicity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ethnicity"); else _explicitNullProperties?.Remove("ethnicity"); } }
+        private string? _explicitNullValueEthnicity = default!;
+#nullable restore
+#else
+        public string Ethnicity { get => _explicitNullValueEthnicity; set { _explicitNullValueEthnicity = value; AdditionalData?.Remove("ethnicity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ethnicity"); else _explicitNullProperties?.Remove("ethnicity"); } }
+        private string _explicitNullValueEthnicity = default!;
+#endif
         /// <summary>The employee&apos;s first (given) name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -565,7 +577,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(58)
+            return new Dictionary<string, Action<IParseNode>>(59)
             {
                 { "address", n => { Address = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress>(global::Soenneker.Unified.OpenApiClient.Models.PropertyHrisEmployeeAddress.CreateFromDiscriminatorValue); } },
                 { "bio", n => { Bio = n.GetStringValue(); } },
@@ -581,6 +593,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "employment_status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEmploymentStatus = default; _explicitNullProperties?.Remove("employment_status"); AdditionalData["employment_status"] = unknown; } else { EmploymentStatus = parsed; AdditionalData.Remove("employment_status"); } } },
                 { "employment_status_reason", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentStatusReason>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEmploymentStatusReason = default; _explicitNullProperties?.Remove("employment_status_reason"); AdditionalData["employment_status_reason"] = unknown; } else { EmploymentStatusReason = parsed; AdditionalData.Remove("employment_status_reason"); } } },
                 { "employment_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueEmploymentType = default; _explicitNullProperties?.Remove("employment_type"); AdditionalData["employment_type"] = unknown; } else { EmploymentType = parsed; AdditionalData.Remove("employment_type"); } } },
+                { "ethnicity", n => { Ethnicity = n.GetStringValue(); } },
                 { "first_name", n => { FirstName = n.GetStringValue(); } },
                 { "flsa_status", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeFlsaStatus>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueFlsaStatus = default; _explicitNullProperties?.Remove("flsa_status"); AdditionalData["flsa_status"] = unknown; } else { FlsaStatus = parsed; AdditionalData.Remove("flsa_status"); } } },
                 { "gender", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeGender>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueGender = default; _explicitNullProperties?.Remove("gender"); AdditionalData["gender"] = unknown; } else { Gender = parsed; AdditionalData.Remove("gender"); } } },
@@ -648,6 +661,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentStatus>("employment_status", EmploymentStatus);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentStatusReason>("employment_status_reason", EmploymentStatusReason);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeEmploymentType>("employment_type", EmploymentType);
+            writer.WriteStringValue("ethnicity", Ethnicity);
             writer.WriteStringValue("first_name", FirstName);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeFlsaStatus>("flsa_status", FlsaStatus);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisEmployeeGender>("gender", Gender);
