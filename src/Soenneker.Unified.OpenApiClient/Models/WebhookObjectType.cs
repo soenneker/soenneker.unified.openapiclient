@@ -431,6 +431,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         EnrichCompany,
         #pragma warning restore CS1591
+        [EnumMember(Value = "enrich_location")]
+        #pragma warning disable CS1591
+        EnrichLocation,
+        #pragma warning restore CS1591
         [EnumMember(Value = "storage_file")]
         #pragma warning disable CS1591
         StorageFile,
@@ -442,6 +446,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         [EnumMember(Value = "genai_prompt")]
         #pragma warning disable CS1591
         GenaiPrompt,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "genai_decision")]
+        #pragma warning disable CS1591
+        GenaiDecision,
         #pragma warning restore CS1591
         [EnumMember(Value = "genai_embedding")]
         #pragma warning disable CS1591

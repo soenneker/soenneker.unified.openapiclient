@@ -194,7 +194,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string IntegrationType { get => _explicitNullValueIntegrationType; set { _explicitNullValueIntegrationType = value; AdditionalData?.Remove("integration_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("integration_type"); else _explicitNullProperties?.Remove("integration_type"); } }
         private string _explicitNullValueIntegrationType = default!;
 #endif
-        /// <summary>Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 1 on paid plans, 60 on free. Ignored for native webhooks.</summary>
+        /// <summary>Virtual webhooks only. How often (in minutes) Unified.to checks for new or updated records. Minimum 60 on the free/trial plan and 1 on paid plans; a lower value is raised to the minimum, and the returned interval is the one actually used. Ignored for native webhooks.</summary>
         public double? Interval { get => _explicitNullValueInterval; set { _explicitNullValueInterval = value; AdditionalData?.Remove("interval"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("interval"); else _explicitNullProperties?.Remove("interval"); } }
         private double? _explicitNullValueInterval = default!;
         /// <summary>The is_beta property</summary>

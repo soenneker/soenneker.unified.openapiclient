@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "BE062A6A80E53B40772784740790DF42E0C5788E3E23318483CC1FE8982DF51C6755D60C1044CFFA39B4DB4620C2EDBD26986AC582DD5EAF0168661FE72DA935",
+  "descriptionHash": "434E562F6479D5FFED5D5ABDDF134D7F00764FC90F1DB82756008B525D20C55C7CF4B8AEC9187904EAA5BC4549CA7ADA20358AF36ACE13F56AD521C921FEF1C6",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "UnifiedOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Unified.OpenApiClient",

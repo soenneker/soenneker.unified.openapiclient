@@ -489,6 +489,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("dms_vehicle_write") is { } nullNodeDmsVehicleWrite && nullNodeDmsVehicleWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DmsVehicleWrite = null;
             if (parseNode.GetChildNode("enrich_company_read") is null) { _explicitNullValueEnrichCompanyRead = default!; _explicitNullProperties?.Remove("enrich_company_read"); }
             else if (parseNode.GetChildNode("enrich_company_read") is { } nullNodeEnrichCompanyRead && nullNodeEnrichCompanyRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnrichCompanyRead = null;
+            if (parseNode.GetChildNode("enrich_location_read") is null) { _explicitNullValueEnrichLocationRead = default!; _explicitNullProperties?.Remove("enrich_location_read"); }
+            else if (parseNode.GetChildNode("enrich_location_read") is { } nullNodeEnrichLocationRead && nullNodeEnrichLocationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnrichLocationRead = null;
             if (parseNode.GetChildNode("enrich_person_read") is null) { _explicitNullValueEnrichPersonRead = default!; _explicitNullProperties?.Remove("enrich_person_read"); }
             else if (parseNode.GetChildNode("enrich_person_read") is { } nullNodeEnrichPersonRead && nullNodeEnrichPersonRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnrichPersonRead = null;
             if (parseNode.GetChildNode("forms_form_read") is null) { _explicitNullValueFormsFormRead = default!; _explicitNullProperties?.Remove("forms_form_read"); }
@@ -503,6 +505,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("genai_agent_read") is { } nullNodeGenaiAgentRead && nullNodeGenaiAgentRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiAgentRead = null;
             if (parseNode.GetChildNode("genai_agent_write") is null) { _explicitNullValueGenaiAgentWrite = default!; _explicitNullProperties?.Remove("genai_agent_write"); }
             else if (parseNode.GetChildNode("genai_agent_write") is { } nullNodeGenaiAgentWrite && nullNodeGenaiAgentWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiAgentWrite = null;
+            if (parseNode.GetChildNode("genai_decision_read") is null) { _explicitNullValueGenaiDecisionRead = default!; _explicitNullProperties?.Remove("genai_decision_read"); }
+            else if (parseNode.GetChildNode("genai_decision_read") is { } nullNodeGenaiDecisionRead && nullNodeGenaiDecisionRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiDecisionRead = null;
+            if (parseNode.GetChildNode("genai_decision_write") is null) { _explicitNullValueGenaiDecisionWrite = default!; _explicitNullProperties?.Remove("genai_decision_write"); }
+            else if (parseNode.GetChildNode("genai_decision_write") is { } nullNodeGenaiDecisionWrite && nullNodeGenaiDecisionWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiDecisionWrite = null;
             if (parseNode.GetChildNode("genai_embedding_read") is null) { _explicitNullValueGenaiEmbeddingRead = default!; _explicitNullProperties?.Remove("genai_embedding_read"); }
             else if (parseNode.GetChildNode("genai_embedding_read") is { } nullNodeGenaiEmbeddingRead && nullNodeGenaiEmbeddingRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiEmbeddingRead = null;
             if (parseNode.GetChildNode("genai_embedding_write") is null) { _explicitNullValueGenaiEmbeddingWrite = default!; _explicitNullProperties?.Remove("genai_embedding_write"); }
@@ -3413,6 +3419,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string EnrichCompanyRead { get => _explicitNullValueEnrichCompanyRead; set { _explicitNullValueEnrichCompanyRead = value; AdditionalData?.Remove("enrich_company_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enrich_company_read"); else _explicitNullProperties?.Remove("enrich_company_read"); } }
         private string _explicitNullValueEnrichCompanyRead = default!;
 #endif
+        /// <summary>The enrich_location_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? EnrichLocationRead { get => _explicitNullValueEnrichLocationRead; set { _explicitNullValueEnrichLocationRead = value; AdditionalData?.Remove("enrich_location_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enrich_location_read"); else _explicitNullProperties?.Remove("enrich_location_read"); } }
+        private string? _explicitNullValueEnrichLocationRead = default!;
+#nullable restore
+#else
+        public string EnrichLocationRead { get => _explicitNullValueEnrichLocationRead; set { _explicitNullValueEnrichLocationRead = value; AdditionalData?.Remove("enrich_location_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enrich_location_read"); else _explicitNullProperties?.Remove("enrich_location_read"); } }
+        private string _explicitNullValueEnrichLocationRead = default!;
+#endif
         /// <summary>The enrich_person_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -3482,6 +3498,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string GenaiAgentWrite { get => _explicitNullValueGenaiAgentWrite; set { _explicitNullValueGenaiAgentWrite = value; AdditionalData?.Remove("genai_agent_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_agent_write"); else _explicitNullProperties?.Remove("genai_agent_write"); } }
         private string _explicitNullValueGenaiAgentWrite = default!;
+#endif
+        /// <summary>The genai_decision_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? GenaiDecisionRead { get => _explicitNullValueGenaiDecisionRead; set { _explicitNullValueGenaiDecisionRead = value; AdditionalData?.Remove("genai_decision_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_decision_read"); else _explicitNullProperties?.Remove("genai_decision_read"); } }
+        private string? _explicitNullValueGenaiDecisionRead = default!;
+#nullable restore
+#else
+        public string GenaiDecisionRead { get => _explicitNullValueGenaiDecisionRead; set { _explicitNullValueGenaiDecisionRead = value; AdditionalData?.Remove("genai_decision_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_decision_read"); else _explicitNullProperties?.Remove("genai_decision_read"); } }
+        private string _explicitNullValueGenaiDecisionRead = default!;
+#endif
+        /// <summary>The genai_decision_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? GenaiDecisionWrite { get => _explicitNullValueGenaiDecisionWrite; set { _explicitNullValueGenaiDecisionWrite = value; AdditionalData?.Remove("genai_decision_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_decision_write"); else _explicitNullProperties?.Remove("genai_decision_write"); } }
+        private string? _explicitNullValueGenaiDecisionWrite = default!;
+#nullable restore
+#else
+        public string GenaiDecisionWrite { get => _explicitNullValueGenaiDecisionWrite; set { _explicitNullValueGenaiDecisionWrite = value; AdditionalData?.Remove("genai_decision_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_decision_write"); else _explicitNullProperties?.Remove("genai_decision_write"); } }
+        private string _explicitNullValueGenaiDecisionWrite = default!;
 #endif
         /// <summary>The genai_embedding_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -6236,7 +6272,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(516)
+            return new Dictionary<string, Action<IParseNode>>(519)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6474,6 +6510,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "dms_vehiclesale_read", n => { DmsVehiclesaleRead = n.GetStringValue(); } },
                 { "dms_vehiclesale_write", n => { DmsVehiclesaleWrite = n.GetStringValue(); } },
                 { "enrich_company_read", n => { EnrichCompanyRead = n.GetStringValue(); } },
+                { "enrich_location_read", n => { EnrichLocationRead = n.GetStringValue(); } },
                 { "enrich_person_read", n => { EnrichPersonRead = n.GetStringValue(); } },
                 { "forms_form_read", n => { FormsFormRead = n.GetStringValue(); } },
                 { "forms_form_write", n => { FormsFormWrite = n.GetStringValue(); } },
@@ -6481,6 +6518,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "forms_submission_write", n => { FormsSubmissionWrite = n.GetStringValue(); } },
                 { "genai_agent_read", n => { GenaiAgentRead = n.GetStringValue(); } },
                 { "genai_agent_write", n => { GenaiAgentWrite = n.GetStringValue(); } },
+                { "genai_decision_read", n => { GenaiDecisionRead = n.GetStringValue(); } },
+                { "genai_decision_write", n => { GenaiDecisionWrite = n.GetStringValue(); } },
                 { "genai_embedding_read", n => { GenaiEmbeddingRead = n.GetStringValue(); } },
                 { "genai_embedding_write", n => { GenaiEmbeddingWrite = n.GetStringValue(); } },
                 { "genai_memory_read", n => { GenaiMemoryRead = n.GetStringValue(); } },
@@ -6999,6 +7038,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("dms_vehiclesale_write", DmsVehiclesaleWrite);
             writer.WriteStringValue("dms_vehicle_write", DmsVehicleWrite);
             writer.WriteStringValue("enrich_company_read", EnrichCompanyRead);
+            writer.WriteStringValue("enrich_location_read", EnrichLocationRead);
             writer.WriteStringValue("enrich_person_read", EnrichPersonRead);
             writer.WriteStringValue("forms_form_read", FormsFormRead);
             writer.WriteStringValue("forms_form_write", FormsFormWrite);
@@ -7006,6 +7046,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("forms_submission_write", FormsSubmissionWrite);
             writer.WriteStringValue("genai_agent_read", GenaiAgentRead);
             writer.WriteStringValue("genai_agent_write", GenaiAgentWrite);
+            writer.WriteStringValue("genai_decision_read", GenaiDecisionRead);
+            writer.WriteStringValue("genai_decision_write", GenaiDecisionWrite);
             writer.WriteStringValue("genai_embedding_read", GenaiEmbeddingRead);
             writer.WriteStringValue("genai_embedding_write", GenaiEmbeddingWrite);
             writer.WriteStringValue("genai_memory_read", GenaiMemoryRead);

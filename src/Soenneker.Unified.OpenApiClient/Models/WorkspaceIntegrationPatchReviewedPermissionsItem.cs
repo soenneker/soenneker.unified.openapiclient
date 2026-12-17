@@ -808,6 +808,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         GenaiPromptWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "genai_decision_read")]
+        #pragma warning disable CS1591
+        GenaiDecisionRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "genai_decision_write")]
+        #pragma warning disable CS1591
+        GenaiDecisionWrite,
+        #pragma warning restore CS1591
         [EnumMember(Value = "genai_embedding_read")]
         #pragma warning disable CS1591
         GenaiEmbeddingRead,
@@ -1123,6 +1131,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         [EnumMember(Value = "enrich_company_read")]
         #pragma warning disable CS1591
         EnrichCompanyRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "enrich_location_read")]
+        #pragma warning disable CS1591
+        EnrichLocationRead,
         #pragma warning restore CS1591
         [EnumMember(Value = "ads_ad_read")]
         #pragma warning disable CS1591

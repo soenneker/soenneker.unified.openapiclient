@@ -17,8 +17,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
-            if (parseNode.GetChildNode("answers") is null) { _explicitNullValueAnswers = default!; _explicitNullProperties?.Remove("answers"); }
-            else if (parseNode.GetChildNode("answers") is { } nullNodeAnswers && nullNodeAnswers.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Answers = null;
             if (parseNode.GetChildNode("has_thread") is null) { _explicitNullValueHasThread = default!; _explicitNullProperties?.Remove("has_thread"); }
             else if (parseNode.GetChildNode("has_thread") is { } nullNodeHasThread && nullNodeHasThread.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) HasThread = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
@@ -37,8 +35,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("model_id") is { } nullNodeModelId && nullNodeModelId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ModelId = null;
             if (parseNode.GetChildNode("parent_id") is null) { _explicitNullValueParentId = default!; _explicitNullProperties?.Remove("parent_id"); }
             else if (parseNode.GetChildNode("parent_id") is { } nullNodeParentId && nullNodeParentId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ParentId = null;
-            if (parseNode.GetChildNode("questions") is null) { _explicitNullValueQuestions = default!; _explicitNullProperties?.Remove("questions"); }
-            else if (parseNode.GetChildNode("questions") is { } nullNodeQuestions && nullNodeQuestions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Questions = null;
             if (parseNode.GetChildNode("raw") is null) { _explicitNullValueRaw = default!; _explicitNullProperties?.Remove("raw"); }
             else if (parseNode.GetChildNode("raw") is { } nullNodeRaw && nullNodeRaw.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Raw = null;
             if (parseNode.GetChildNode("responses") is null) { _explicitNullValueResponses = default!; _explicitNullProperties?.Remove("responses"); }
@@ -53,16 +49,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>One answer per question, matched by id.</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer>? Answers { get => _explicitNullValueAnswers; set { _explicitNullValueAnswers = value; AdditionalData?.Remove("answers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("answers"); else _explicitNullProperties?.Remove("answers"); } }
-        private List<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer>? _explicitNullValueAnswers = default!;
-#nullable restore
-#else
-        public List<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer> Answers { get => _explicitNullValueAnswers; set { _explicitNullValueAnswers = value; AdditionalData?.Remove("answers"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("answers"); else _explicitNullProperties?.Remove("answers"); } }
-        private List<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer> _explicitNullValueAnswers = default!;
-#endif
         /// <summary>Ask the LLM API to keep this conversation so that a later prompt can continue it with parent_id (eg. Anthropic message threads, which are kept for about 5 minutes).</summary>
         public bool? HasThread { get => _explicitNullValueHasThread; set { _explicitNullValueHasThread = value; AdditionalData?.Remove("has_thread"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_thread"); else _explicitNullProperties?.Remove("has_thread"); } }
         private bool? _explicitNullValueHasThread = default!;
@@ -139,16 +125,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string ParentId { get => _explicitNullValueParentId; set { _explicitNullValueParentId = value; AdditionalData?.Remove("parent_id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("parent_id"); else _explicitNullProperties?.Remove("parent_id"); } }
         private string _explicitNullValueParentId = default!;
 #endif
-        /// <summary>Typed questions to evaluate against the messages (for decision models such as TypeSafe Jev).</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public List<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion>? Questions { get => _explicitNullValueQuestions; set { _explicitNullValueQuestions = value; AdditionalData?.Remove("questions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("questions"); else _explicitNullProperties?.Remove("questions"); } }
-        private List<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion>? _explicitNullValueQuestions = default!;
-#nullable restore
-#else
-        public List<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion> Questions { get => _explicitNullValueQuestions; set { _explicitNullValueQuestions = value; AdditionalData?.Remove("questions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("questions"); else _explicitNullProperties?.Remove("questions"); } }
-        private List<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion> _explicitNullValueQuestions = default!;
-#endif
         /// <summary>The raw property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -208,9 +184,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(16)
+            return new Dictionary<string, Action<IParseNode>>(14)
             {
-                { "answers", n => { Answers = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer>(global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "has_thread", n => { HasThread = n.GetBoolValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "max_tokens", n => { MaxTokens = n.GetDoubleValue(); } },
@@ -220,7 +195,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "messages", n => { Messages = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiContent>(global::Soenneker.Unified.OpenApiClient.Models.GenaiContent.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "model_id", n => { ModelId = n.GetStringValue(); } },
                 { "parent_id", n => { ParentId = n.GetStringValue(); } },
-                { "questions", n => { Questions = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion>(global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.GenaiPromptRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.GenaiPromptRawProperty.CreateFromDiscriminatorValue); } },
                 { "responses", n => { Responses = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "skill_ids", n => { SkillIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -235,7 +209,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiAnswer>("answers", Answers);
             writer.WriteBoolValue("has_thread", HasThread);
             writer.WriteStringValue("id", Id);
             writer.WriteDoubleValue("max_tokens", MaxTokens);
@@ -245,7 +218,6 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiContent>("messages", Messages);
             writer.WriteStringValue("model_id", ModelId);
             writer.WriteStringValue("parent_id", ParentId);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.GenaiQuestion>("questions", Questions);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.GenaiPromptRawProperty>("raw", Raw);
             writer.WriteCollectionOfPrimitiveValues<string>("responses", Responses);
             writer.WriteCollectionOfPrimitiveValues<string>("skill_ids", SkillIds);

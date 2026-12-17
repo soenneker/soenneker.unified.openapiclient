@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Enrich.Item.Company;
+using Soenneker.Unified.OpenApiClient.Enrich.Item.Location;
 using Soenneker.Unified.OpenApiClient.Enrich.Item.Person;
 using System.Collections.Generic;
 using System.IO;
@@ -20,6 +21,11 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item
         public global::Soenneker.Unified.OpenApiClient.Enrich.Item.Company.CompanyRequestBuilder Company
         {
             get => new global::Soenneker.Unified.OpenApiClient.Enrich.Item.Company.CompanyRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The location property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Enrich.Item.Location.LocationRequestBuilder Location
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Enrich.Item.Location.LocationRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The person property</summary>
         public global::Soenneker.Unified.OpenApiClient.Enrich.Item.Person.PersonRequestBuilder Person

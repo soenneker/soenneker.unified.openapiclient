@@ -49,7 +49,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
-        /// <summary>Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a prompt with answers instead of generating text responses.</summary>
+        /// <summary>Whether the model is a decision model (such as TypeSafe Jev or Cloudflare Clef) that answers the typed questions of a genai_decision with answers instead of generating text responses (genai_prompt).</summary>
         public bool? HasQuestions { get => _explicitNullValueHasQuestions; set { _explicitNullValueHasQuestions = value; AdditionalData?.Remove("has_questions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("has_questions"); else _explicitNullProperties?.Remove("has_questions"); } }
         private bool? _explicitNullValueHasQuestions = default!;
         /// <summary>Controls randomness of responses. A lower temperature leads to more predictable outputs while a higher temperature results in more varies and sometimes more creative outputs. 0-1</summary>
