@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Opcode
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsOpcode.
+        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsOpcode"/></returns>
         /// <param name="body">A service operation code (labor operation, menu or standard repair time)</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Opcode
             return requestInfo;
         }
         /// <summary>
-        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsOpcode.
+        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A service operation code (labor operation, menu or standard repair time)</param>
@@ -230,7 +230,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Opcode
 #endif
         }
         /// <summary>
-        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsOpcode.
+        /// Creates a DmsOpcode. Provide the unified DmsOpcode fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsOpcode.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class OpcodeRequestBuilderPostQueryParameters 

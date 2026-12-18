@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Datastore.Item.Table
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Returns the created DatastoreTable.
+        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DatastoreTable"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Datastore.Item.Table
             return requestInfo;
         }
         /// <summary>
-        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Returns the created DatastoreTable.
+        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Datastore.Item.Table
 #endif
         }
         /// <summary>
-        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Returns the created DatastoreTable.
+        /// Creates a DatastoreTable. Provide the unified DatastoreTable fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DatastoreTable.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TableRequestBuilderPostQueryParameters 

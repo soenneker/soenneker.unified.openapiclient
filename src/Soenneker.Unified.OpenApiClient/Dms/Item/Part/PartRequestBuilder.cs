@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Part
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsPart.
+        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsPart"/></returns>
         /// <param name="body">A part in the dealer parts inventory</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Part
             return requestInfo;
         }
         /// <summary>
-        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsPart.
+        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A part in the dealer parts inventory</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Part
 #endif
         }
         /// <summary>
-        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsPart.
+        /// Creates a DmsPart. Provide the unified DmsPart fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsPart.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PartRequestBuilderPostQueryParameters 

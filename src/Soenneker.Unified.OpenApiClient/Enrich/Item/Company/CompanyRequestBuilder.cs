@@ -28,7 +28,7 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Company
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CompanyRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/company{?domain*,name*}", pathParameters)
+        public CompanyRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/company{?country*,domain*,name*}", pathParameters)
         {
         }
         /// <summary>
@@ -36,7 +36,7 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Company
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CompanyRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/company{?domain*,name*}", rawUrl)
+        public CompanyRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/enrich/{connectionId}/company{?country*,domain*,name*}", rawUrl)
         {
         }
         /// <summary>
@@ -91,6 +91,16 @@ namespace Soenneker.Unified.OpenApiClient.Enrich.Item.Company
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CompanyRequestBuilderGetQueryParameters 
         {
+            /// <summary>The company&apos;s country (an ISO 3166-1 alpha-2 code or a name), to narrow the lookup; required by some integrations</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("country")]
+            public string? Country { get; set; }
+#nullable restore
+#else
+            [QueryParameter("country")]
+            public string Country { get; set; }
+#endif
             /// <summary>The domain of the company to search</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

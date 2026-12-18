@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Bomline
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmBomline.
+        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PlmBomline"/></returns>
         /// <param name="body">One parent to child usage in a bill of materials</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Bomline
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmBomline.
+        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">One parent to child usage in a bill of materials</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Bomline
 #endif
         }
         /// <summary>
-        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmBomline.
+        /// Creates a PlmBomline. Provide the unified PlmBomline fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmBomline.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BomlineRequestBuilderPostQueryParameters 

@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsAction.
+        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsAction"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace
             return requestInfo;
         }
         /// <summary>
-        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsAction.
+        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -263,7 +263,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace
 #endif
         }
         /// <summary>
-        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsAction.
+        /// Creates a QmsAction. Provide the unified QmsAction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsAction.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ActionRequestBuilderPostQueryParameters 

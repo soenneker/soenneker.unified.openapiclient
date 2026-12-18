@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Campaign
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsCampaign.
+        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AdsCampaign"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Campaign
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsCampaign.
+        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -283,7 +283,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Campaign
 #endif
         }
         /// <summary>
-        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsCampaign.
+        /// Creates a AdsCampaign. Provide the unified AdsCampaign fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsCampaign.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CampaignRequestBuilderPostQueryParameters 

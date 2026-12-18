@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Program
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliateProgram.
+        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AffiliateProgram"/></returns>
         /// <param name="body">An affiliate program or collaboration that sets the commission partners earn on products</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Program
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliateProgram.
+        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An affiliate program or collaboration that sets the commission partners earn on products</param>
@@ -250,7 +250,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Program
 #endif
         }
         /// <summary>
-        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliateProgram.
+        /// Creates a AffiliateProgram. Provide the unified AffiliateProgram fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliateProgram.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ProgramRequestBuilderPostQueryParameters 

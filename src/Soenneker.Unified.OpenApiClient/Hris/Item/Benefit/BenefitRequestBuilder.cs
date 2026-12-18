@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Benefit
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisBenefit.
+        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisBenefit"/></returns>
         /// <param name="body">Company-wide benefit plans available to employees.</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Benefit
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisBenefit.
+        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">Company-wide benefit plans available to employees.</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Benefit
 #endif
         }
         /// <summary>
-        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisBenefit.
+        /// Creates a HrisBenefit. Provide the unified HrisBenefit fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisBenefit.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BenefitRequestBuilderPostQueryParameters 

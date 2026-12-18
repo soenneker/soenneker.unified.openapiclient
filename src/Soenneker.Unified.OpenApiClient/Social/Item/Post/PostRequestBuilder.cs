@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Returns the created SocialPost.
+        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.SocialPost"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
             return requestInfo;
         }
         /// <summary>
-        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Returns the created SocialPost.
+        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -273,7 +273,7 @@ namespace Soenneker.Unified.OpenApiClient.Social.Item.Post
 #endif
         }
         /// <summary>
-        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Returns the created SocialPost.
+        /// Creates a SocialPost. Provide the unified SocialPost fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SocialPost.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PostRequestBuilderPostQueryParameters 

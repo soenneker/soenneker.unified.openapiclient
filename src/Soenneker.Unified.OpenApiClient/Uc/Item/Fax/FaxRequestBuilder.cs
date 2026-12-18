@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Uc.Item.Fax
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Returns the created UcFax.
+        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.UcFax"/></returns>
         /// <param name="body">A fax sent or received through a phone number</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Uc.Item.Fax
             return requestInfo;
         }
         /// <summary>
-        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Returns the created UcFax.
+        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A fax sent or received through a phone number</param>
@@ -240,7 +240,7 @@ namespace Soenneker.Unified.OpenApiClient.Uc.Item.Fax
 #endif
         }
         /// <summary>
-        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Returns the created UcFax.
+        /// Creates a UcFax. Provide the unified UcFax fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created UcFax.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FaxRequestBuilderPostQueryParameters 

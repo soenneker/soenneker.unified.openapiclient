@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Contact
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmContact.
+        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmContact"/></returns>
         /// <param name="body">A contact represents a person that optionally is associated with a deal and/or a company</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Contact
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmContact.
+        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A contact represents a person that optionally is associated with a deal and/or a company</param>
@@ -247,7 +247,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Contact
 #endif
         }
         /// <summary>
-        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmContact.
+        /// Creates a CrmContact. Provide the unified CrmContact fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmContact.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ContactRequestBuilderPostQueryParameters 

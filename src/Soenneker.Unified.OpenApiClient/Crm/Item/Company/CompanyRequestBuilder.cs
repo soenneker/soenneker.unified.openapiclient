@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmCompany.
+        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmCompany"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmCompany.
+        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -247,7 +247,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company
 #endif
         }
         /// <summary>
-        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmCompany.
+        /// Creates a CrmCompany. Provide the unified CrmCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmCompany.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CompanyRequestBuilderPostQueryParameters 

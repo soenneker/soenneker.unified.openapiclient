@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Deployment
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeDeployment.
+        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.ComputeDeployment"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Deployment
             return requestInfo;
         }
         /// <summary>
-        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeDeployment.
+        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -240,7 +240,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Deployment
 #endif
         }
         /// <summary>
-        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeDeployment.
+        /// Creates a ComputeDeployment. Provide the unified ComputeDeployment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeDeployment.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DeploymentRequestBuilderPostQueryParameters 

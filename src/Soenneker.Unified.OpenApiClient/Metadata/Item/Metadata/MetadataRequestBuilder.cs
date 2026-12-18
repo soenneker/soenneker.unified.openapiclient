@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Metadata.Item.Metadata
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Returns the created MetadataMetadata.
+        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.MetadataMetadata"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Metadata.Item.Metadata
             return requestInfo;
         }
         /// <summary>
-        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Returns the created MetadataMetadata.
+        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Metadata.Item.Metadata
 #endif
         }
         /// <summary>
-        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Returns the created MetadataMetadata.
+        /// Creates a MetadataMetadata. Provide the unified MetadataMetadata fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MetadataMetadata.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class MetadataRequestBuilderPostQueryParameters 

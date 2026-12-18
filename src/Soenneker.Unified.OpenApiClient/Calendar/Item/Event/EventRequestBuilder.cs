@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Calendar.Item.Event
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CalendarEvent.
+        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CalendarEvent"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Calendar.Item.Event
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CalendarEvent.
+        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -270,7 +270,7 @@ namespace Soenneker.Unified.OpenApiClient.Calendar.Item.Event
 #endif
         }
         /// <summary>
-        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CalendarEvent.
+        /// Creates a CalendarEvent. Provide the unified CalendarEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CalendarEvent.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EventRequestBuilderPostQueryParameters 

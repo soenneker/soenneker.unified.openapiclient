@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Keyword
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsKeyword.
+        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AdsKeyword"/></returns>
         /// <param name="body">A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Keyword
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsKeyword.
+        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A search keyword: a targeting entry ({ text, match_type }) or an ads_keyword object</param>
@@ -257,7 +257,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Keyword
 #endif
         }
         /// <summary>
-        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsKeyword.
+        /// Creates a AdsKeyword. Provide the unified AdsKeyword fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsKeyword.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class KeywordRequestBuilderPostQueryParameters 

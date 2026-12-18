@@ -52,7 +52,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale"/></returns>
         /// <param name="body">A parts counter sale, quote or return</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsPartsale"/></returns>
         /// <param name="body">A parts counter sale, quote or return</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A parts counter sale, quote or return</param>
@@ -133,7 +133,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A parts counter sale, quote or return</param>
@@ -191,7 +191,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PartsaleItemRequestBuilderPatchQueryParameters 
@@ -218,7 +218,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Partsale.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body.
+        /// Updates the DmsPartsale identified by `id`. Provide the unified DmsPartsale fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PartsaleItemRequestBuilderPutQueryParameters 

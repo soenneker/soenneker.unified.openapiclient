@@ -52,7 +52,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle"/></returns>
         /// <param name="body">A vehicle or other dealer unit: dealer stock or a customer-owned vehicle seen by service</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsVehicle"/></returns>
         /// <param name="body">A vehicle or other dealer unit: dealer stock or a customer-owned vehicle seen by service</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A vehicle or other dealer unit: dealer stock or a customer-owned vehicle seen by service</param>
@@ -133,7 +133,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A vehicle or other dealer unit: dealer stock or a customer-owned vehicle seen by service</param>
@@ -191,7 +191,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class VehicleItemRequestBuilderPatchQueryParameters 
@@ -218,7 +218,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehicle.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body.
+        /// Updates the DmsVehicle identified by `id`. Provide the unified DmsVehicle fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class VehicleItemRequestBuilderPutQueryParameters 

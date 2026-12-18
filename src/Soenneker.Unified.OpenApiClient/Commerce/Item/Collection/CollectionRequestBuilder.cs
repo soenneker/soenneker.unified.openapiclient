@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Collection
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceCollection.
+        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CommerceCollection"/></returns>
         /// <param name="body">A collection of items/products/services</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Collection
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceCollection.
+        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A collection of items/products/services</param>
@@ -260,7 +260,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Collection
 #endif
         }
         /// <summary>
-        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceCollection.
+        /// Creates a CommerceCollection. Provide the unified CommerceCollection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceCollection.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CollectionRequestBuilderPostQueryParameters 

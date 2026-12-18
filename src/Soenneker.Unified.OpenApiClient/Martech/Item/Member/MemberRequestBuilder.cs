@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Martech.Item.Member
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Returns the created MarketingMember.
+        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.MarketingMember"/></returns>
         /// <param name="body">A member represents a person</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Martech.Item.Member
             return requestInfo;
         }
         /// <summary>
-        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Returns the created MarketingMember.
+        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A member represents a person</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Martech.Item.Member
 #endif
         }
         /// <summary>
-        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Returns the created MarketingMember.
+        /// Creates a MarketingMember. Provide the unified MarketingMember fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created MarketingMember.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class MemberRequestBuilderPostQueryParameters 

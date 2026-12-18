@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Partner
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliatePartner.
+        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AffiliatePartner"/></returns>
         /// <param name="body">An affiliate, creator or influencer who promotes products for commission</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Partner
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliatePartner.
+        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An affiliate, creator or influencer who promotes products for commission</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Affiliate.Item.Partner
 #endif
         }
         /// <summary>
-        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Returns the created AffiliatePartner.
+        /// Creates a AffiliatePartner. Provide the unified AffiliatePartner fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AffiliatePartner.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PartnerRequestBuilderPostQueryParameters 

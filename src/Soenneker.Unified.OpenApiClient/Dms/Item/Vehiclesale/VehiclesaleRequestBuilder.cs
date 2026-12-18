@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehiclesale
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsVehiclesale.
+        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsVehiclesale"/></returns>
         /// <param name="body">A vehicle sale or deal (retail, wholesale, fleet or dealer trade)</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehiclesale
             return requestInfo;
         }
         /// <summary>
-        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsVehiclesale.
+        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A vehicle sale or deal (retail, wholesale, fleet or dealer trade)</param>
@@ -260,7 +260,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Vehiclesale
 #endif
         }
         /// <summary>
-        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Returns the created DmsVehiclesale.
+        /// Creates a DmsVehiclesale. Provide the unified DmsVehiclesale fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created DmsVehiclesale.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class VehiclesaleRequestBuilderPostQueryParameters 

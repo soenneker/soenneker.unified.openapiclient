@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Issue
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsIssue.
+        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsIssue"/></returns>
         /// <param name="body">A nonconformance, complaint, audit finding or other quality issue</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Issue
             return requestInfo;
         }
         /// <summary>
-        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsIssue.
+        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A nonconformance, complaint, audit finding or other quality issue</param>
@@ -263,7 +263,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Issue
 #endif
         }
         /// <summary>
-        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsIssue.
+        /// Creates a QmsIssue. Provide the unified QmsIssue fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsIssue.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class IssueRequestBuilderPostQueryParameters 

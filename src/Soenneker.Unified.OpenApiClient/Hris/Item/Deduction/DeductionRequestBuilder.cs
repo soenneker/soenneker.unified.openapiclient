@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Deduction
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDeduction.
+        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisDeduction"/></returns>
         /// <param name="body">Employee-specific deduction/benefit enrolment.</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Deduction
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDeduction.
+        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">Employee-specific deduction/benefit enrolment.</param>
@@ -277,7 +277,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Deduction
 #endif
         }
         /// <summary>
-        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDeduction.
+        /// Creates a HrisDeduction. Provide the unified HrisDeduction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDeduction.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DeductionRequestBuilderPostQueryParameters 

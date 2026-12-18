@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Ticket
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingTicket.
+        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.TicketingTicket"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Ticket
             return requestInfo;
         }
         /// <summary>
-        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingTicket.
+        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Ticket
 #endif
         }
         /// <summary>
-        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingTicket.
+        /// Creates a TicketingTicket. Provide the unified TicketingTicket fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingTicket.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TicketRequestBuilderPostQueryParameters 

@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Payment.Item.Payment
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Returns the created PaymentPayment.
+        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PaymentPayment"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Payment.Item.Payment
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Returns the created PaymentPayment.
+        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -297,7 +297,7 @@ namespace Soenneker.Unified.OpenApiClient.Payment.Item.Payment
 #endif
         }
         /// <summary>
-        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Returns the created PaymentPayment.
+        /// Creates a PaymentPayment. Provide the unified PaymentPayment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PaymentPayment.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PaymentRequestBuilderPostQueryParameters 

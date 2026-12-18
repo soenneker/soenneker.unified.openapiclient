@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Interview
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsInterview.
+        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AtsInterview"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Interview
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsInterview.
+        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -247,7 +247,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Interview
 #endif
         }
         /// <summary>
-        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsInterview.
+        /// Creates a AtsInterview. Provide the unified AtsInterview fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsInterview.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class InterviewRequestBuilderPostQueryParameters 

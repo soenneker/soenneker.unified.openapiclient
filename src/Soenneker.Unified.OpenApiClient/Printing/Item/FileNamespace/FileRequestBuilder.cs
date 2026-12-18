@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.FileNamespace
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingFile.
+        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PrintingFile"/></returns>
         /// <param name="body">An artwork or print file in the print vendor file library</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.FileNamespace
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingFile.
+        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An artwork or print file in the print vendor file library</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.FileNamespace
 #endif
         }
         /// <summary>
-        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingFile.
+        /// Creates a PrintingFile. Provide the unified PrintingFile fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingFile.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FileRequestBuilderPostQueryParameters 

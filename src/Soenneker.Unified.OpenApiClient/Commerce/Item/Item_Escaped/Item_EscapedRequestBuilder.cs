@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Item_Escaped
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceItem.
+        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CommerceItem"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Item_Escaped
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceItem.
+        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Commerce.Item.Item_Escaped
 #endif
         }
         /// <summary>
-        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Returns the created CommerceItem.
+        /// Creates a CommerceItem. Provide the unified CommerceItem fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CommerceItem.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Item_EscapedRequestBuilderPostQueryParameters 

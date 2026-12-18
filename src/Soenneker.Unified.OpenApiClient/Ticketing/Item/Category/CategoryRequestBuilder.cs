@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Category
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingCategory.
+        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.TicketingCategory"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Category
             return requestInfo;
         }
         /// <summary>
-        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingCategory.
+        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Ticketing.Item.Category
 #endif
         }
         /// <summary>
-        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Returns the created TicketingCategory.
+        /// Creates a TicketingCategory. Provide the unified TicketingCategory fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created TicketingCategory.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CategoryRequestBuilderPostQueryParameters 

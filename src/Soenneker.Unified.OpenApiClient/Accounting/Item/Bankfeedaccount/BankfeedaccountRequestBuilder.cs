@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedaccount
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedaccount.
+        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AccountingBankfeedaccount"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedaccount
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedaccount.
+        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -240,7 +240,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedaccount
 #endif
         }
         /// <summary>
-        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedaccount.
+        /// Creates a AccountingBankfeedaccount. Provide the unified AccountingBankfeedaccount fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedaccount.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BankfeedaccountRequestBuilderPostQueryParameters 

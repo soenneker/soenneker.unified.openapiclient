@@ -34,7 +34,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Quote
         {
         }
         /// <summary>
-        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingQuote.
+        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PrintingQuote"/></returns>
         /// <param name="body">A cost and shipping estimate for a prospective print order</param>
@@ -54,7 +54,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Quote
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.PrintingQuote>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.PrintingQuote.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingQuote.
+        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A cost and shipping estimate for a prospective print order</param>
@@ -85,7 +85,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Quote
             return new global::Soenneker.Unified.OpenApiClient.Printing.Item.Quote.QuoteRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingQuote.
+        /// Creates a PrintingQuote. Provide the unified PrintingQuote fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingQuote.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class QuoteRequestBuilderPostQueryParameters 

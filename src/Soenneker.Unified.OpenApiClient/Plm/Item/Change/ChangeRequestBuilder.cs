@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Change
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmChange.
+        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PlmChange"/></returns>
         /// <param name="body">A change request, order or notice</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Change
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmChange.
+        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A change request, order or notice</param>
@@ -253,7 +253,7 @@ namespace Soenneker.Unified.OpenApiClient.Plm.Item.Change
 #endif
         }
         /// <summary>
-        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Returns the created PlmChange.
+        /// Creates a PlmChange. Provide the unified PlmChange fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PlmChange.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ChangeRequestBuilderPostQueryParameters 

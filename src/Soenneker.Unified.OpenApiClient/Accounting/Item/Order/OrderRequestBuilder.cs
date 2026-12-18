@@ -68,7 +68,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Order
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingOrder.
+        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AccountingOrder"/></returns>
         /// <param name="body">@deprecated; use AccountingSalesorder or AccountingPurchaseorder</param>
@@ -109,7 +109,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Order
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingOrder.
+        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">@deprecated; use AccountingSalesorder or AccountingPurchaseorder</param>
@@ -289,7 +289,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Order
 #endif
         }
         /// <summary>
-        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingOrder.
+        /// Creates a AccountingOrder. Provide the unified AccountingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingOrder.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class OrderRequestBuilderPostQueryParameters 

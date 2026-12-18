@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Device
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDevice.
+        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisDevice"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Device
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDevice.
+        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -247,7 +247,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Device
 #endif
         }
         /// <summary>
-        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisDevice.
+        /// Creates a HrisDevice. Provide the unified HrisDevice fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisDevice.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DeviceRequestBuilderPostQueryParameters 

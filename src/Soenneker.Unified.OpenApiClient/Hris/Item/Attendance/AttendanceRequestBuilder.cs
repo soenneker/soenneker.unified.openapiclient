@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Attendance
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisAttendance.
+        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisAttendance"/></returns>
         /// <param name="body">Also called timesheets</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Attendance
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisAttendance.
+        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">Also called timesheets</param>
@@ -267,7 +267,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Attendance
 #endif
         }
         /// <summary>
-        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisAttendance.
+        /// Creates a HrisAttendance. Provide the unified HrisAttendance fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisAttendance.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AttendanceRequestBuilderPostQueryParameters 

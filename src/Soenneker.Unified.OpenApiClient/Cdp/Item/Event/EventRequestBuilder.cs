@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Event
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpEvent.
+        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CdpEvent"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Event
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpEvent.
+        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -227,7 +227,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Event
 #endif
         }
         /// <summary>
-        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpEvent.
+        /// Creates a CdpEvent. Provide the unified CdpEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpEvent.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EventRequestBuilderPostQueryParameters 

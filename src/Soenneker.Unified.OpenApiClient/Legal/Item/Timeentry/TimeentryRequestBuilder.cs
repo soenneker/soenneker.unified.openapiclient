@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Timeentry
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalTimeentry.
+        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.LegalTimeentry"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Timeentry
             return requestInfo;
         }
         /// <summary>
-        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalTimeentry.
+        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Timeentry
 #endif
         }
         /// <summary>
-        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalTimeentry.
+        /// Creates a LegalTimeentry. Provide the unified LegalTimeentry fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalTimeentry.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TimeentryRequestBuilderPostQueryParameters 

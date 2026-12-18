@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Signing.Item.Document
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Returns the created SigningDocument.
+        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.SigningDocument"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Signing.Item.Document
             return requestInfo;
         }
         /// <summary>
-        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Returns the created SigningDocument.
+        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Signing.Item.Document
 #endif
         }
         /// <summary>
-        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Returns the created SigningDocument.
+        /// Creates a SigningDocument. Provide the unified SigningDocument fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created SigningDocument.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DocumentRequestBuilderPostQueryParameters 

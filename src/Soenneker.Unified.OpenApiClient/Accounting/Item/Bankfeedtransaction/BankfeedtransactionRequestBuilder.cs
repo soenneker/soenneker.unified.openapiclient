@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedtransaction
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedtransaction.
+        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AccountingBankfeedtransaction"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedtransaction
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedtransaction.
+        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -277,7 +277,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bankfeedtransaction
 #endif
         }
         /// <summary>
-        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBankfeedtransaction.
+        /// Creates a AccountingBankfeedtransaction. Provide the unified AccountingBankfeedtransaction fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBankfeedtransaction.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BankfeedtransactionRequestBuilderPostQueryParameters 

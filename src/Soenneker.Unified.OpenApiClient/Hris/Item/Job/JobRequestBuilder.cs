@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Job
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisJob.
+        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisJob"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Job
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisJob.
+        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -257,7 +257,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Job
 #endif
         }
         /// <summary>
-        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisJob.
+        /// Creates a HrisJob. Provide the unified HrisJob fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisJob.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class JobRequestBuilderPostQueryParameters 

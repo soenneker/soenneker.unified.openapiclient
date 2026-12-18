@@ -70,7 +70,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment"/></returns>
         /// <param name="body">A service appointment (booking)</param>
@@ -90,7 +90,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.DmsAppointment"/></returns>
         /// <param name="body">A service appointment (booking)</param>
@@ -147,7 +147,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A service appointment (booking)</param>
@@ -169,7 +169,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A service appointment (booking)</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AppointmentItemRequestBuilderPatchQueryParameters 
@@ -264,7 +264,7 @@ namespace Soenneker.Unified.OpenApiClient.Dms.Item.Appointment.Item
 #endif
         }
         /// <summary>
-        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body.
+        /// Updates the DmsAppointment identified by `id`. Provide the unified DmsAppointment fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AppointmentItemRequestBuilderPutQueryParameters 

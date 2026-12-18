@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Order
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingOrder.
+        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PrintingOrder"/></returns>
         /// <param name="body">A production order placed with the print vendor</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Order
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingOrder.
+        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A production order placed with the print vendor</param>
@@ -230,7 +230,7 @@ namespace Soenneker.Unified.OpenApiClient.Printing.Item.Order
 #endif
         }
         /// <summary>
-        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Returns the created PrintingOrder.
+        /// Creates a PrintingOrder. Provide the unified PrintingOrder fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PrintingOrder.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class OrderRequestBuilderPostQueryParameters 

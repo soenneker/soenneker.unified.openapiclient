@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Expense
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalExpense.
+        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.LegalExpense"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Expense
             return requestInfo;
         }
         /// <summary>
-        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalExpense.
+        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -250,7 +250,7 @@ namespace Soenneker.Unified.OpenApiClient.Legal.Item.Expense
 #endif
         }
         /// <summary>
-        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Returns the created LegalExpense.
+        /// Creates a LegalExpense. Provide the unified LegalExpense fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created LegalExpense.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ExpenseRequestBuilderPostQueryParameters 

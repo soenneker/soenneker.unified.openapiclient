@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Source
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSource.
+        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CdpSource"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Source
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSource.
+        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Source
 #endif
         }
         /// <summary>
-        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSource.
+        /// Creates a CdpSource. Provide the unified CdpSource fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSource.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SourceRequestBuilderPostQueryParameters 

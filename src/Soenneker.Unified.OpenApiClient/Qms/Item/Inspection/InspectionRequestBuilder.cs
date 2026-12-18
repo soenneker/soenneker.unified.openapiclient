@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Inspection
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsInspection.
+        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsInspection"/></returns>
         /// <param name="body">An inspection of a part, lot or serial against its requirements</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Inspection
             return requestInfo;
         }
         /// <summary>
-        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsInspection.
+        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An inspection of a part, lot or serial against its requirements</param>
@@ -263,7 +263,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Inspection
 #endif
         }
         /// <summary>
-        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Returns the created QmsInspection.
+        /// Creates a QmsInspection. Provide the unified QmsInspection fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created QmsInspection.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class InspectionRequestBuilderPostQueryParameters 

@@ -70,7 +70,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.CrmCompany>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.CrmCompany.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmCompany"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -90,7 +90,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.CrmCompany>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.CrmCompany.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmCompany"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -147,7 +147,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -169,7 +169,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A company represents an organization that optionally is associated with a deal and/or contacts</param>
@@ -237,7 +237,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
 #endif
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CompanyItemRequestBuilderPatchQueryParameters 
@@ -264,7 +264,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Company.Item
 #endif
         }
         /// <summary>
-        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body.
+        /// Updates the CrmCompany identified by `id`. Provide the unified CrmCompany fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CompanyItemRequestBuilderPutQueryParameters 

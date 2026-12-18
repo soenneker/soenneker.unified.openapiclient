@@ -52,7 +52,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.QmsAction>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.QmsAction.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsAction"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.QmsAction>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.QmsAction.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsAction"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -133,7 +133,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A corrective or preventive action (CAPA)</param>
@@ -191,7 +191,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
 #endif
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ActionItemRequestBuilderPatchQueryParameters 
@@ -218,7 +218,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.ActionNamespace.Item
 #endif
         }
         /// <summary>
-        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body.
+        /// Updates the QmsAction identified by `id`. Provide the unified QmsAction fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ActionItemRequestBuilderPutQueryParameters 

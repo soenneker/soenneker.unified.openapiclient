@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Resident
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Returns the created PropertyResident.
+        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PropertyResident"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Resident
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Returns the created PropertyResident.
+        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -260,7 +260,7 @@ namespace Soenneker.Unified.OpenApiClient.Property.Item.Resident
 #endif
         }
         /// <summary>
-        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Returns the created PropertyResident.
+        /// Creates a PropertyResident. Provide the unified PropertyResident fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PropertyResident.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ResidentRequestBuilderPostQueryParameters 

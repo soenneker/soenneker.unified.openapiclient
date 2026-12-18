@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Key
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeKey.
+        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.ComputeKey"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Key
             return requestInfo;
         }
         /// <summary>
-        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeKey.
+        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -240,7 +240,7 @@ namespace Soenneker.Unified.OpenApiClient.Compute.Item.Key
 #endif
         }
         /// <summary>
-        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Returns the created ComputeKey.
+        /// Creates a ComputeKey. Provide the unified ComputeKey fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created ComputeKey.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class KeyRequestBuilderPostQueryParameters 

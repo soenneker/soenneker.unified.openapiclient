@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Segment
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSegment.
+        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CdpSegment"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Segment
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSegment.
+        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Cdp.Item.Segment
 #endif
         }
         /// <summary>
-        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Returns the created CdpSegment.
+        /// Creates a CdpSegment. Provide the unified CdpSegment fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CdpSegment.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SegmentRequestBuilderPostQueryParameters 

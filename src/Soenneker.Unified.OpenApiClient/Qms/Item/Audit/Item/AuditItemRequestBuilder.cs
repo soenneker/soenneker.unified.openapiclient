@@ -52,7 +52,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.QmsAudit>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.QmsAudit.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsAudit"/></returns>
         /// <param name="body">An internal, supplier, customer or certification audit</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.QmsAudit>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.QmsAudit.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.QmsAudit"/></returns>
         /// <param name="body">An internal, supplier, customer or certification audit</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An internal, supplier, customer or certification audit</param>
@@ -133,7 +133,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An internal, supplier, customer or certification audit</param>
@@ -191,7 +191,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
 #endif
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AuditItemRequestBuilderPatchQueryParameters 
@@ -218,7 +218,7 @@ namespace Soenneker.Unified.OpenApiClient.Qms.Item.Audit.Item
 #endif
         }
         /// <summary>
-        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body.
+        /// Updates the QmsAudit identified by `id`. Provide the unified QmsAudit fields to change in the request body. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AuditItemRequestBuilderPutQueryParameters 

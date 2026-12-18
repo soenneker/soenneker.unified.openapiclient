@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Deal
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmDeal.
+        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmDeal"/></returns>
         /// <param name="body">A deal represents an opportunity with companies and/or contacts</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Deal
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmDeal.
+        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">A deal represents an opportunity with companies and/or contacts</param>
@@ -257,7 +257,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Deal
 #endif
         }
         /// <summary>
-        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmDeal.
+        /// Creates a CrmDeal. Provide the unified CrmDeal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmDeal.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DealRequestBuilderPostQueryParameters 

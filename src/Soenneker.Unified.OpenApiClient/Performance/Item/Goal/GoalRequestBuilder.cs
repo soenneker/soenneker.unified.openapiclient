@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Performance.Item.Goal
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Returns the created PerformanceGoal.
+        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.PerformanceGoal"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Performance.Item.Goal
             return requestInfo;
         }
         /// <summary>
-        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Returns the created PerformanceGoal.
+        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -260,7 +260,7 @@ namespace Soenneker.Unified.OpenApiClient.Performance.Item.Goal
 #endif
         }
         /// <summary>
-        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Returns the created PerformanceGoal.
+        /// Creates a PerformanceGoal. Provide the unified PerformanceGoal fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created PerformanceGoal.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class GoalRequestBuilderPostQueryParameters 

@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bill
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBill.
+        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AccountingBill"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bill
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBill.
+        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -257,7 +257,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Bill
 #endif
         }
         /// <summary>
-        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Returns the created AccountingBill.
+        /// Creates a AccountingBill. Provide the unified AccountingBill fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AccountingBill.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class BillRequestBuilderPostQueryParameters 

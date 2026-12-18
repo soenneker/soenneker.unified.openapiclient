@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Healthcare.Item.Observation
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Returns the created HealthcareObservation.
+        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HealthcareObservation"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Healthcare.Item.Observation
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Returns the created HealthcareObservation.
+        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -240,7 +240,7 @@ namespace Soenneker.Unified.OpenApiClient.Healthcare.Item.Observation
 #endif
         }
         /// <summary>
-        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Returns the created HealthcareObservation.
+        /// Creates a HealthcareObservation. Provide the unified HealthcareObservation fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HealthcareObservation.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ObservationRequestBuilderPostQueryParameters 

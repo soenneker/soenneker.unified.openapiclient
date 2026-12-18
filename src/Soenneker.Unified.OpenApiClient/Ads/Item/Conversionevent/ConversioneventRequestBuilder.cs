@@ -34,7 +34,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent
         {
         }
         /// <summary>
-        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsConversionevent.
+        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AdsConversionevent"/></returns>
         /// <param name="body">The request body</param>
@@ -54,7 +54,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent
             return await RequestAdapter.SendAsync<global::Soenneker.Unified.OpenApiClient.Models.AdsConversionevent>(requestInfo, global::Soenneker.Unified.OpenApiClient.Models.AdsConversionevent.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsConversionevent.
+        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -85,7 +85,7 @@ namespace Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent
             return new global::Soenneker.Unified.OpenApiClient.Ads.Item.Conversionevent.ConversioneventRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Returns the created AdsConversionevent.
+        /// Creates a AdsConversionevent. Provide the unified AdsConversionevent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AdsConversionevent.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ConversioneventRequestBuilderPostQueryParameters 

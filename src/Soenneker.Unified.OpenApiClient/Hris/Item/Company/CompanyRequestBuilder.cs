@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Company
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisCompany.
+        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.HrisCompany"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Company
             return requestInfo;
         }
         /// <summary>
-        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisCompany.
+        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -217,7 +217,7 @@ namespace Soenneker.Unified.OpenApiClient.Hris.Item.Company
 #endif
         }
         /// <summary>
-        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Returns the created HrisCompany.
+        /// Creates a HrisCompany. Provide the unified HrisCompany fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created HrisCompany.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CompanyRequestBuilderPostQueryParameters 

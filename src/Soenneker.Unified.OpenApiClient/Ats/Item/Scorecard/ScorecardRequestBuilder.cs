@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Scorecard
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsScorecard.
+        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.AtsScorecard"/></returns>
         /// <param name="body">The request body</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Scorecard
             return requestInfo;
         }
         /// <summary>
-        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsScorecard.
+        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -257,7 +257,7 @@ namespace Soenneker.Unified.OpenApiClient.Ats.Item.Scorecard
 #endif
         }
         /// <summary>
-        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Returns the created AtsScorecard.
+        /// Creates a AtsScorecard. Provide the unified AtsScorecard fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created AtsScorecard.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ScorecardRequestBuilderPostQueryParameters 

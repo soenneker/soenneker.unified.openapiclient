@@ -66,7 +66,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Event
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmEvent.
+        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Unified.OpenApiClient.Models.CrmEvent"/></returns>
         /// <param name="body">An event represents an event, activity, or engagement and is always associated with a deal, contact, or company</param>
@@ -105,7 +105,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Event
             return requestInfo;
         }
         /// <summary>
-        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmEvent.
+        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">An event represents an event, activity, or engagement and is always associated with a deal, contact, or company</param>
@@ -280,7 +280,7 @@ namespace Soenneker.Unified.OpenApiClient.Crm.Item.Event
 #endif
         }
         /// <summary>
-        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Returns the created CrmEvent.
+        /// Creates a CrmEvent. Provide the unified CrmEvent fields in the request body; they are mapped to the provider&apos;s API. Fields the integration does not support are not sent to it and are named in the `X-Unified-Ignored-Fields` response header. Returns the created CrmEvent.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EventRequestBuilderPostQueryParameters 
