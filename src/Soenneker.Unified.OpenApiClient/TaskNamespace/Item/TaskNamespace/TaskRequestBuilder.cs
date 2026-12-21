@@ -35,7 +35,7 @@ namespace Soenneker.Unified.OpenApiClient.TaskNamespace.Item.TaskNamespace
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public TaskRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/task/{connectionId}/task{?assigned_user_id*,end_lt*,fields*,limit*,offset*,order*,parent_id*,project_id*,query*,raw*,sort*,start_gte*,status*,updated_gte*,user_id*}", pathParameters)
+        public TaskRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/task/{connectionId}/task{?assigned_user_id*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,project_id*,query*,raw*,sort*,start_gte*,status*,updated_gte*,user_id*}", pathParameters)
         {
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Soenneker.Unified.OpenApiClient.TaskNamespace.Item.TaskNamespace
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public TaskRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/task/{connectionId}/task{?assigned_user_id*,end_lt*,fields*,limit*,offset*,order*,parent_id*,project_id*,query*,raw*,sort*,start_gte*,status*,updated_gte*,user_id*}", rawUrl)
+        public TaskRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/task/{connectionId}/task{?assigned_user_id*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,project_id*,query*,raw*,sort*,start_gte*,status*,updated_gte*,user_id*}", rawUrl)
         {
         }
         /// <summary>
@@ -161,6 +161,9 @@ namespace Soenneker.Unified.OpenApiClient.TaskNamespace.Item.TaskNamespace
             [QueryParameter("end_lt")]
             public string EndLt { get; set; }
 #endif
+            /// <summary>Whether to flatten grouped or recurring items into individual entries.</summary>
+            [QueryParameter("expand")]
+            public bool? Expand { get; set; }
             /// <summary>Fields to return</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

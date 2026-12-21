@@ -35,7 +35,7 @@ namespace Soenneker.Unified.OpenApiClient.Messaging.Item.Message
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public MessageRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/messaging/{connectionId}/message{?channel_id*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,start_gte*,type*,updated_gte*,user_id*,user_mentioned_id*}", pathParameters)
+        public MessageRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/messaging/{connectionId}/message{?channel_id*,channel_type*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,start_gte*,type*,updated_gte*,user_id*,user_mentioned_id*}", pathParameters)
         {
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Soenneker.Unified.OpenApiClient.Messaging.Item.Message
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public MessageRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/messaging/{connectionId}/message{?channel_id*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,start_gte*,type*,updated_gte*,user_id*,user_mentioned_id*}", rawUrl)
+        public MessageRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/messaging/{connectionId}/message{?channel_id*,channel_type*,end_lt*,expand*,fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,start_gte*,type*,updated_gte*,user_id*,user_mentioned_id*}", rawUrl)
         {
         }
         /// <summary>
@@ -150,6 +150,16 @@ namespace Soenneker.Unified.OpenApiClient.Messaging.Item.Message
 #else
             [QueryParameter("channel_id")]
             public string ChannelId { get; set; }
+#endif
+            /// <summary>Comma-separated conversation types to filter by: `public`, `private`, `direct` or `group`. Prefix a type with `!` to exclude it (e.g. `!public`).</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("channel_type")]
+            public string? ChannelType { get; set; }
+#nullable restore
+#else
+            [QueryParameter("channel_type")]
+            public string ChannelType { get; set; }
 #endif
             /// <summary>The end date to filter by (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
