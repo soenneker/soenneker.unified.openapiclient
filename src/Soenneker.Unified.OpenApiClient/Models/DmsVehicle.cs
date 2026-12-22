@@ -102,6 +102,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("updated_at") is { } nullNodeUpdatedAt && nullNodeUpdatedAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) UpdatedAt = null;
             if (parseNode.GetChildNode("vin") is null) { _explicitNullValueVin = default!; _explicitNullProperties?.Remove("vin"); }
             else if (parseNode.GetChildNode("vin") is { } nullNodeVin && nullNodeVin.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Vin = null;
+            if (parseNode.GetChildNode("vin_decoded") is null) { _explicitNullValueVinDecoded = default!; _explicitNullProperties?.Remove("vin_decoded"); }
+            else if (parseNode.GetChildNode("vin_decoded") is { } nullNodeVinDecoded && nullNodeVinDecoded.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VinDecoded = null;
             if (parseNode.GetChildNode("warranty_expires_at") is null) { _explicitNullValueWarrantyExpiresAt = default!; _explicitNullProperties?.Remove("warranty_expires_at"); }
             else if (parseNode.GetChildNode("warranty_expires_at") is { } nullNodeWarrantyExpiresAt && nullNodeWarrantyExpiresAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WarrantyExpiresAt = null;
             if (parseNode.GetChildNode("year") is null) { _explicitNullValueYear = default!; _explicitNullProperties?.Remove("year"); }
@@ -383,6 +385,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Vin { get => _explicitNullValueVin; set { _explicitNullValueVin = value; AdditionalData?.Remove("vin"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vin"); else _explicitNullProperties?.Remove("vin"); } }
         private string _explicitNullValueVin = default!;
 #endif
+        /// <summary>Specification decoded from the VIN by Unified (US-market vehicles). Only returned when requested in `fields`, or by default for workspaces with slow fields opt-in</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded? VinDecoded { get => _explicitNullValueVinDecoded; set { _explicitNullValueVinDecoded = value; AdditionalData?.Remove("vin_decoded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vin_decoded"); else _explicitNullProperties?.Remove("vin_decoded"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded? _explicitNullValueVinDecoded = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded VinDecoded { get => _explicitNullValueVinDecoded; set { _explicitNullValueVinDecoded = value; AdditionalData?.Remove("vin_decoded"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("vin_decoded"); else _explicitNullProperties?.Remove("vin_decoded"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded _explicitNullValueVinDecoded = default!;
+#endif
         /// <summary>Factory warranty expiry date (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? WarrantyExpiresAt { get => _explicitNullValueWarrantyExpiresAt; set { _explicitNullValueWarrantyExpiresAt = value; AdditionalData?.Remove("warranty_expires_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("warranty_expires_at"); else _explicitNullProperties?.Remove("warranty_expires_at"); } }
         private DateTimeOffset? _explicitNullValueWarrantyExpiresAt = default!;
@@ -412,7 +424,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(44)
+            return new Dictionary<string, Action<IParseNode>>(45)
             {
                 { "body_style", n => { BodyStyle = n.GetStringValue(); } },
                 { "company_id", n => { CompanyId = n.GetStringValue(); } },
@@ -456,6 +468,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.DmsVehicleType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueType = default; _explicitNullProperties?.Remove("type"); AdditionalData["type"] = unknown; } else { Type = parsed; AdditionalData.Remove("type"); } } },
                 { "updated_at", n => { UpdatedAt = n.GetDateTimeOffsetValue(); } },
                 { "vin", n => { Vin = n.GetStringValue(); } },
+                { "vin_decoded", n => { VinDecoded = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded>(global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded.CreateFromDiscriminatorValue); } },
                 { "warranty_expires_at", n => { WarrantyExpiresAt = n.GetDateTimeOffsetValue(); } },
                 { "year", n => { Year = n.GetDoubleValue(); } },
             };
@@ -509,6 +522,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.DmsVehicleType>("type", Type);
             writer.WriteDateTimeOffsetValue("updated_at", UpdatedAt);
             writer.WriteStringValue("vin", Vin);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyDmsVehicleVinDecoded>("vin_decoded", VinDecoded);
             writer.WriteDateTimeOffsetValue("warranty_expires_at", WarrantyExpiresAt);
             writer.WriteDoubleValue("year", Year);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
