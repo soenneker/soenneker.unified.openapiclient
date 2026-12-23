@@ -505,6 +505,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("genai_agent_read") is { } nullNodeGenaiAgentRead && nullNodeGenaiAgentRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiAgentRead = null;
             if (parseNode.GetChildNode("genai_agent_write") is null) { _explicitNullValueGenaiAgentWrite = default!; _explicitNullProperties?.Remove("genai_agent_write"); }
             else if (parseNode.GetChildNode("genai_agent_write") is { } nullNodeGenaiAgentWrite && nullNodeGenaiAgentWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiAgentWrite = null;
+            if (parseNode.GetChildNode("genai_conversation_read") is null) { _explicitNullValueGenaiConversationRead = default!; _explicitNullProperties?.Remove("genai_conversation_read"); }
+            else if (parseNode.GetChildNode("genai_conversation_read") is { } nullNodeGenaiConversationRead && nullNodeGenaiConversationRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiConversationRead = null;
             if (parseNode.GetChildNode("genai_decision_read") is null) { _explicitNullValueGenaiDecisionRead = default!; _explicitNullProperties?.Remove("genai_decision_read"); }
             else if (parseNode.GetChildNode("genai_decision_read") is { } nullNodeGenaiDecisionRead && nullNodeGenaiDecisionRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) GenaiDecisionRead = null;
             if (parseNode.GetChildNode("genai_decision_write") is null) { _explicitNullValueGenaiDecisionWrite = default!; _explicitNullProperties?.Remove("genai_decision_write"); }
@@ -3499,6 +3501,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string GenaiAgentWrite { get => _explicitNullValueGenaiAgentWrite; set { _explicitNullValueGenaiAgentWrite = value; AdditionalData?.Remove("genai_agent_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_agent_write"); else _explicitNullProperties?.Remove("genai_agent_write"); } }
         private string _explicitNullValueGenaiAgentWrite = default!;
 #endif
+        /// <summary>The genai_conversation_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? GenaiConversationRead { get => _explicitNullValueGenaiConversationRead; set { _explicitNullValueGenaiConversationRead = value; AdditionalData?.Remove("genai_conversation_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_conversation_read"); else _explicitNullProperties?.Remove("genai_conversation_read"); } }
+        private string? _explicitNullValueGenaiConversationRead = default!;
+#nullable restore
+#else
+        public string GenaiConversationRead { get => _explicitNullValueGenaiConversationRead; set { _explicitNullValueGenaiConversationRead = value; AdditionalData?.Remove("genai_conversation_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("genai_conversation_read"); else _explicitNullProperties?.Remove("genai_conversation_read"); } }
+        private string _explicitNullValueGenaiConversationRead = default!;
+#endif
         /// <summary>The genai_decision_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -6272,7 +6284,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(519)
+            return new Dictionary<string, Action<IParseNode>>(520)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6518,6 +6530,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "forms_submission_write", n => { FormsSubmissionWrite = n.GetStringValue(); } },
                 { "genai_agent_read", n => { GenaiAgentRead = n.GetStringValue(); } },
                 { "genai_agent_write", n => { GenaiAgentWrite = n.GetStringValue(); } },
+                { "genai_conversation_read", n => { GenaiConversationRead = n.GetStringValue(); } },
                 { "genai_decision_read", n => { GenaiDecisionRead = n.GetStringValue(); } },
                 { "genai_decision_write", n => { GenaiDecisionWrite = n.GetStringValue(); } },
                 { "genai_embedding_read", n => { GenaiEmbeddingRead = n.GetStringValue(); } },
@@ -7046,6 +7059,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("forms_submission_write", FormsSubmissionWrite);
             writer.WriteStringValue("genai_agent_read", GenaiAgentRead);
             writer.WriteStringValue("genai_agent_write", GenaiAgentWrite);
+            writer.WriteStringValue("genai_conversation_read", GenaiConversationRead);
             writer.WriteStringValue("genai_decision_read", GenaiDecisionRead);
             writer.WriteStringValue("genai_decision_write", GenaiDecisionWrite);
             writer.WriteStringValue("genai_embedding_read", GenaiEmbeddingRead);

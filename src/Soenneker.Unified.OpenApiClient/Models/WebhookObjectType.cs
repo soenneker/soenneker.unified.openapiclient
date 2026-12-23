@@ -475,6 +475,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         GenaiMemory,
         #pragma warning restore CS1591
+        [EnumMember(Value = "genai_conversation")]
+        #pragma warning disable CS1591
+        GenaiConversation,
+        #pragma warning restore CS1591
         [EnumMember(Value = "messaging_message")]
         #pragma warning disable CS1591
         MessagingMessage,

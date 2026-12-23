@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Unified.OpenApiClient.Genai.Item.Agent;
+using Soenneker.Unified.OpenApiClient.Genai.Item.Conversation;
 using Soenneker.Unified.OpenApiClient.Genai.Item.Decision;
 using Soenneker.Unified.OpenApiClient.Genai.Item.Embedding;
 using Soenneker.Unified.OpenApiClient.Genai.Item.Memory;
@@ -27,6 +28,11 @@ namespace Soenneker.Unified.OpenApiClient.Genai.Item
         public global::Soenneker.Unified.OpenApiClient.Genai.Item.Agent.AgentRequestBuilder Agent
         {
             get => new global::Soenneker.Unified.OpenApiClient.Genai.Item.Agent.AgentRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The conversation property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Genai.Item.Conversation.ConversationRequestBuilder Conversation
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Genai.Item.Conversation.ConversationRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The decision property</summary>
         public global::Soenneker.Unified.OpenApiClient.Genai.Item.Decision.DecisionRequestBuilder Decision
