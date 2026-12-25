@@ -27,6 +27,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("is_active") is null) { _explicitNullValueIsActive = default!; _explicitNullProperties?.Remove("is_active"); }
             else if (parseNode.GetChildNode("is_active") is { } nullNodeIsActive && nullNodeIsActive.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsActive = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
             else if (parseNode.GetChildNode("metadata") is { } nullNodeMetadata && nullNodeMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Metadata = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -63,6 +65,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The is_active property</summary>
         public bool? IsActive { get => _explicitNullValueIsActive; set { _explicitNullValueIsActive = value; AdditionalData?.Remove("is_active"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_active"); else _explicitNullProperties?.Remove("is_active"); } }
         private bool? _explicitNullValueIsActive = default!;
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>The metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -129,13 +141,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(10)
+            return new Dictionary<string, Action<IParseNode>>(11)
             {
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
                 { "deal_probability", n => { DealProbability = n.GetDoubleValue(); } },
                 { "display_order", n => { DisplayOrder = n.GetDoubleValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "is_active", n => { IsActive = n.GetBoolValue(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata>(global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "raw", n => { Raw = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.CrmPipelineRawProperty>(global::Soenneker.Unified.OpenApiClient.Models.CrmPipelineRawProperty.CreateFromDiscriminatorValue); } },
@@ -155,6 +168,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteDoubleValue("display_order", DisplayOrder);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("is_active", IsActive);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata>("metadata", Metadata);
             writer.WriteStringValue("name", Name);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.CrmPipelineRawProperty>("raw", Raw);

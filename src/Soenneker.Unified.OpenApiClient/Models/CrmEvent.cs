@@ -36,6 +36,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("lead_ids") is null) { _explicitNullValueLeadIds = default!; _explicitNullProperties?.Remove("lead_ids"); }
             else if (parseNode.GetChildNode("lead_ids") is { } nullNodeLeadIds && nullNodeLeadIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LeadIds = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("marketing_email") is null) { _explicitNullValueMarketingEmail = default!; _explicitNullProperties?.Remove("marketing_email"); }
             else if (parseNode.GetChildNode("marketing_email") is { } nullNodeMarketingEmail && nullNodeMarketingEmail.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MarketingEmail = null;
             if (parseNode.GetChildNode("meeting") is null) { _explicitNullValueMeeting = default!; _explicitNullProperties?.Remove("meeting"); }
@@ -142,6 +144,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public List<string> LeadIds { get => _explicitNullValueLeadIds; set { _explicitNullValueLeadIds = value; AdditionalData?.Remove("lead_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("lead_ids"); else _explicitNullProperties?.Remove("lead_ids"); } }
         private List<string> _explicitNullValueLeadIds = default!;
+#endif
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
 #endif
         /// <summary>The marketing_email property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -252,7 +264,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(19)
+            return new Dictionary<string, Action<IParseNode>>(20)
             {
                 { "call", n => { Call = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventCall>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventCall.CreateFromDiscriminatorValue); } },
                 { "company_ids", n => { CompanyIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
@@ -263,6 +275,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "form", n => { Form = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventForm>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventForm.CreateFromDiscriminatorValue); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "lead_ids", n => { LeadIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "marketing_email", n => { MarketingEmail = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMarketingEmail>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMarketingEmail.CreateFromDiscriminatorValue); } },
                 { "meeting", n => { Meeting = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMeeting>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMeeting.CreateFromDiscriminatorValue); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata>(global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -291,6 +304,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventForm>("form", Form);
             writer.WriteStringValue("id", Id);
             writer.WriteCollectionOfPrimitiveValues<string>("lead_ids", LeadIds);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMarketingEmail>("marketing_email", MarketingEmail);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCrmEventMeeting>("meeting", Meeting);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.CrmMetadata>("metadata", Metadata);

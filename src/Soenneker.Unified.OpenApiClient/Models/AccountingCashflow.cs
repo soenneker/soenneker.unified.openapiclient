@@ -38,6 +38,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("investing_sections") is null) { _explicitNullValueInvestingSections = default!; _explicitNullProperties?.Remove("investing_sections"); }
             else if (parseNode.GetChildNode("investing_sections") is { } nullNodeInvestingSections && nullNodeInvestingSections.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) InvestingSections = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
             else if (parseNode.GetChildNode("metadata") is { } nullNodeMetadata && nullNodeMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Metadata = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -128,6 +130,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public List<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection> InvestingSections { get => _explicitNullValueInvestingSections; set { _explicitNullValueInvestingSections = value; AdditionalData?.Remove("investing_sections"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("investing_sections"); else _explicitNullProperties?.Remove("investing_sections"); } }
         private List<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection> _explicitNullValueInvestingSections = default!;
 #endif
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>The metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -200,7 +212,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(17)
+            return new Dictionary<string, Action<IParseNode>>(18)
             {
                 { "cash_beginning_amount", n => { CashBeginningAmount = n.GetDoubleValue(); } },
                 { "cash_ending_amount", n => { CashEndingAmount = n.GetDoubleValue(); } },
@@ -212,6 +224,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "financing_sections", n => { FinancingSections = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection>(global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "investing_sections", n => { InvestingSections = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection>(global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata>(global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "net_change_in_cash_amount", n => { NetChangeInCashAmount = n.GetDoubleValue(); } },
@@ -238,6 +251,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection>("financing_sections", FinancingSections);
             writer.WriteStringValue("id", Id);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingCashflowSection>("investing_sections", InvestingSections);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.AccountingMetadata>("metadata", Metadata);
             writer.WriteStringValue("name", Name);
             writer.WriteDoubleValue("net_change_in_cash_amount", NetChangeInCashAmount);

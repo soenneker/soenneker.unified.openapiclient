@@ -29,6 +29,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("join_at") is null) { _explicitNullValueJoinAt = default!; _explicitNullProperties?.Remove("join_at"); }
             else if (parseNode.GetChildNode("join_at") is { } nullNodeJoinAt && nullNodeJoinAt.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) JoinAt = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("meeting_metadata") is null) { _explicitNullValueMeetingMetadata = default!; _explicitNullProperties?.Remove("meeting_metadata"); }
             else if (parseNode.GetChildNode("meeting_metadata") is { } nullNodeMeetingMetadata && nullNodeMeetingMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MeetingMetadata = null;
             if (parseNode.GetChildNode("meeting_url") is null) { _explicitNullValueMeetingUrl = default!; _explicitNullProperties?.Remove("meeting_url"); }
@@ -94,6 +96,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>When to join the meeting (for scheduled bots) (ISO-8601 / YYYY-MM-DDTHH:MM:SSZ format)</summary>
         public DateTimeOffset? JoinAt { get => _explicitNullValueJoinAt; set { _explicitNullValueJoinAt = value; AdditionalData?.Remove("join_at"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("join_at"); else _explicitNullProperties?.Remove("join_at"); } }
         private DateTimeOffset? _explicitNullValueJoinAt = default!;
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>The meeting_metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -206,7 +218,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(17)
+            return new Dictionary<string, Action<IParseNode>>(18)
             {
                 { "automatic_leave", n => { AutomaticLeave = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCalendarBotAutomaticLeave>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCalendarBotAutomaticLeave.CreateFromDiscriminatorValue); } },
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
@@ -214,6 +226,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "event_id", n => { EventId = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "join_at", n => { JoinAt = n.GetDateTimeOffsetValue(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "meeting_metadata", n => { MeetingMetadata = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCalendarBotMeetingMetadata>(global::Soenneker.Unified.OpenApiClient.Models.PropertyCalendarBotMeetingMetadata.CreateFromDiscriminatorValue); } },
                 { "meeting_url", n => { MeetingUrl = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -240,6 +253,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("event_id", EventId);
             writer.WriteStringValue("id", Id);
             writer.WriteDateTimeOffsetValue("join_at", JoinAt);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyCalendarBotMeetingMetadata>("meeting_metadata", MeetingMetadata);
             writer.WriteStringValue("meeting_url", MeetingUrl);
             writer.WriteStringValue("name", Name);

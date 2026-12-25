@@ -6,6 +6,7 @@ using Soenneker.Unified.OpenApiClient.Unified.Apicall;
 using Soenneker.Unified.OpenApiClient.Unified.Apicallusage;
 using Soenneker.Unified.OpenApiClient.Unified.Connection;
 using Soenneker.Unified.OpenApiClient.Unified.EnvironmentNamespace;
+using Soenneker.Unified.OpenApiClient.Unified.Fieldmapping;
 using Soenneker.Unified.OpenApiClient.Unified.Integration;
 using Soenneker.Unified.OpenApiClient.Unified.Issue;
 using Soenneker.Unified.OpenApiClient.Unified.Notification;
@@ -44,6 +45,11 @@ namespace Soenneker.Unified.OpenApiClient.Unified
         public global::Soenneker.Unified.OpenApiClient.Unified.EnvironmentNamespace.EnvironmentRequestBuilder Environment
         {
             get => new global::Soenneker.Unified.OpenApiClient.Unified.EnvironmentNamespace.EnvironmentRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The fieldmapping property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Unified.Fieldmapping.FieldmappingRequestBuilder Fieldmapping
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Unified.Fieldmapping.FieldmappingRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The integration property</summary>
         public global::Soenneker.Unified.OpenApiClient.Unified.Integration.IntegrationRequestBuilder Integration

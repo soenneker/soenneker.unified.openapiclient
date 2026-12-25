@@ -68,6 +68,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("kilojoules") is { } nullNodeKilojoules && nullNodeKilojoules.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Kilojoules = null;
             if (parseNode.GetChildNode("kudos_count") is null) { _explicitNullValueKudosCount = default!; _explicitNullProperties?.Remove("kudos_count"); }
             else if (parseNode.GetChildNode("kudos_count") is { } nullNodeKudosCount && nullNodeKudosCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) KudosCount = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("map_polyline") is null) { _explicitNullValueMapPolyline = default!; _explicitNullProperties?.Remove("map_polyline"); }
             else if (parseNode.GetChildNode("map_polyline") is { } nullNodeMapPolyline && nullNodeMapPolyline.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MapPolyline = null;
             if (parseNode.GetChildNode("map_summary_polyline") is null) { _explicitNullValueMapSummaryPolyline = default!; _explicitNullProperties?.Remove("map_summary_polyline"); }
@@ -220,6 +222,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The number of kudos given for this activity</summary>
         public double? KudosCount { get => _explicitNullValueKudosCount; set { _explicitNullValueKudosCount = value; AdditionalData?.Remove("kudos_count"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("kudos_count"); else _explicitNullProperties?.Remove("kudos_count"); } }
         private double? _explicitNullValueKudosCount = default!;
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>The detailed polyline of the activity&apos;s map</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -342,7 +354,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(44)
+            return new Dictionary<string, Action<IParseNode>>(45)
             {
                 { "achievement_count", n => { AchievementCount = n.GetDoubleValue(); } },
                 { "athlete_count", n => { AthleteCount = n.GetDoubleValue(); } },
@@ -371,6 +383,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "kudos_count", n => { KudosCount = n.GetDoubleValue(); } },
                 { "map_polyline", n => { MapPolyline = n.GetStringValue(); } },
                 { "map_summary_polyline", n => { MapSummaryPolyline = n.GetStringValue(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "max_heartrate", n => { MaxHeartrate = n.GetDoubleValue(); } },
                 { "max_speed", n => { MaxSpeed = n.GetDoubleValue(); } },
                 { "max_watts", n => { MaxWatts = n.GetDoubleValue(); } },
@@ -422,6 +435,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteBoolValue("is_trainer", IsTrainer);
             writer.WriteDoubleValue("kilojoules", Kilojoules);
             writer.WriteDoubleValue("kudos_count", KudosCount);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteStringValue("map_polyline", MapPolyline);
             writer.WriteStringValue("map_summary_polyline", MapSummaryPolyline);
             writer.WriteDoubleValue("max_heartrate", MaxHeartrate);

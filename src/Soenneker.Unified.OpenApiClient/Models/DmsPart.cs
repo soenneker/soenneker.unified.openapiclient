@@ -42,6 +42,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("list_price_amount") is { } nullNodeListPriceAmount && nullNodeListPriceAmount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ListPriceAmount = null;
             if (parseNode.GetChildNode("manufacturer_code") is null) { _explicitNullValueManufacturerCode = default!; _explicitNullProperties?.Remove("manufacturer_code"); }
             else if (parseNode.GetChildNode("manufacturer_code") is { } nullNodeManufacturerCode && nullNodeManufacturerCode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ManufacturerCode = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("max_stock_quantity") is null) { _explicitNullValueMaxStockQuantity = default!; _explicitNullProperties?.Remove("max_stock_quantity"); }
             else if (parseNode.GetChildNode("max_stock_quantity") is { } nullNodeMaxStockQuantity && nullNodeMaxStockQuantity.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxStockQuantity = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
@@ -152,6 +154,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string ManufacturerCode { get => _explicitNullValueManufacturerCode; set { _explicitNullValueManufacturerCode = value; AdditionalData?.Remove("manufacturer_code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("manufacturer_code"); else _explicitNullProperties?.Remove("manufacturer_code"); } }
         private string _explicitNullValueManufacturerCode = default!;
 #endif
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>Maximum stocking level</summary>
         public double? MaxStockQuantity { get => _explicitNullValueMaxStockQuantity; set { _explicitNullValueMaxStockQuantity = value; AdditionalData?.Remove("max_stock_quantity"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("max_stock_quantity"); else _explicitNullProperties?.Remove("max_stock_quantity"); } }
         private double? _explicitNullValueMaxStockQuantity = default!;
@@ -259,7 +271,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(26)
+            return new Dictionary<string, Action<IParseNode>>(27)
             {
                 { "bin_locations", n => { BinLocations = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "category", n => { Category = n.GetStringValue(); } },
@@ -273,6 +285,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "last_sold_at", n => { LastSoldAt = n.GetDateTimeOffsetValue(); } },
                 { "list_price_amount", n => { ListPriceAmount = n.GetDoubleValue(); } },
                 { "manufacturer_code", n => { ManufacturerCode = n.GetStringValue(); } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "max_stock_quantity", n => { MaxStockQuantity = n.GetDoubleValue(); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DmsMetadata>(global::Soenneker.Unified.OpenApiClient.Models.DmsMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "min_stock_quantity", n => { MinStockQuantity = n.GetDoubleValue(); } },
@@ -308,6 +321,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("last_sold_at", LastSoldAt);
             writer.WriteDoubleValue("list_price_amount", ListPriceAmount);
             writer.WriteStringValue("manufacturer_code", ManufacturerCode);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteDoubleValue("max_stock_quantity", MaxStockQuantity);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DmsMetadata>("metadata", Metadata);
             writer.WriteDoubleValue("min_stock_quantity", MinStockQuantity);

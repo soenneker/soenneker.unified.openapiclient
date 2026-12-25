@@ -52,6 +52,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("jurisdiction") is { } nullNodeJurisdiction && nullNodeJurisdiction.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Jurisdiction = null;
             if (parseNode.GetChildNode("jurisdiction_type") is null) { _explicitNullValueJurisdictionType = default!; _explicitNullProperties?.Remove("jurisdiction_type"); }
             else if (parseNode.GetChildNode("jurisdiction_type") is { } nullNodeJurisdictionType && nullNodeJurisdictionType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) JurisdictionType = null;
+            if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
+            else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
             else if (parseNode.GetChildNode("metadata") is { } nullNodeMetadata && nullNodeMetadata.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Metadata = null;
             if (parseNode.GetChildNode("other_deductions_amount") is null) { _explicitNullValueOtherDeductionsAmount = default!; _explicitNullProperties?.Remove("other_deductions_amount"); }
@@ -153,6 +155,16 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <summary>The jurisdiction_type property</summary>
         public global::Soenneker.Unified.OpenApiClient.Models.HrisTaxwithholdingJurisdictionType? JurisdictionType { get => _explicitNullValueJurisdictionType; set { _explicitNullValueJurisdictionType = value; AdditionalData?.Remove("jurisdiction_type"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("jurisdiction_type"); else _explicitNullProperties?.Remove("jurisdiction_type"); } }
         private global::Soenneker.Unified.OpenApiClient.Models.HrisTaxwithholdingJurisdictionType? _explicitNullValueJurisdictionType = default!;
+        /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped? _explicitNullValueMapped = default!;
+#nullable restore
+#else
+        public global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped Mapped { get => _explicitNullValueMapped; set { _explicitNullValueMapped = value; AdditionalData?.Remove("mapped"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mapped"); else _explicitNullProperties?.Remove("mapped"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped _explicitNullValueMapped = default!;
+#endif
         /// <summary>The metadata property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -231,7 +243,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(26)
+            return new Dictionary<string, Action<IParseNode>>(27)
             {
                 { "allowances", n => { Allowances = n.GetDoubleValue(); } },
                 { "claim_amount", n => { ClaimAmount = n.GetDoubleValue(); } },
@@ -250,6 +262,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "is_resident", n => { IsResident = n.GetBoolValue(); } },
                 { "jurisdiction", n => { Jurisdiction = n.GetStringValue(); } },
                 { "jurisdiction_type", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisTaxwithholdingJurisdictionType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueJurisdictionType = default; _explicitNullProperties?.Remove("jurisdiction_type"); AdditionalData["jurisdiction_type"] = unknown; } else { JurisdictionType = parsed; AdditionalData.Remove("jurisdiction_type"); } } },
+                { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisMetadata>(global::Soenneker.Unified.OpenApiClient.Models.HrisMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "other_deductions_amount", n => { OtherDeductionsAmount = n.GetDoubleValue(); } },
                 { "other_income_amount", n => { OtherIncomeAmount = n.GetDoubleValue(); } },
@@ -285,6 +298,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteBoolValue("is_resident", IsResident);
             writer.WriteStringValue("jurisdiction", Jurisdiction);
             writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.HrisTaxwithholdingJurisdictionType>("jurisdiction_type", JurisdictionType);
+            writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.HrisMetadata>("metadata", Metadata);
             writer.WriteDoubleValue("other_deductions_amount", OtherDeductionsAmount);
             writer.WriteDoubleValue("other_income_amount", OtherIncomeAmount);
