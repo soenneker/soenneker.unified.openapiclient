@@ -35,7 +35,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Category
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CategoryRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/accounting/{connectionId}/category{?fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,updated_gte*}", pathParameters)
+        public CategoryRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/accounting/{connectionId}/category{?fields*,limit*,offset*,order*,org_id*,parent_id*,query*,raw*,sort*,updated_gte*}", pathParameters)
         {
         }
         /// <summary>
@@ -43,7 +43,7 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Category
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CategoryRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/accounting/{connectionId}/category{?fields*,limit*,offset*,order*,parent_id*,query*,raw*,sort*,updated_gte*}", rawUrl)
+        public CategoryRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/accounting/{connectionId}/category{?fields*,limit*,offset*,order*,org_id*,parent_id*,query*,raw*,sort*,updated_gte*}", rawUrl)
         {
         }
         /// <summary>
@@ -171,6 +171,16 @@ namespace Soenneker.Unified.OpenApiClient.Accounting.Item.Category
             [QueryParameter("order")]
             public string Order { get; set; }
             #pragma warning restore CS1591
+#endif
+            /// <summary>The org ID to filter by (reference to AccountingOrganization)</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("org_id")]
+            public string? OrgId { get; set; }
+#nullable restore
+#else
+            [QueryParameter("org_id")]
+            public string OrgId { get; set; }
 #endif
             /// <summary>The parent ID to filter by</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
