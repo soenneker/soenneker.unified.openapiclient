@@ -27,6 +27,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("fields") is { } nullNodeFields && nullNodeFields.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Fields = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("is_ready") is null) { _explicitNullValueIsReady = default!; _explicitNullProperties?.Remove("is_ready"); }
+            else if (parseNode.GetChildNode("is_ready") is { } nullNodeIsReady && nullNodeIsReady.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsReady = null;
             if (parseNode.GetChildNode("mapped") is null) { _explicitNullValueMapped = default!; _explicitNullProperties?.Remove("mapped"); }
             else if (parseNode.GetChildNode("mapped") is { } nullNodeMapped && nullNodeMapped.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mapped = null;
             if (parseNode.GetChildNode("metadata") is null) { _explicitNullValueMetadata = default!; _explicitNullProperties?.Remove("metadata"); }
@@ -90,6 +92,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
 #endif
+        /// <summary>Whether the table&apos;s vector index has finished building and can be queried</summary>
+        public bool? IsReady { get => _explicitNullValueIsReady; set { _explicitNullValueIsReady = value; AdditionalData?.Remove("is_ready"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("is_ready"); else _explicitNullProperties?.Remove("is_ready"); } }
+        private bool? _explicitNullValueIsReady = default!;
         /// <summary>Values from this connection&apos;s saved field mappings, keyed by the mapping&apos;s name</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -186,13 +191,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(13)
+            return new Dictionary<string, Action<IParseNode>>(14)
             {
                 { "created_at", n => { CreatedAt = n.GetDateTimeOffsetValue(); } },
                 { "database_id", n => { DatabaseId = n.GetStringValue(); } },
                 { "description", n => { Description = n.GetStringValue(); } },
                 { "fields", n => { Fields = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DatastoreField>(global::Soenneker.Unified.OpenApiClient.Models.DatastoreField.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "is_ready", n => { IsReady = n.GetBoolValue(); } },
                 { "mapped", n => { Mapped = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>(global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped.CreateFromDiscriminatorValue); } },
                 { "metadata", n => { Metadata = n.GetCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DatastoreMetadata>(global::Soenneker.Unified.OpenApiClient.Models.DatastoreMetadata.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
@@ -215,6 +221,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("description", Description);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DatastoreField>("fields", Fields);
             writer.WriteStringValue("id", Id);
+            writer.WriteBoolValue("is_ready", IsReady);
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.AccountingAccountMapped>("mapped", Mapped);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Unified.OpenApiClient.Models.DatastoreMetadata>("metadata", Metadata);
             writer.WriteStringValue("name", Name);

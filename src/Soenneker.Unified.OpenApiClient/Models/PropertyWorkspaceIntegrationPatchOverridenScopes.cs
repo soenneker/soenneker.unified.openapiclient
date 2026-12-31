@@ -459,6 +459,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("datastore_table_read") is { } nullNodeDatastoreTableRead && nullNodeDatastoreTableRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DatastoreTableRead = null;
             if (parseNode.GetChildNode("datastore_table_write") is null) { _explicitNullValueDatastoreTableWrite = default!; _explicitNullProperties?.Remove("datastore_table_write"); }
             else if (parseNode.GetChildNode("datastore_table_write") is { } nullNodeDatastoreTableWrite && nullNodeDatastoreTableWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DatastoreTableWrite = null;
+            if (parseNode.GetChildNode("datastore_vector_read") is null) { _explicitNullValueDatastoreVectorRead = default!; _explicitNullProperties?.Remove("datastore_vector_read"); }
+            else if (parseNode.GetChildNode("datastore_vector_read") is { } nullNodeDatastoreVectorRead && nullNodeDatastoreVectorRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DatastoreVectorRead = null;
+            if (parseNode.GetChildNode("datastore_vector_write") is null) { _explicitNullValueDatastoreVectorWrite = default!; _explicitNullProperties?.Remove("datastore_vector_write"); }
+            else if (parseNode.GetChildNode("datastore_vector_write") is { } nullNodeDatastoreVectorWrite && nullNodeDatastoreVectorWrite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DatastoreVectorWrite = null;
             if (parseNode.GetChildNode("dms_appointment_read") is null) { _explicitNullValueDmsAppointmentRead = default!; _explicitNullProperties?.Remove("dms_appointment_read"); }
             else if (parseNode.GetChildNode("dms_appointment_read") is { } nullNodeDmsAppointmentRead && nullNodeDmsAppointmentRead.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DmsAppointmentRead = null;
             if (parseNode.GetChildNode("dms_appointment_write") is null) { _explicitNullValueDmsAppointmentWrite = default!; _explicitNullProperties?.Remove("dms_appointment_write"); }
@@ -3270,6 +3274,26 @@ namespace Soenneker.Unified.OpenApiClient.Models
 #else
         public string DatastoreTableWrite { get => _explicitNullValueDatastoreTableWrite; set { _explicitNullValueDatastoreTableWrite = value; AdditionalData?.Remove("datastore_table_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastore_table_write"); else _explicitNullProperties?.Remove("datastore_table_write"); } }
         private string _explicitNullValueDatastoreTableWrite = default!;
+#endif
+        /// <summary>The datastore_vector_read property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? DatastoreVectorRead { get => _explicitNullValueDatastoreVectorRead; set { _explicitNullValueDatastoreVectorRead = value; AdditionalData?.Remove("datastore_vector_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastore_vector_read"); else _explicitNullProperties?.Remove("datastore_vector_read"); } }
+        private string? _explicitNullValueDatastoreVectorRead = default!;
+#nullable restore
+#else
+        public string DatastoreVectorRead { get => _explicitNullValueDatastoreVectorRead; set { _explicitNullValueDatastoreVectorRead = value; AdditionalData?.Remove("datastore_vector_read"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastore_vector_read"); else _explicitNullProperties?.Remove("datastore_vector_read"); } }
+        private string _explicitNullValueDatastoreVectorRead = default!;
+#endif
+        /// <summary>The datastore_vector_write property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? DatastoreVectorWrite { get => _explicitNullValueDatastoreVectorWrite; set { _explicitNullValueDatastoreVectorWrite = value; AdditionalData?.Remove("datastore_vector_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastore_vector_write"); else _explicitNullProperties?.Remove("datastore_vector_write"); } }
+        private string? _explicitNullValueDatastoreVectorWrite = default!;
+#nullable restore
+#else
+        public string DatastoreVectorWrite { get => _explicitNullValueDatastoreVectorWrite; set { _explicitNullValueDatastoreVectorWrite = value; AdditionalData?.Remove("datastore_vector_write"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("datastore_vector_write"); else _explicitNullProperties?.Remove("datastore_vector_write"); } }
+        private string _explicitNullValueDatastoreVectorWrite = default!;
 #endif
         /// <summary>The dms_appointment_read property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -6284,7 +6308,7 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(520)
+            return new Dictionary<string, Action<IParseNode>>(522)
             {
                 { "accounting_account_read", n => { AccountingAccountRead = n.GetStringValue(); } },
                 { "accounting_account_write", n => { AccountingAccountWrite = n.GetStringValue(); } },
@@ -6507,6 +6531,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
                 { "datastore_record_write", n => { DatastoreRecordWrite = n.GetStringValue(); } },
                 { "datastore_table_read", n => { DatastoreTableRead = n.GetStringValue(); } },
                 { "datastore_table_write", n => { DatastoreTableWrite = n.GetStringValue(); } },
+                { "datastore_vector_read", n => { DatastoreVectorRead = n.GetStringValue(); } },
+                { "datastore_vector_write", n => { DatastoreVectorWrite = n.GetStringValue(); } },
                 { "dms_appointment_read", n => { DmsAppointmentRead = n.GetStringValue(); } },
                 { "dms_appointment_write", n => { DmsAppointmentWrite = n.GetStringValue(); } },
                 { "dms_opcode_read", n => { DmsOpcodeRead = n.GetStringValue(); } },
@@ -7036,6 +7062,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             writer.WriteStringValue("datastore_record_write", DatastoreRecordWrite);
             writer.WriteStringValue("datastore_table_read", DatastoreTableRead);
             writer.WriteStringValue("datastore_table_write", DatastoreTableWrite);
+            writer.WriteStringValue("datastore_vector_read", DatastoreVectorRead);
+            writer.WriteStringValue("datastore_vector_write", DatastoreVectorWrite);
             writer.WriteStringValue("dms_appointment_read", DmsAppointmentRead);
             writer.WriteStringValue("dms_appointment_write", DmsAppointmentWrite);
             writer.WriteStringValue("dms_opcode_read", DmsOpcodeRead);

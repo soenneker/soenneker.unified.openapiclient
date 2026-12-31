@@ -21,6 +21,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
             else if (parseNode.GetChildNode("default_value") is { } nullNodeDefaultValue && nullNodeDefaultValue.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DefaultValue = null;
             if (parseNode.GetChildNode("description") is null) { _explicitNullValueDescription = default!; _explicitNullProperties?.Remove("description"); }
             else if (parseNode.GetChildNode("description") is { } nullNodeDescription && nullNodeDescription.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Description = null;
+            if (parseNode.GetChildNode("dimension") is null) { _explicitNullValueDimension = default!; _explicitNullProperties?.Remove("dimension"); }
+            else if (parseNode.GetChildNode("dimension") is { } nullNodeDimension && nullNodeDimension.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Dimension = null;
+            if (parseNode.GetChildNode("distance_metric") is null) { _explicitNullValueDistanceMetric = default!; _explicitNullProperties?.Remove("distance_metric"); }
+            else if (parseNode.GetChildNode("distance_metric") is { } nullNodeDistanceMetric && nullNodeDistanceMetric.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DistanceMetric = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("is_indexed") is null) { _explicitNullValueIsIndexed = default!; _explicitNullProperties?.Remove("is_indexed"); }
@@ -71,6 +75,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
         public string Description { get => _explicitNullValueDescription; set { _explicitNullValueDescription = value; AdditionalData?.Remove("description"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("description"); else _explicitNullProperties?.Remove("description"); } }
         private string _explicitNullValueDescription = default!;
 #endif
+        /// <summary>Number of values in each vector, for a VECTOR field</summary>
+        public double? Dimension { get => _explicitNullValueDimension; set { _explicitNullValueDimension = value; AdditionalData?.Remove("dimension"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("dimension"); else _explicitNullProperties?.Remove("dimension"); } }
+        private double? _explicitNullValueDimension = default!;
+        /// <summary>How the vector index compares two vectors, for a VECTOR field</summary>
+        public global::Soenneker.Unified.OpenApiClient.Models.DatastoreFieldDistanceMetric? DistanceMetric { get => _explicitNullValueDistanceMetric; set { _explicitNullValueDistanceMetric = value; AdditionalData?.Remove("distance_metric"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("distance_metric"); else _explicitNullProperties?.Remove("distance_metric"); } }
+        private global::Soenneker.Unified.OpenApiClient.Models.DatastoreFieldDistanceMetric? _explicitNullValueDistanceMetric = default!;
         /// <summary>The id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -161,10 +171,12 @@ namespace Soenneker.Unified.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(15)
+            return new Dictionary<string, Action<IParseNode>>(17)
             {
                 { "default_value", n => { DefaultValue = n.GetObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyDatastoreFieldDefaultValue>(global::Soenneker.Unified.OpenApiClient.Models.PropertyDatastoreFieldDefaultValue.CreateFromDiscriminatorValue); } },
                 { "description", n => { Description = n.GetStringValue(); } },
+                { "dimension", n => { Dimension = n.GetDoubleValue(); } },
+                { "distance_metric", n => { var parsed = n.GetEnumValue<global::Soenneker.Unified.OpenApiClient.Models.DatastoreFieldDistanceMetric>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueDistanceMetric = default; _explicitNullProperties?.Remove("distance_metric"); AdditionalData["distance_metric"] = unknown; } else { DistanceMetric = parsed; AdditionalData.Remove("distance_metric"); } } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "is_indexed", n => { IsIndexed = n.GetBoolValue(); } },
                 { "is_nullable", n => { IsNullable = n.GetBoolValue(); } },
@@ -189,6 +201,8 @@ namespace Soenneker.Unified.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteObjectValue<global::Soenneker.Unified.OpenApiClient.Models.PropertyDatastoreFieldDefaultValue>("default_value", DefaultValue);
             writer.WriteStringValue("description", Description);
+            writer.WriteDoubleValue("dimension", Dimension);
+            writer.WriteEnumValue<global::Soenneker.Unified.OpenApiClient.Models.DatastoreFieldDistanceMetric>("distance_metric", DistanceMetric);
             writer.WriteStringValue("id", Id);
             writer.WriteBoolValue("is_indexed", IsIndexed);
             writer.WriteBoolValue("is_nullable", IsNullable);

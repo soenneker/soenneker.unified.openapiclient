@@ -64,5 +64,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Relation,
         #pragma warning restore CS1591
+        [EnumMember(Value = "VECTOR")]
+        #pragma warning disable CS1591
+        Vector,
+        #pragma warning restore CS1591
     }
 }

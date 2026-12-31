@@ -779,6 +779,10 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         DatastoreQuery,
         #pragma warning restore CS1591
+        [EnumMember(Value = "datastore_vector")]
+        #pragma warning disable CS1591
+        DatastoreVector,
+        #pragma warning restore CS1591
         [EnumMember(Value = "cdp_profile")]
         #pragma warning disable CS1591
         CdpProfile,

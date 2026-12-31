@@ -6,6 +6,7 @@ using Soenneker.Unified.OpenApiClient.Datastore.Item.Database;
 using Soenneker.Unified.OpenApiClient.Datastore.Item.Query;
 using Soenneker.Unified.OpenApiClient.Datastore.Item.Record;
 using Soenneker.Unified.OpenApiClient.Datastore.Item.Table;
+using Soenneker.Unified.OpenApiClient.Datastore.Item.Vector;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -37,6 +38,11 @@ namespace Soenneker.Unified.OpenApiClient.Datastore.Item
         public global::Soenneker.Unified.OpenApiClient.Datastore.Item.Table.TableRequestBuilder Table
         {
             get => new global::Soenneker.Unified.OpenApiClient.Datastore.Item.Table.TableRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The vector property</summary>
+        public global::Soenneker.Unified.OpenApiClient.Datastore.Item.Vector.VectorRequestBuilder Vector
+        {
+            get => new global::Soenneker.Unified.OpenApiClient.Datastore.Item.Vector.VectorRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Unified.OpenApiClient.Datastore.Item.WithConnectionItemRequestBuilder"/> and sets the default values.

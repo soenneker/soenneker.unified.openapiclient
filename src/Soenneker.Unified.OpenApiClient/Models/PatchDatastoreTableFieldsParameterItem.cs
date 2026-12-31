@@ -60,5 +60,9 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         Mapped,
         #pragma warning restore CS1591
+        [EnumMember(Value = "is_ready")]
+        #pragma warning disable CS1591
+        IsReady,
+        #pragma warning restore CS1591
     }
 }

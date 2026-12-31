@@ -1428,6 +1428,14 @@ namespace Soenneker.Unified.OpenApiClient.Models
         #pragma warning disable CS1591
         DatastoreQueryWrite,
         #pragma warning restore CS1591
+        [EnumMember(Value = "datastore_vector_read")]
+        #pragma warning disable CS1591
+        DatastoreVectorRead,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "datastore_vector_write")]
+        #pragma warning disable CS1591
+        DatastoreVectorWrite,
+        #pragma warning restore CS1591
         [EnumMember(Value = "cdp_profile_read")]
         #pragma warning disable CS1591
         CdpProfileRead,
